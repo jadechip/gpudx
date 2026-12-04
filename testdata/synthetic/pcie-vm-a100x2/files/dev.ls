@@ -1,0 +1,9 @@
+core
+null
+nvidia-caps
+nvidia-nvswitchctl
+nvidia-uvm
+nvidia0
+nvidia1
+nvidiactl
+shm

@@ -1,0 +1,29 @@
+# Release with: git tag v0.1.0 && git push --tags && goreleaser release --clean
+version: 2
+project_name: gpudx
+
+builds:
+  - id: gpudx
+    main: ./cmd/gpudx
+    binary: gpudx
+    env: [CGO_ENABLED=0]
+    goos: [linux, darwin]
+    goarch: [amd64, arm64]
+    flags: [-trimpath]
+    ldflags:
+      - -s -w
+      - -X github.com/jadechip/gpudx/internal/app.Version={{.Version}}
+      - -X github.com/jadechip/gpudx/internal/app.Commit={{.ShortCommit}}
+      - -X github.com/jadechip/gpudx/internal/app.Date={{.Date}}
+
+archives:
+  - formats: [tar.gz]
+    # install.sh downloads gpudx_<os>_<arch>.tar.gz
+    name_template: "gpudx_{{ .Os }}_{{ .Arch }}"
+    files: [README.md, LICENSE*]
+
+checksum:
+  name_template: checksums.txt
+
+changelog:
+  sort: asc

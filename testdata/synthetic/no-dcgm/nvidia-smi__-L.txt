@@ -1,0 +1,2 @@
+GPU 0: NVIDIA L40S (UUID: GPU-5e5e5e5e-aaaa-4aaa-8aaa-aaaaaaaaaaaa)
+GPU 1: NVIDIA L40S (UUID: GPU-6f6f6f6f-bbbb-4bbb-8bbb-bbbbbbbbbbbb)

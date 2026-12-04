@@ -1,0 +1,125 @@
+W1119 06:53:52.381000 28424 torch/distributed/run.py:874] 
+W1119 06:53:52.381000 28424 torch/distributed/run.py:874] *****************************************
+W1119 06:53:52.381000 28424 torch/distributed/run.py:874] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W1119 06:53:52.381000 28424 torch/distributed/run.py:874] *****************************************
+06:53:54 [rank 0] world=2 node=d78894b6904f pod=d78894b6904f gpu=GPU-bf8b2e46-ec16-1488-cc4e-37858fbf2ca5 backend=nccl attempt=0 fault=none@rank1/step0
+d78894b6904f:28494:28494 [0] NCCL INFO ENV/Plugin: Could not find: libnccl-env.so
+d78894b6904f:28494:28494 [0] NCCL INFO cudaDriverVersion 12080
+d78894b6904f:28494:28494 [0] NCCL INFO NCCL version 2.29.7+cuda12.9
+d78894b6904f:28494:28494 [0] NCCL INFO NCCL git version stable b81d6a5a3
+06:53:54 [rank 1] world=2 node=d78894b6904f pod=d78894b6904f gpu=GPU-6161e0f3-67ae-555b-f069-dbe4b0f787e2 backend=nccl attempt=0 fault=none@rank1/step0
+d78894b6904f:28495:28495 [1] NCCL INFO ENV/Plugin: Could not find: libnccl-env.so
+d78894b6904f:28495:28495 [1] NCCL INFO cudaDriverVersion 12080
+d78894b6904f:28495:28495 [1] NCCL INFO NCCL version 2.29.7+cuda12.9
+d78894b6904f:28495:28495 [1] NCCL INFO NCCL git version stable b81d6a5a3
+d78894b6904f:28494:28494 [0] NCCL INFO NET/Plugin: Could not find: libnccl-net.so
+d78894b6904f:28494:28494 [0] NCCL INFO dlvsym failed on mlx5dv_get_data_direct_sysfs_path - /usr/lib/x86_64-linux-gnu/libmlx5.so.1: undefined symbol: mlx5dv_get_data_direct_sysfs_path, version MLX5_1.25 version MLX5_1.25
+d78894b6904f:28494:28494 [0] NCCL INFO dlvsym failed on mlx5dv_reg_dmabuf_mr - /usr/lib/x86_64-linux-gnu/libmlx5.so.1: undefined symbol: mlx5dv_reg_dmabuf_mr, version MLX5_1.25 version MLX5_1.25
+d78894b6904f:28494:28494 [0] NCCL INFO NET/IB : No device found.
+d78894b6904f:28494:28494 [0] NCCL INFO NET/IB : Using [RO]; OOB eth0:172.17.0.3<0>
+d78894b6904f:28494:28494 [0] NCCL INFO Failed to initialize NET plugin IB
+d78894b6904f:28494:28494 [0] NCCL INFO NET/Socket : Using [0]eth0:172.17.0.3<0>
+d78894b6904f:28494:28494 [0] NCCL INFO Initialized NET plugin Socket
+d78894b6904f:28494:28494 [0] NCCL INFO Assigned NET plugin Socket to comm
+d78894b6904f:28494:28494 [0] NCCL INFO GIN/Plugin: Could not find: libnccl-gin.so
+d78894b6904f:28494:28494 [0] NCCL INFO Failed to initialize any GIN plugin
+d78894b6904f:28494:28494 [0] NCCL INFO Using network Socket
+d78894b6904f:28495:28495 [1] NCCL INFO NET/Plugin: Could not find: libnccl-net.so
+d78894b6904f:28494:28494 [0] NCCL INFO [Rank 0] ncclCommInitRankConfig comm 0x1bf434a0 rank 0 nranks 2 cudaDev 0 nvmlDev 0 busId 51000 commId 0xdd7f69eb2b22e3d4 - Init START
+d78894b6904f:28495:28495 [1] NCCL INFO dlvsym failed on mlx5dv_get_data_direct_sysfs_path - /usr/lib/x86_64-linux-gnu/libmlx5.so.1: undefined symbol: mlx5dv_get_data_direct_sysfs_path, version MLX5_1.25 version MLX5_1.25
+d78894b6904f:28495:28495 [1] NCCL INFO dlvsym failed on mlx5dv_reg_dmabuf_mr - /usr/lib/x86_64-linux-gnu/libmlx5.so.1: undefined symbol: mlx5dv_reg_dmabuf_mr, version MLX5_1.25 version MLX5_1.25
+d78894b6904f:28495:28495 [1] NCCL INFO NET/IB : No device found.
+d78894b6904f:28495:28495 [1] NCCL INFO NET/IB : Using [RO]; OOB eth0:172.17.0.3<0>
+d78894b6904f:28495:28495 [1] NCCL INFO Failed to initialize NET plugin IB
+d78894b6904f:28495:28495 [1] NCCL INFO NET/Socket : Using [0]eth0:172.17.0.3<0>
+d78894b6904f:28495:28495 [1] NCCL INFO Initialized NET plugin Socket
+d78894b6904f:28495:28495 [1] NCCL INFO Assigned NET plugin Socket to comm
+d78894b6904f:28495:28495 [1] NCCL INFO GIN/Plugin: Could not find: libnccl-gin.so
+d78894b6904f:28495:28495 [1] NCCL INFO Failed to initialize any GIN plugin
+d78894b6904f:28495:28495 [1] NCCL INFO Using network Socket
+d78894b6904f:28495:28495 [1] NCCL INFO [Rank 1] ncclCommInitRankConfig comm 0x43af18e0 rank 1 nranks 2 cudaDev 1 nvmlDev 1 busId 57000 commId 0xdd7f69eb2b22e3d4 - Init START
+d78894b6904f:28495:28495 [1] NCCL INFO RAS client listening socket at ::1<28028>
+d78894b6904f:28494:28494 [0] NCCL INFO RAS client listening socket at ::1<28028>
+d78894b6904f:28495:28495 [1] NCCL INFO NCCL_P2P_DISABLE set by environment to 1
+d78894b6904f:28494:28494 [0] NCCL INFO NCCL_P2P_DISABLE set by environment to 1
+d78894b6904f:28495:28495 [1] NCCL INFO NET/Socket : GPU Direct RDMA Disabled for HCA 0 'eth0'
+d78894b6904f:28494:28494 [0] NCCL INFO NET/Socket : GPU Direct RDMA Disabled for HCA 0 'eth0'
+d78894b6904f:28495:28495 [1] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 1 is 0-37,76-113. (GPU affinity = 0-37,76-113 ; CPU affinity = 0-151).
+d78894b6904f:28494:28494 [0] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 0 is 0-37,76-113. (GPU affinity = 0-37,76-113 ; CPU affinity = 0-151).
+d78894b6904f:28495:28495 [1] NCCL INFO comm 0x43af18e0 rank 1 nRanks 2 nNodes 2 localRanks 1 localRank 0 MNNVL 0
+d78894b6904f:28494:28494 [0] NCCL INFO comm 0x1bf434a0 rank 0 nRanks 2 nNodes 2 localRanks 1 localRank 0 MNNVL 0
+d78894b6904f:28494:28494 [0] NCCL INFO Channel 00/02 : 0 1
+d78894b6904f:28495:28495 [1] NCCL INFO Trees [0] -1/-1/-1->1->0 [1] 0/-1/-1->1->-1
+d78894b6904f:28494:28494 [0] NCCL INFO Channel 01/02 : 0 1
+d78894b6904f:28494:28494 [0] NCCL INFO Trees [0] 1/-1/-1->0->-1 [1] -1/-1/-1->0->1
+d78894b6904f:28495:28495 [1] NCCL INFO P2P Chunksize set to 131072
+d78894b6904f:28494:28494 [0] NCCL INFO P2P Chunksize set to 131072
+d78894b6904f:28495:28495 [1] NCCL INFO PROFILER/Plugin: Could not find: libnccl-profiler.so
+d78894b6904f:28494:28494 [0] NCCL INFO PROFILER/Plugin: Could not find: libnccl-profiler.so
+d78894b6904f:28495:28495 [1] NCCL INFO Check P2P Type isAllDirectP2p 1 directMode 0 isAllCudaP2p 1
+d78894b6904f:28494:28494 [0] NCCL INFO Check P2P Type isAllDirectP2p 1 directMode 0 isAllCudaP2p 1
+d78894b6904f:28494:28512 [0] NCCL INFO [Proxy Service] Device 0 CPU core 34
+d78894b6904f:28495:28511 [0] NCCL INFO [Proxy Service] Device 1 CPU core 78
+d78894b6904f:28495:28514 [0] NCCL INFO [Proxy Service UDS] Device 1 CPU core 3
+d78894b6904f:28494:28513 [0] NCCL INFO [Proxy Service UDS] Device 0 CPU core 35
+d78894b6904f:28495:28495 [1] NCCL INFO TUNER/Plugin: Could not find: libnccl-tuner.so
+d78894b6904f:28495:28495 [1] NCCL INFO threadThresholds 8/8/64 | 16/8/64 | 512 | 512
+d78894b6904f:28495:28495 [1] NCCL INFO 2 coll channels, 2 collnet channels, 0 nvls channels, 2 p2p channels, 1 p2p channels per peer
+d78894b6904f:28495:28495 [1] NCCL INFO Symmetric VA size=80GB
+d78894b6904f:28495:28495 [1] NCCL INFO Symmetric memory is not supported. cuMemEnable 1, globalGinSupport 0, globalNicFused 0 cuMemGdrSupport 1
+d78894b6904f:28494:28494 [0] NCCL INFO TUNER/Plugin: Could not find: libnccl-tuner.so
+d78894b6904f:28494:28494 [0] NCCL INFO threadThresholds 8/8/64 | 16/8/64 | 512 | 512
+d78894b6904f:28494:28494 [0] NCCL INFO 2 coll channels, 2 collnet channels, 0 nvls channels, 2 p2p channels, 1 p2p channels per peer
+d78894b6904f:28494:28494 [0] NCCL INFO Symmetric VA size=80GB
+d78894b6904f:28494:28494 [0] NCCL INFO Symmetric memory is not supported. cuMemEnable 1, globalGinSupport 0, globalNicFused 0 cuMemGdrSupport 1
+d78894b6904f:28494:28494 [0] NCCL INFO CC Off, workFifoBytes 1048576
+d78894b6904f:28495:28495 [1] NCCL INFO ncclCommInitRankConfig comm 0x43af18e0 rank 1 nranks 2 cudaDev 1 nvmlDev 1 busId 57000 commId 0xdd7f69eb2b22e3d4 - Init COMPLETE
+d78894b6904f:28495:28495 [1] NCCL INFO Init timings - ncclCommInitRankConfig: rank 1 nranks 2 total 0.17 (kernels 0.11, alloc 0.04, bootstrap 0.00, allgathers 0.00, topo 0.01, graphs 0.00, connections 0.00, rest 0.00)
+d78894b6904f:28494:28494 [0] NCCL INFO ncclCommInitRankConfig comm 0x1bf434a0 rank 0 nranks 2 cudaDev 0 nvmlDev 0 busId 51000 commId 0xdd7f69eb2b22e3d4 - Init COMPLETE
+d78894b6904f:28494:28494 [0] NCCL INFO Init timings - ncclCommInitRankConfig: rank 0 nranks 2 total 0.21 (kernels 0.12, alloc 0.04, bootstrap 0.04, allgathers 0.00, topo 0.01, graphs 0.00, connections 0.00, rest 0.00)
+[W1119 06:53:55.267455583 Utils.hpp:137] Warning: Environment variable TORCH_NCCL_TRACE_BUFFER_SIZE is deprecated; use TORCH_FR_BUFFER_SIZE instead (function operator())
+06:53:55 [rank 1] process group up (collective timeout 120s)
+[W1119 06:53:55.267848986 Utils.hpp:137] Warning: Environment variable TORCH_NCCL_TRACE_BUFFER_SIZE is deprecated; use TORCH_FR_BUFFER_SIZE instead (function operator())
+06:53:55 [rank 0] process group up (collective timeout 120s)
+d78894b6904f:28495:28511 [1] NCCL INFO New proxy recv connection 0 from local rank 0, transport 2
+d78894b6904f:28495:28495 [1] NCCL INFO Connected to proxy localRank 0 -> connection 0x7f7610004f70
+d78894b6904f:28495:28515 [0] NCCL INFO [Proxy Progress] Device 1 CPU core 3
+d78894b6904f:28495:28495 [1] NCCL INFO Channel 00/0 : 0[0] -> 1[1] [receive] via NET/Socket/0
+d78894b6904f:28495:28511 [1] NCCL INFO New proxy recv connection 1 from local rank 0, transport 2
+d78894b6904f:28495:28495 [1] NCCL INFO Connected to proxy localRank 0 -> connection 0x7f7610004ff8
+d78894b6904f:28495:28495 [1] NCCL INFO Channel 01/0 : 0[0] -> 1[1] [receive] via NET/Socket/0
+d78894b6904f:28495:28511 [1] NCCL INFO New proxy send connection 2 from local rank 0, transport 2
+d78894b6904f:28495:28495 [1] NCCL INFO Connected to proxy localRank 0 -> connection 0x7f7610005080
+d78894b6904f:28495:28495 [1] NCCL INFO Channel 00/0 : 1[1] -> 0[0] [send] via NET/Socket/0
+d78894b6904f:28495:28511 [1] NCCL INFO New proxy send connection 3 from local rank 0, transport 2
+d78894b6904f:28495:28495 [1] NCCL INFO Connected to proxy localRank 0 -> connection 0x7f7610005108
+d78894b6904f:28495:28495 [1] NCCL INFO Channel 01/0 : 1[1] -> 0[0] [send] via NET/Socket/0
+d78894b6904f:28494:28512 [0] NCCL INFO New proxy recv connection 0 from local rank 0, transport 2
+d78894b6904f:28494:28494 [0] NCCL INFO Connected to proxy localRank 0 -> connection 0x7f5c0c004fa0
+d78894b6904f:28494:28516 [0] NCCL INFO [Proxy Progress] Device 0 CPU core 35
+d78894b6904f:28494:28494 [0] NCCL INFO Channel 00/0 : 1[1] -> 0[0] [receive] via NET/Socket/0
+d78894b6904f:28494:28512 [0] NCCL INFO New proxy recv connection 1 from local rank 0, transport 2
+d78894b6904f:28494:28494 [0] NCCL INFO Connected to proxy localRank 0 -> connection 0x7f5c0c005028
+d78894b6904f:28494:28494 [0] NCCL INFO Channel 01/0 : 1[1] -> 0[0] [receive] via NET/Socket/0
+d78894b6904f:28494:28512 [0] NCCL INFO New proxy send connection 2 from local rank 0, transport 2
+d78894b6904f:28494:28494 [0] NCCL INFO Connected to proxy localRank 0 -> connection 0x7f5c0c0050b0
+d78894b6904f:28494:28494 [0] NCCL INFO Channel 00/0 : 0[0] -> 1[1] [send] via NET/Socket/0
+d78894b6904f:28494:28512 [0] NCCL INFO New proxy send connection 3 from local rank 0, transport 2
+d78894b6904f:28494:28494 [0] NCCL INFO Connected to proxy localRank 0 -> connection 0x7f5c0c005138
+d78894b6904f:28494:28494 [0] NCCL INFO Channel 01/0 : 0[0] -> 1[1] [send] via NET/Socket/0
+d78894b6904f:28494:28494 [0] NCCL INFO Connected all rings, use ring PXN 0 GDR 0
+d78894b6904f:28495:28495 [1] NCCL INFO Connected all rings, use ring PXN 0 GDR 0
+06:53:56 [rank 0] no checkpoint found, starting from step 0
+06:53:56 [rank 1] no checkpoint found, starting from step 0
+06:53:56 [rank 0] step 0 loss 0.43268 step_time 289 ms
+06:53:56 [rank 1] step 0 loss 0.43265 step_time 290 ms
+06:54:01 [rank 0] step 50 loss 0.43231 step_time 105 ms
+06:54:01 [rank 1] step 50 loss 0.43224 step_time 105 ms
+06:54:07 [rank 1] step 100 loss 0.43170 step_time 105 ms06:54:07 [rank 0] step 100 loss 0.43171 step_time 110 ms
+
+06:54:12 [rank 0] step 150 loss 0.42610 step_time 105 ms06:54:12 [rank 1] step 150 loss 0.42615 step_time 105 ms
+
+06:54:17 [rank 0] step 200 loss 0.42253 step_time 107 ms06:54:17 [rank 1] step 200 loss 0.42235 step_time 105 ms
+
+06:54:23 [rank 0] step 250 loss 0.41564 step_time 105 ms
+06:54:23 [rank 1] step 250 loss 0.41560 step_time 105 ms

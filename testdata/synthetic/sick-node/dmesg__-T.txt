@@ -1,0 +1,9 @@
+[Thu Nov 19 06:58:12 2026] nvidia-nvswitch: probe of 0000:c4:00.0 failed with error -1
+[Thu Nov 19 07:12:03 2026] NVRM: Xid (PCI:0000:07:00): 48, pid=4242, name=python, An uncorrectable double bit error (DBE) has been detected on GPU in the framebuffer at partition 6, subpartition 0.
+[Thu Nov 19 07:12:03 2026] NVRM: Xid (PCI:0000:07:00): 63, pid=4242, name=python, Row Remapper: New row (0x0000000000012345) marked for remapping, reset gpu to activate.
+[Thu Nov 19 07:20:44 2026] NVRM: Xid (PCI:0000:0f:00): 13, pid=5001, name=python3, Graphics SM Warp Exception on (GPC 0, TPC 1, SM 0): Out Of Range Address
+[Thu Nov 19 07:20:44 2026] NVRM: Xid (PCI:0000:0f:00): 43, pid=5001, name=python3, Ch 00000008
+[Thu Nov 19 07:31:09 2026] NVRM: Xid (PCI:0000:4e:00): 74, pid=4243, name=python, NVLink: fatal error detected on link 3(0x0, 0x0, 0x10000, 0x0, 0x0, 0x0, 0x0)
+[Thu Nov 19 07:31:10 2026] NVRM: Xid (PCI:0000:4e:00): 74, pid=4243, name=python, NVLink: fatal error detected on link 7(0x0, 0x0, 0x10000, 0x0, 0x0, 0x0, 0x0)
+[Thu Nov 19 07:44:51 2026] NVRM: Xid (PCI:0000:47:00): 79, pid='<unknown>', name=<unknown>, GPU has fallen off the bus.
+[Thu Nov 19 07:44:51 2026] NVRM: GPU 0000:47:00.0: GPU has fallen off the bus.

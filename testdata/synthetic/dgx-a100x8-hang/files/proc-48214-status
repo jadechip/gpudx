@@ -1,0 +1,12 @@
+Name:	python3
+Umask:	0022
+State:	S (sleeping)
+Tgid:	48214
+Ngid:	0
+Pid:	48214
+PPid:	48190
+TracerPid:	0
+Uid:	1000	1000	1000	1000
+Gid:	1000	1000	1000	1000
+NSpid:	48214
+Threads:	42

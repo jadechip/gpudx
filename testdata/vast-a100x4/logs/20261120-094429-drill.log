@@ -1,0 +1,1638 @@
+W1120 09:44:30.742000 9442 torch/distributed/run.py:982] 
+W1120 09:44:30.742000 9442 torch/distributed/run.py:982] *****************************************
+W1120 09:44:30.742000 9442 torch/distributed/run.py:982] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W1120 09:44:30.742000 9442 torch/distributed/run.py:982] *****************************************
+09:44:34 [rank 2] world=4 node=38af56512508 pod=38af56512508 gpu=GPU-340fe3aa-b6a5-2c4a-f4ed-f844cdbcf8c2 backend=nccl attempt=0
+09:44:34 [rank 1] world=4 node=38af56512508 pod=38af56512508 gpu=GPU-eea9343d-8510-ccab-7430-b8b2790e46f5 backend=nccl attempt=0
+09:44:34 [rank 0] world=4 node=38af56512508 pod=38af56512508 gpu=GPU-fd7d192a-6ac3-ae3c-0105-6d66ffafd645 backend=nccl attempt=0
+09:44:34 [rank 3] world=4 node=38af56512508 pod=38af56512508 gpu=GPU-808df975-5fbc-99f8-d1fe-b72a9d08c85f backend=nccl attempt=0
+38af56512508:9511:9511 [0] NCCL INFO ncclOsDlopen(libnccl-env.so) failed: libnccl-env.so: cannot open shared object file: No such file or directory
+38af56512508:9511:9511 [0] NCCL INFO ENV/Plugin: Could not find: libnccl-env.so
+38af56512508:9511:9511 [0] NCCL INFO cudaDriverVersion 13020
+38af56512508:9511:9511 [0] NCCL INFO NCCL version 2.30.7+cuda13.3
+38af56512508:9511:9511 [0] NCCL INFO NCCL git version HEAD a5187fa2e
+38af56512508:9514:9514 [3] NCCL INFO ncclOsDlopen(libnccl-env.so) failed: libnccl-env.so: cannot open shared object file: No suc38af56512508:9513:9513 [2] NCCL INFO ncclOsDlopen(libnccl-env.so) failed: libnccl-env.so: cannot open shared object file: No such file or directory
+h file or directory
+38af56512508:9514:9514 [3] NCCL INFO ENV/Plugin: Could not find: libnccl-env.so
+38af56512508:9513:9513 [2] NCCL INFO ENV/Plugin: Could not find: libnccl-env.so
+38af56512508:9512:9512 [1] NCCL INFO ncclOsDlopen(libnccl-env.so) failed: libnccl-env.so: cannot open shared object file: No such file or directory
+38af56512508:9512:9512 [1] NCCL INFO ENV/Plugin: Could not find: libnccl-env.so
+38af56512508:9514:9514 [3] NCCL INFO cudaDriverVersion 13020
+38af56512508:9513:9513 [2] NCCL INFO cudaDriverVersion 13020
+38af56512508:9512:9512 [1] NCCL INFO cudaDriverVersion 13020
+38af56512508:9513:9513 [2] NCCL INFO NCCL version 2.30.7+cuda13.3
+38af56512508:9513:9513 [2] NCCL INFO NCCL git version HEAD a5187fa2e
+38af56512508:9514:9514 [3] NCCL INFO NCCL version 2.30.7+cuda13.3
+38af56512508:9514:9514 [3] NCCL INFO NCCL git version HEAD a5187fa2e
+38af56512508:9512:9512 [1] NCCL INFO NCCL version 2.30.7+cuda13.3
+38af56512508:9512:9512 [1] NCCL INFO NCCL git version HEAD a5187fa2e
+38af56512508:9512:9512 [1] NCCL INFO ncclOsDlopen(libnccl-net.so) failed: libnccl-net.so: cannot open shared object file: No suc38af56512508:9514:9514 [3] NCCL INFO ncclOsDlopen(libnccl-net.so) failed: libnccl-net.so: cannot open shared object file: No such file or directory
+h file or directory
+38af56512508:9514:9514 [3] NCCL INFO NET/Plugin: Could not find: libnccl-net.so
+38af56512508:9512:9512 [1] NCCL INFO NET/Plugin: Could not find: libnccl-net.so
+38af56512508:9512:9512 [1] NCCL INFO Count not open libibverbs.so
+38af56512508:9514:9514 [3] NCCL INFO Count not open libibverbs.so
+38af56512508:9514:9514 [3] NCCL INFO dlvsym failed on mlx5dv_get_data_direct_sysfs_path - /lib/x86_64-linux-gnu/libmlx5.so.1: un38af56512508:9512:9512 [1] NCCL INFO dlvsym failed on mlx5dv_get_data_direct_sysfs_path - /lib/x86_64-linux-gnu/libmlx5.so.1: undefined symbol: mlx5dv_get_data_direct_sysfs_path, version MLX5_1.25 version MLX5_1.25
+defined symbol: mlx5dv_get_data_direct_sysfs_path, version MLX5_1.25 version MLX5_1.25
+38af56512508:9514:9514 [3] NCCL INFO dlvsym failed on mlx5dv_reg_dmabuf_mr - /lib/x86_64-linux-gnu/libmlx5.so.1: undefined symbo38af56512508:9512:9512 [1] NCCL INFO dlvsym failed on mlx5dv_reg_dmabuf_mr - /lib/x86_64-linux-gnu/libmlx5.so.1: undefined symbol: mlx5dv_reg_dmabuf_mr, version MLX5_1.25 version MLX5_1.25
+l: mlx5dv_reg_dmabuf_mr, version MLX5_1.25 version MLX5_1.25
+38af56512508:9514:9514 [3] NCCL INFO NET/IB : No device found.
+38af56512508:9512:9512 [1] NCCL INFO NET/IB : No device found.
+38af56512508:9512:9512 [1] NCCL INFO NET/IB : Using [RO]; OOB eth0:172.17.0.3<0>
+38af56512508:9514:9514 [3] NCCL INFO NET/IB : Using [RO]; OOB eth0:172.17.0.3<0>
+38af56512508:9514:9514 [3] NCCL INFO Failed to initialize NET plugin IB
+38af56512508:9512:9512 [1] NCCL INFO Failed to initialize NET plugin IB
+38af56512508:9511:9511 [0] NCCL INFO ncclOsDlopen(libnccl-net.so) failed: libnccl-net.so: cannot open shared object file: No such file or directory
+38af56512508:9511:9511 [0] NCCL INFO NET/Plugin: Could not find: libnccl-net.so
+38af56512508:9512:9512 [1] NCCL INFO NET/Socket : Using [0]eth0:172.17.0.3<0>
+38af56512508:9514:9514 [3] NCCL INFO NET/Socket : Using [0]eth0:172.17.0.3<0>
+38af56512508:9514:9514 [3] NCCL INFO Initialized NET plugin Socket
+38af56512508:9512:9512 [1] NCCL INFO Initialized NET plugin Socket
+38af56512508:9511:9511 [0] NCCL INFO Count not open libibverbs.so
+38af56512508:9512:9512 [1] NCCL INFO Assigned NET plugin Socket to comm
+38af56512508:9514:9514 [3] NCCL INFO Assigned NET plugin Socket to comm
+38af56512508:9514:9514 [3] NCCL INFO ncclOsDlopen(libnccl-rma.so) failed: libnccl-rma.so: cannot open shared object file: No suc38af56512508:9512:9512 [1] NCCL INFO ncclOsDlopen(libnccl-rma.so) failed: libnccl-rma.so: cannot open shared object file: No such file or directory
+h file or directory
+38af56512508:9512:9512 [1] NCCL INFO RMA/Plugin: Could not find: libnccl-rma.so
+38af56512508:9514:9514 [3] NCCL INFO RMA/Plugin: Could not find: libnccl-rma.so
+38af56512508:9514:9514 [3] NCCL INFO RMA/Plugin: Failed to load external plugin libnccl-rma.so, dlHandle: (nil), ncclRma: (nil)
+38af56512508:9512:9512 [1] NCCL INFO RMA/Plugin: Failed to load external plugin libnccl-rma.so, dlHandle: (nil), ncclRma: (nil)
+38af56512508:9514:9514 [3] NCCL INFO RMA/Plugin: Failed to initialize any plugin
+38af56512508:9512:9512 [1] NCCL INFO RMA/Plugin: Failed to initialize any plugin
+38af56512508:9512:9512 [1] NCCL INFO ncclOsDlopen(libnccl-gin.so) failed: libnccl-gin.so: cannot open shared object file: No suc38af56512508:9514:9514 [3] NCCL INFO ncclOsDlopen(libnccl-gin.so) failed: libnccl-gin.so: cannot open shared object file: No such file or directory
+h file or directory
+38af56512508:9514:9514 [3] NCCL INFO GIN/Plugin: Could not find: libnccl-gin.so
+38af56512508:9512:9512 [1] NCCL INFO GIN/Plugin: Could not find: libnccl-gin.so
+38af56512508:9512:9512 [1] NCCL INFO GIN/Plugin: Failed to load external plugin libnccl-gin.so, dlHandle: (nil), ncclGin: (nil)
+38af56512508:9514:9514 [3] NCCL INFO GIN/Plugin: Failed to load external plugin libnccl-gin.so, dlHandle: (nil), ncclGin: (nil)
+38af56512508:9512:9512 [1] NCCL INFO GIN/Plugin: Failed to initialize any GIN plugin
+38af56512508:9514:9514 [3] NCCL INFO GIN/Plugin: Failed to initialize any GIN plugin
+38af56512508:9512:9512 [1] NCCL INFO Using network Socket
+38af56512508:9514:9514 [3] NCCL INFO Using network Socket
+38af56512508:9513:9513 [2] NCCL INFO ncclOsDlopen(libnccl-net.so) failed: libnccl-net.so: cannot open shared object file: No such file or directory
+38af56512508:9513:9513 [2] NCCL INFO NET/Plugin: Could not find: libnccl-net.so
+38af56512508:9512:9512 [1] NCCL INFO Loaded NVML from libnvidia-ml.so.1
+38af56512508:9514:9514 [3] NCCL INFO Loaded NVML from libnvidia-ml.so.1
+38af56512508:9513:9513 [2] NCCL INFO Count not open libibverbs.so
+38af56512508:9511:9511 [0] NCCL INFO dlvsym failed on mlx5dv_get_data_direct_sysfs_path - /lib/x86_64-linux-gnu/libmlx5.so.1: undefined symbol: mlx5dv_get_data_direct_sysfs_path, version MLX5_1.25 version MLX5_1.25
+38af56512508:9511:9511 [0] NCCL INFO dlvsym failed on mlx5dv_reg_dmabuf_mr - /lib/x86_64-linux-gnu/libmlx5.so.1: undefined symbol: mlx5dv_reg_dmabuf_mr, version MLX5_1.25 version MLX5_1.25
+38af56512508:9513:9513 [2] NCCL INFO dlvsym failed on mlx5dv_get_data_direct_sysfs_path - /lib/x86_64-linux-gnu/libmlx5.so.1: undefined symbol: mlx5dv_get_data_direct_sysfs_path, version MLX5_1.25 version MLX5_1.25
+38af56512508:9513:9513 [2] NCCL INFO dlvsym failed on mlx5dv_reg_dmabuf_mr - /lib/x86_64-linux-gnu/libmlx5.so.1: undefined symbol: mlx5dv_reg_dmabuf_mr, version MLX5_1.25 version MLX5_1.25
+38af56512508:9513:9513 [2] NCCL INFO NET/IB : No device found.
+38af56512508:9511:9511 [0] NCCL INFO NET/IB : No device found.
+38af56512508:9513:9513 [2] NCCL INFO NET/IB : Using [RO]; OOB eth0:172.17.0.3<0>
+38af56512508:9511:9511 [0] NCCL INFO NET/IB : Using [RO]; OOB eth0:172.17.0.3<0>
+38af56512508:9513:9513 [2] NCCL INFO Failed to initialize NET plugin IB
+38af56512508:9511:9511 [0] NCCL INFO Failed to initialize NET plugin IB
+38af56512508:9513:9513 [2] NCCL INFO NET/Socket : Using [0]eth0:172.17.0.3<0>
+38af56512508:9513:9513 [2] NCCL INFO Initialized NET plugin Socket
+38af56512508:9511:9511 [0] NCCL INFO NET/Socket : Using [0]eth0:172.17.0.3<0>
+38af56512508:9511:9511 [0] NCCL INFO Initialized NET plugin Socket
+38af56512508:9513:9513 [2] NCCL INFO Assigned NET plugin Socket to comm
+38af56512508:9511:9511 [0] NCCL INFO Assigned NET plugin Socket to comm
+38af56512508:9513:9513 [2] NCCL INFO ncclOsDlopen(libnccl-rma.so) failed: libnccl-rma.so: cannot open shared object file: No such file or directory
+38af56512508:9513:9513 [2] NCCL INFO RMA/Plugin: Could not find: libnccl-rma.so
+38af56512508:9513:9513 [2] NCCL INFO RMA/Plugin: Failed to load external plugin libnccl-rma.so, dlHandle: (nil), ncclRma: (nil)
+38af56512508:9513:9513 [2] NCCL INFO RMA/Plugin: Failed to initialize any plugin
+38af56512508:9511:9511 [0] NCCL INFO ncclOsDlopen(libnccl-rma.so) failed: libnccl-rma.so: cannot open shared object file: No such file or directory
+38af56512508:9511:9511 [0] NCCL INFO RMA/Plugin: Could not find: libnccl-rma.so
+38af56512508:9511:9511 [0] NCCL INFO RMA/Plugin: Failed to load external plugin libnccl-rma.so, dlHandle: (nil), ncclRma: (nil)
+38af56512508:9511:9511 [0] NCCL INFO RMA/Plugin: Failed to initialize any plugin
+38af56512508:9513:9513 [2] NCCL INFO ncclOsDlopen(libnccl-gin.so) failed: libnccl-gin.so: cannot open shared object file: No such file or directory
+38af56512508:9513:9513 [2] NCCL INFO GIN/Plugin: Could not find: libnccl-gin.so
+38af56512508:9513:9513 [2] NCCL INFO GIN/Plugin: Failed to load external plugin libnccl-gin.so, dlHandle: (nil), ncclGin: (nil)
+38af56512508:9513:9513 [2] NCCL INFO GIN/Plugin: Failed to initialize any GIN plugin
+38af56512508:9513:9513 [2] NCCL INFO Using network Socket
+38af56512508:9511:9511 [0] NCCL INFO ncclOsDlopen(libnccl-gin.so) failed: libnccl-gin.so: cannot open shared object file: No such file or directory
+38af56512508:9513:9513 [2] NCCL INFO Loaded NVML from libnvidia-ml.so.1
+38af56512508:9511:9511 [0] NCCL INFO GIN/Plugin: Could not find: libnccl-gin.so
+38af56512508:9511:9511 [0] NCCL INFO GIN/Plugin: Failed to load external plugin libnccl-gin.so, dlHandle: (nil), ncclGin: (nil)
+38af56512508:9511:9511 [0] NCCL INFO GIN/Plugin: Failed to initialize any GIN plugin
+38af56512508:9511:9511 [0] NCCL INFO Using network Socket
+38af56512508:9511:9511 [0] NCCL INFO Loaded NVML from libnvidia-ml.so.1
+38af56512508:9511:9511 [0] NCCL INFO [Rank 0] ncclCommInitRankConfig comm 0x2a667b00 rank 0 nranks 4 cudaDev 0 nvmlDev 0 busId 1000 commId 0x2abeae518a813b42 - Init START
+38af56512508:9513:9513 [2] NCCL INFO [Rank 2] ncclCommInitRankConfig comm 0xca3e570 rank 2 nranks 4 cudaDev 2 nvmlDev 2 busId 41000 commId 0x2abeae518a813b42 - Init START
+38af56512508:9514:9514 [3] NCCL INFO [Rank 3] ncclCommInitRankConfig comm 0x422f07a0 rank 3 nranks 4 cudaDev 3 nvmlDev 3 busId 61000 commId 0x2abeae518a813b42 - Init START
+38af56512508:9514:9514 [3] NCCL INFO RAS client listening socket at ::1<28028>
+38af56512508:9512:9512 [1] NCCL INFO [Rank 1] ncclCommInitRankConfig comm 0x3b77c4e0 rank 1 nranks 4 cudaDev 1 nvmlDev 1 busId 22000 commId 0x2abeae518a813b42 - Init START
+38af56512508:9511:9511 [0] NCCL INFO RAS client listening socket at ::1<28028>
+38af56512508:9513:9513 [2] NCCL INFO RAS client listening socket at ::1<28028>
+38af56512508:9512:9512 [1] NCCL INFO RAS client listening socket at ::1<28028>
+38af56512508:9513:9513 [2] NCCL INFO NET/Socket : GPU Direct RDMA Disabled for HCA 0 'eth0'
+38af56512508:9514:9514 [3] NCCL INFO NET/Socket : GPU Direct RDMA Disabled for HCA 0 'eth0'
+38af56512508:9511:9511 [0] NCCL INFO NET/Socket : GPU Direct RDMA Disabled for HCA 0 'eth0'
+38af56512508:9512:9512 [1] NCCL INFO NET/Socket : GPU Direct RDMA Disabled for HCA 0 'eth0'
+38af56512508:9513:9513 [2] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 2 is 0-63. (GPU affinity = 0-63 ; CPU affinity = 0-127).
+38af56512508:9513:9513 [2] NCCL INFO NVLS multicast support is not available on dev 2
+38af56512508:9513:9513 [2] NCCL INFO Rank 2: 1 Net devices
+38af56512508:9513:9513 [2] NCCL INFO Rank 2: 0 CollNet devices
+38af56512508:9514:9514 [3] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 3 is 0-63. (GPU affinity = 0-63 ; CPU affinity = 0-127).
+38af56512508:9514:9514 [3] NCCL INFO NVLS multicast support is not available on dev 3
+38af56512508:9514:9514 [3] NCCL INFO Rank 3: 1 Net devices
+38af56512508:9514:9514 [3] NCCL INFO Rank 3: 0 CollNet devices
+38af56512508:9512:9512 [1] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 1 is 0-63. (GPU affinity = 0-63 ; CPU affinity = 0-127).
+38af56512508:9512:9512 [1] NCCL INFO NVLS multicast support is not available on dev 1
+38af56512508:9511:9511 [0] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 0 is 0-63. (GPU affinity = 0-63 ; CPU affinity = 038af56512508:9512:9512 [1] NCCL INFO Rank 1: 1 Net devices
+-127).
+38af56512508:9512:9512 [1] NCCL INFO Rank 1: 0 CollNet devices
+38af56512508:9511:9511 [0] NCCL INFO NVLS multicast support is not available on dev 0
+38af56512508:9511:9511 [0] NCCL INFO Rank 0: 1 Net devices
+38af56512508:9511:9511 [0] NCCL INFO Rank 0: 0 CollNet devices
+38af56512508:9513:9513 [2] NCCL INFO comm 0xca3e570 rank 2 nRanks 4 nNodes 1 localRanks 4 localRank 2 MNNVL 0
+38af56512508:9512:9512 [1] NCCL INFO comm 0x3b77c4e0 rank 1 nRanks 4 nNodes 1 localRanks 4 localRank 1 MNNVL 0
+38af56512508:9511:9511 [0] NCCL INFO Local Net device counts across ranks: min 1 max 1
+38af56512508:9514:9514 [3] NCCL INFO comm 0x422f07a0 rank 3 nRanks 4 nNodes 1 localRanks 4 localRank 3 MNNVL 0
+38af56512508:9511:9511 [0] NCCL INFO Local CollNet device counts across ranks: min 0 max 0
+38af56512508:9511:9511 [0] NCCL INFO comm 0x2a667b00 rank 0 nRanks 4 nNodes 1 localRanks 4 localRank 0 MNNVL 0
+38af56512508:9512:9512 [1] NCCL INFO Trees [0] 2/-1/-1->1->0 [1] 2/-1/-1->1->0 [2] 2/-1/-1->1->0 [3] 2/-1/-1->1->0
+38af56512508:9513:9513 [2] NCCL INFO Trees [0] 3/-1/-1->2->1 [1] 3/-1/-1->2->1 [2] 3/-1/-1->2->1 [3] 3/-1/-1->2->1
+38af56512508:9512:9512 [1] NCCL INFO P2P Chunksize set to 131072
+38af56512508:9514:9514 [3] NCCL INFO Trees [0] -1/-1/-1->3->2 [1] -1/-1/-1->3->2 [2] -1/-1/-1->3->2 [3] -1/-1/-1->3->2
+38af56512508:9511:9511 [0] NCCL INFO Channel 00/04 : 0 1 2 3
+38af56512508:9513:9513 [2] NCCL INFO P2P Chunksize set to 131072
+38af56512508:9511:9511 [0] NCCL INFO Channel 01/04 : 0 1 2 3
+38af56512508:9514:9514 [3] NCCL INFO P2P Chunksize set to 131072
+38af56512508:9511:9511 [0] NCCL INFO Channel 02/04 : 0 1 2 3
+38af56512508:9511:9511 [0] NCCL INFO Channel 03/04 : 0 1 2 3
+38af56512508:9511:9511 [0] NCCL INFO Trees [0] 1/-1/-1->0->-1 [1] 1/-1/-1->0->-1 [2] 1/-1/-1->0->-1 [3] 1/-1/-1->0->-1
+38af56512508:9511:9511 [0] NCCL INFO P2P Chunksize set to 131072
+38af56512508:9511:9511 [0] NCCL INFO ncclOsDlopen(libnccl-profiler.so) failed: libnccl-profiler.so: cannot open shared object file: No such file or directory
+38af56512508:9511:9511 [0] NCCL INFO PROFILER/Plugin: Could not find: libnccl-profiler.so
+38af56512508:9511:9511 [0] NCCL INFO Check P2P Type isAllDirectP2p 0 directMode 0 isAllCudaP2p 1
+38af56512508:9514:9514 [3] NCCL INFO ncclOsDlopen(libnccl-profiler.so) failed: libnccl-profiler.so: cannot open shared object fi38af56512508:9513:9513 [2] NCCL INFO ncclOsDlopen(libnccl-profiler.so) failed: libnccl-profiler.so: cannot open shared object fi38af56512508:9512:9512 [1] NCCL INFO ncclOsDlopen(libnccl-profiler.so) failed: libnccl-profiler.so: cannot open shared object file: No such file or directory
+le: No such file or directory
+le: No such file or directory
+38af56512508:9514:9514 [3] NCCL INFO PROFILER/Plugin: Could not find: libnccl-profiler.so
+38af56512508:9512:9512 [1] NCCL INFO PROFILER/Plugin: Could not find: libnccl-profiler.so
+38af56512508:9513:9513 [2] NCCL INFO PROFILER/Plugin: Could not find: libnccl-profiler.so
+38af56512508:9514:9514 [3] NCCL INFO Check P2P Type isAllDirectP2p 0 directMode 0 isAllCudaP2p 1
+38af56512508:9512:9512 [1] NCCL INFO Check P2P Type isAllDirectP2p 0 directMode 0 isAllCudaP2p 1
+38af56512508:9513:9513 [2] NCCL INFO Check P2P Type isAllDirectP2p 0 directMode 0 isAllCudaP2p 1
+38af56512508:9511:9551 [0] NCCL INFO [Proxy Service] Device 0 CPU core 58
+38af56512508:9514:9554 [0] NCCL INFO [Proxy Service] Device 3 CPU core 56
+38af56512508:9514:9554 [3] NCCL INFO proxy listening socket at 172.17.0.3<55761>
+38af56512508:9513:9553 [0] NCCL INFO [Proxy Service] Device 2 CPU core 46
+38af56512508:9511:9555 [0] NCCL INFO [Proxy Service UDS] Device 0 CPU core 31
+38af56512508:9513:9553 [2] NCCL INFO proxy listening socket at 172.17.0.3<56515>
+38af56512508:9511:9551 [0] NCCL INFO proxy listening socket at 172.17.0.3<48853>
+38af56512508:9514:9558 [0] NCCL INFO [Proxy Service UDS] Device 3 CPU core 40
+38af56512508:9512:9556 [0] NCCL INFO [Proxy Service UDS] Device 1 CPU core 55
+38af56512508:9512:9552 [0] NCCL INFO [Proxy Service] Device 1 CPU core 46
+38af56512508:9513:9557 [0] NCCL INFO [Proxy Service UDS] Device 2 CPU core 55
+38af56512508:9512:9552 [1] NCCL INFO proxy listening socket at 172.17.0.3<51309>
+38af56512508:9511:9511 [0] NCCL INFO ncclOsDlopen(libnccl-tuner.so) failed: libnccl-tuner.so: cannot open shared object file: No such file or directory
+38af56512508:9511:9511 [0] NCCL INFO TUNER/Plugin: Could not find: libnccl-tuner.so
+38af56512508:9511:9511 [0] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512
+38af56512508:9511:9511 [0] NCCL INFO 4 coll channels, 4 collnet channels, 0 nvls channels, 4 p2p channels, 2 p2p channels per peer
+38af56512508:9511:9511 [0] NCCL INFO CC Off, workFifoBytes 1048576
+38af56512508:9512:9512 [1] NCCL INFO ncclOsDlopen(libnccl-tuner.so) failed: libnccl-tuner.so: cannot open shared object file: No such file or directory
+38af56512508:9512:9512 [1] NCCL INFO TUNER/Plugin: Could not find: libnccl-tuner.so
+38af56512508:9512:9512 [1] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512
+38af56512508:9512:9512 [1] NCCL INFO 4 coll channels, 4 collnet channels, 0 nvls channels, 4 p2p channels, 2 p2p channels per peer
+38af56512508:9513:9513 [2] NCCL INFO ncclOsDlopen(libnccl-tuner.so) failed: libnccl-tuner.so: cannot open shared object file: No such file or directory
+38af56512508:9513:9513 [2] NCCL INFO TUNER/Plugin: Could not find: libnccl-tuner.so
+38af56512508:9513:9513 [2] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512
+38af56512508:9513:9513 [2] NCCL INFO 4 coll channels, 4 collnet channels, 0 nvls channels, 4 p2p channels, 2 p2p channels per peer
+38af56512508:9514:9514 [3] NCCL INFO ncclOsDlopen(libnccl-tuner.so) failed: libnccl-tuner.so: cannot open shared object file: No such file or directory
+38af56512508:9514:9514 [3] NCCL INFO TUNER/Plugin: Could not find: libnccl-tuner.so
+38af56512508:9514:9514 [3] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512
+38af56512508:9514:9514 [3] NCCL INFO 4 coll channels, 4 collnet channels, 0 nvls channels, 4 p2p channels, 2 p2p channels per peer
+38af56512508:9513:9513 [2] NCCL INFO ncclCommInitRankConfig comm 0xca3e570 rank 2 nranks 4 cudaDev 2 nvmlDev 2 busId 41000 commId 0x2abeae518a813b42 - Init COMPLETE
+38af56512508:9513:9513 [2] NCCL INFO Init timings - ncclCommInitRankConfig: rank 2 nranks 4 total 0.34 (kernels 0.21, alloc 0.0638af56512508:9511:9511 [0] NCCL INFO ncclCommInitRankConfig comm 0x2a667b00 rank 0 nranks 4 cudaDev 0 nvmlDev 0 busId 1000 commI, bootstrap 0.00, allgathers 0.00, topo 0.04, graphs 0.00, connections 0.01, rest 0.00)
+d 0x2abeae518a813b42 - Init COMPLETE
+38af56512508:9511:9511 [0] NCCL INFO Init timings - ncclCommInitRankConfig: rank 0 nranks 4 total 0.34 (kernels 0.22, alloc 0.06, bootstrap 0.01, allgathers 0.00, topo 0.05, graphs 0.00, connections 0.01, rest 0.00)
+38af56512508:9512:9512 [1] NCCL INFO ncclCommInitRankConfig comm 0x3b77c4e0 rank 1 nranks 4 cudaDev 1 nvmlDev 1 busId 22000 commId 0x2abeae518a813b42 - Init COMPLETE
+38af56512508:9512:9512 [1] NCCL INFO Init timings - ncclCommInitRankConfig: rank 1 nranks 4 total 0.34 (kernels 0.21, alloc 0.07, bootstrap 0.00, allgathers 0.00, topo 0.05, graphs 0.00, connections 0.01, rest 0.00)
+38af56512508:9514:9514 [3] NCCL INFO ncclCommInitRankConfig comm 0x422f07a0 rank 3 nranks 4 cudaDev 3 nvmlDev 3 busId 61000 commId 0x2abeae518a813b42 - Init COMPLETE
+38af56512508:9514:9514 [3] NCCL INFO Init timings - ncclCommInitRankConfig: rank 3 nranks 4 total 0.34 (kernels 0.21, alloc 0.07, bootstrap 0.00, allgathers 0.00, topo 0.04, graphs 0.00, connections 0.01, rest 0.00)
+[W1120 09:44:34.898158749 Utils.hpp:137] Warning: Environment variable TORCH_NCCL_TRACE_BUFFER_SIZE is deprecated; use TORCH_FR_BUFFER_SIZE instead (function operator())
+[W1120 09:44:34.898227099 Utils.hpp:137] Warning: Environment variable TORCH_NCCL_TRACE_BUFFER_SIZE is deprecated; use TORCH_FR_BUFFER_SIZE instead (function operator())
+[W1120 09:44:34.898429864 Utils.hpp:137] Warning: Environment variable TORCH_NCCL_TRACE_BUFFER_SIZE is deprecated; use TORCH_FR_BUFFER_SIZE instead (function operator())
+[W1120 09:44:34.898457887 Utils.hpp:137] Warning: Environment variable TORCH_NCCL_TRACE_BUFFER_SIZE is deprecated; use TORCH_FR_BUFFER_SIZE instead (function operator())
+09:44:34 [rank 0] process group up (collective timeout 600s)
+09:44:34 [rank 1] process group up (collective timeout 600s)
+09:44:34 [rank 2] process group up (collective timeout 600s)
+09:44:34 [rank 3] process group up (collective timeout 600s)
+38af56512508:9512:9512 [1] NCCL INFO Symmetric VA size=40GB
+38af56512508:9512:9512 [1] NCCL INFO Channel 00 : 1[1] -> 2[2] via SHM/direct
+38af56512508:9512:9512 [1] NCCL INFO Channel 01 : 1[1] -> 2[2] via SHM/direct
+38af56512508:9512:9512 [1] NCCL INFO Channel 02 : 1[1] -> 2[2] via SHM/direct
+38af56512508:9512:9512 [1] NCCL INFO Channel 03 : 1[1] -> 2[2] via SHM/direct
+38af56512508:9514:9514 [3] NCCL INFO Symmetric VA size=40GB
+38af56512508:9514:9514 [3] NCCL INFO Channel 00 : 3[3] -> 0[0] via SHM/direct
+38af56512508:9514:9514 [3] NCCL INFO Channel 01 : 3[3] -> 0[0] via SHM/direct
+38af56512508:9514:9514 [3] NCCL INFO Channel 02 : 3[3] -> 0[0] via SHM/direct
+38af56512508:9514:9514 [3] NCCL INFO Channel 03 : 3[3] -> 0[0] via SHM/direct
+38af56512508:9511:9511 [0] NCCL INFO Symmetric VA size=40GB
+38af56512508:9511:9511 [0] NCCL INFO Channel 00 : 0[0] -> 1[1] via SHM/direct
+38af56512508:9511:9511 [0] NCCL INFO Channel 01 : 0[0] -> 1[1] via SHM/direct
+38af56512508:9511:9511 [0] NCCL INFO Channel 02 : 0[0] -> 1[1] via SHM/direct
+38af56512508:9511:9511 [0] NCCL INFO Channel 03 : 0[0] -> 1[1] via SHM/direct
+38af56512508:9513:9513 [2] NCCL INFO Symmetric VA size=40GB
+38af56512508:9513:9513 [2] NCCL INFO Channel 00 : 2[2] -> 3[3] via SHM/direct
+38af56512508:9513:9513 [2] NCCL INFO Channel 01 : 2[2] -> 3[3] via SHM/direct
+38af56512508:9513:9513 [2] NCCL INFO Channel 02 : 2[2] -> 3[3] via SHM/direct
+38af56512508:9513:9513 [2] NCCL INFO Channel 03 : 2[2] -> 3[3] via SHM/direct
+38af56512508:9514:9514 [3] NCCL INFO Connected all rings, use ring PXN 0 GDR 1
+38af56512508:9511:9511 [0] NCCL INFO Connected all rings, use ring PXN 0 GDR 1
+38af56512508:9513:9513 [2] NCCL INFO Connected all rings, use ring PXN 0 GDR 1
+38af56512508:9512:9512 [1] NCCL INFO Connected all rings, use ring PXN 0 GDR 1
+09:44:36 [rank 0] no checkpoint found, starting from step 009:44:36 [rank 2] no checkpoint found, starting from step 0
+
+09:44:36 [rank 3] no checkpoint found, starting from step 009:44:36 [rank 1] no checkpoint found, starting from step 0
+
+09:44:36 [rank 3] step 0 loss 0.43275 step_time 438 ms
+09:44:36 [rank 0] step 0 loss 0.43267 step_time 438 ms
+09:44:36 [rank 2] step 0 loss 0.43276 step_time 439 ms
+09:44:37 [rank 1] step 0 loss 0.43264 step_time 443 ms
+09:44:42 [rank 0] step 50 loss 0.43239 step_time 119 ms09:44:42 [rank 3] step 50 loss 0.43235 step_time 119 ms
+
+09:44:42 [rank 2] step 50 loss 0.43227 step_time 119 ms
+09:44:42 [rank 1] step 50 loss 0.43239 step_time 119 ms
+09:44:49 [rank 3] step 100 loss 0.43178 step_time 121 ms
+09:44:49 [rank 0] step 100 loss 0.43181 step_time 131 ms
+09:44:49 [rank 2] step 100 loss 0.43169 step_time 118 ms
+09:44:49 [rank 1] step 100 loss 0.43163 step_time 136 ms
+09:44:54 [rank 3] step 150 loss 0.42556 step_time 119 ms
+09:44:54 [rank 2] step 150 loss 0.42552 step_time 119 ms09:44:54 [rank 1] step 150 loss 0.42549 step_time 119 ms
+
+09:44:54 [rank 0] step 150 loss 0.42550 step_time 120 ms
+09:45:01 [rank 0] step 200 loss 0.42012 step_time 125 ms
+09:45:01 [rank 1] step 200 loss 0.42013 step_time 131 ms09:45:01 [rank 3] step 200 loss 0.42018 step_time 120 ms
+
+09:45:01 [rank 2] step 200 loss 0.42017 step_time 117 ms
+09:45:07 [rank 0] step 250 loss 0.41584 step_time 120 ms
+09:45:07 [rank 3] step 250 loss 0.41572 step_time 120 ms
+09:45:07 [rank 2] step 250 loss 0.41580 step_time 120 ms
+09:45:07 [rank 1] step 250 loss 0.41579 step_time 120 ms
+09:45:13 [rank 0] step 300 loss 0.41305 step_time 131 ms
+09:45:13 [rank 1] step 300 loss 0.41304 step_time 134 ms
+09:45:13 [rank 2] step 300 loss 0.41307 step_time 118 ms
+09:45:13 [rank 3] step 300 loss 0.41308 step_time 118 ms
+09:45:19 [rank 0] step 350 loss 0.40837 step_time 120 ms
+09:45:19 [rank 1] step 350 loss 0.40832 step_time 120 ms
+09:45:19 [rank 3] step 350 loss 0.40831 step_time 121 ms
+09:45:19 [rank 2] step 350 loss 0.40846 step_time 121 ms
+09:45:25 [rank 0] step 400 loss 0.40667 step_time 124 ms
+09:45:25 [rank 1] step 400 loss 0.40676 step_time 131 ms
+09:45:25 [rank 3] step 400 loss 0.40677 step_time 119 ms
+09:45:25 [rank 2] step 400 loss 0.40667 step_time 119 ms
+09:45:31 [rank 3] step 450 loss 0.40267 step_time 120 ms
+09:45:31 [rank 2] step 450 loss 0.40255 step_time 120 ms
+09:45:31 [rank 1] step 450 loss 0.40261 step_time 120 ms
+09:45:31 [rank 0] step 450 loss 0.40270 step_time 120 ms
+09:45:37 [rank 3] step 500 loss 0.39944 step_time 117 ms
+09:45:37 [rank 2] step 500 loss 0.39950 step_time 120 ms
+09:45:37 [rank 0] step 500 loss 0.39950 step_time 121 ms09:45:37 [rank 1] step 500 loss 0.39947 step_time 128 ms
+
+09:45:43 [rank 3] step 550 loss 0.39924 step_time 121 ms
+09:45:43 [rank 0] step 550 loss 0.39925 step_time 122 ms
+09:45:43 [rank 1] step 550 loss 0.39920 step_time 121 ms
+09:45:43 [rank 2] step 550 loss 0.39927 step_time 121 ms
+09:45:49 [rank 0] step 600 loss 0.39693 step_time 131 ms
+09:45:49 [rank 1] step 600 loss 0.39688 step_time 131 ms
+09:45:49 [rank 3] step 600 loss 0.39681 step_time 119 ms
+09:45:49 [rank 2] step 600 loss 0.39681 step_time 119 ms
+09:45:55 [rank 0] step 650 loss 0.39515 step_time 120 ms
+09:45:55 [rank 1] step 650 loss 0.39527 step_time 120 ms09:45:55 [rank 3] step 650 loss 0.39534 step_time 120 ms
+
+09:45:55 [rank 2] step 650 loss 0.39528 step_time 120 ms
+09:46:01 [rank 0] step 700 loss 0.39379 step_time 128 ms
+09:46:01 [rank 3] step 700 loss 0.39386 step_time 119 ms
+09:46:01 [rank 2] step 700 loss 0.39387 step_time 118 ms
+09:46:01 [rank 1] step 700 loss 0.39372 step_time 133 ms
+09:46:07 [rank 0] step 750 loss 0.39247 step_time 121 ms
+09:46:07 [rank 3] step 750 loss 0.39235 step_time 122 ms
+09:46:07 [rank 1] step 750 loss 0.39249 step_time 122 ms
+09:46:07 [rank 2] step 750 loss 0.39254 step_time 122 ms
+09:46:13 [rank 0] step 800 loss 0.39499 step_time 128 ms
+09:46:13 [rank 1] step 800 loss 0.39514 step_time 136 ms
+09:46:13 [rank 2] step 800 loss 0.39515 step_time 118 ms
+09:46:13 [rank 3] step 800 loss 0.39515 step_time 124 ms
+09:46:19 [rank 0] step 850 loss 0.40537 step_time 120 ms09:46:19 [rank 1] step 850 loss 0.40534 step_time 120 ms
+
+09:46:19 [rank 3] step 850 loss 0.40534 step_time 120 ms09:46:19 [rank 2] step 850 loss 0.40526 step_time 120 ms
+
+09:46:25 [rank 0] step 900 loss 0.38578 step_time 127 ms
+09:46:25 [rank 1] step 900 loss 0.38566 step_time 133 ms
+09:46:25 [rank 3] step 900 loss 0.38569 step_time 120 ms
+09:46:25 [rank 2] step 900 loss 0.38574 step_time 118 ms
+09:46:31 [rank 0] step 950 loss 0.38627 step_time 120 ms09:46:31 [rank 1] step 950 loss 0.38624 step_time 120 ms
+
+09:46:31 [rank 3] step 950 loss 0.38628 step_time 120 ms
+09:46:31 [rank 2] step 950 loss 0.38636 step_time 120 ms
+09:46:37 [rank 0] step 1000 loss 0.39017 step_time 127 ms
+09:46:37 [rank 1] step 1000 loss 0.39011 step_time 133 ms
+09:46:37 [rank 3] step 1000 loss 0.39014 step_time 122 ms
+09:46:37 [rank 2] step 1000 loss 0.39007 step_time 119 ms
+09:46:43 [rank 3] step 1050 loss 0.38262 step_time 120 ms
+09:46:43 [rank 2] step 1050 loss 0.38250 step_time 120 ms
+09:46:43 [rank 0] step 1050 loss 0.38252 step_time 120 ms
+09:46:43 [rank 1] step 1050 loss 0.38255 step_time 120 ms
+09:46:49 [rank 0] step 1100 loss 0.38258 step_time 128 ms
+09:46:49 [rank 1] step 1100 loss 0.38267 step_time 131 ms
+09:46:49 [rank 3] step 1100 loss 0.38257 step_time 118 ms
+09:46:49 [rank 2] step 1100 loss 0.38255 step_time 119 ms
+09:46:55 [rank 0] step 1150 loss 0.37965 step_time 121 ms
+09:46:55 [rank 1] step 1150 loss 0.37964 step_time 121 ms
+09:46:55 [rank 3] step 1150 loss 0.37954 step_time 121 ms
+09:46:55 [rank 2] step 1150 loss 0.37970 step_time 121 ms
+09:47:02 [rank 0] step 1200 loss 0.38716 step_time 130 ms
+09:47:02 [rank 3] step 1200 loss 0.38709 step_time 121 ms
+09:47:02 [rank 2] step 1200 loss 0.38695 step_time 117 ms
+09:47:02 [rank 1] step 1200 loss 0.38704 step_time 132 ms
+09:47:08 [rank 0] step 1250 loss 0.37816 step_time 122 ms
+09:47:08 [rank 3] step 1250 loss 0.37812 step_time 122 ms
+09:47:08 [rank 1] step 1250 loss 0.37807 step_time 123 ms
+09:47:08 [rank 2] step 1250 loss 0.37802 step_time 122 ms
+09:47:14 [rank 0] step 1300 loss 0.37832 step_time 134 ms
+09:47:14 [rank 1] step 1300 loss 0.37834 step_time 136 ms09:47:14 [rank 3] step 1300 loss 0.37823 step_time 124 ms
+
+09:47:14 [rank 2] step 1300 loss 0.37824 step_time 119 ms
+[rank0]:[E1120 09:57:15.445271319 ProcessGroupNCCL.cpp:741] [PG GUID 0(default_pg) Rank 0] Watchdog caught collective operation timeout: WorkNCCL(SeqNum=3940, OpType=ALLREDUCE, NumelIn=1049600, NumelOut=1049600, Timeout(ms)=600000) ran for 600021 milliseconds before timing out.
+[rank0]:[E1120 09:57:15.446756571 ProcessGroupNCCL.cpp:2591] Rank 0
+	 - [0] Timeout at collective: ALLREDUCE, #3942
+	 - To our best knowledge, the lagging/dead/mismatched ranks that caused the desync are:
+	   - [3] joined but didn't finish collective #3939 (count from 1)
+	 - Snapshot of ranks' latest states:
+	   #3939 started ranks:
+	     [3] started ALLREDUCE
+	   #3942 started ranks:
+	     [0, 1, 2] started ALLREDUCE
+[rank0]:[E1120 09:57:15.446768003 ProcessGroupNCCL.cpp:2390] [PG ID 0 PG GUID 0(default_pg) Rank 0]  failure detected by watchdog at work sequence id: 3940 PG status: last enqueued work: 3942, last started work: 3940 (ALLREDUCE), last completed work: 3939
+[rank0]:[E1120 09:57:15.447099904 ProcessGroupNCCL.cpp:788] Stack trace of the failed collective not found, potentially because FlightRecorder is disabled. You can enable it by setting TORCH_NCCL_TRACE_BUFFER_SIZE to a non-zero value.
+[rank0]:[E1120 09:57:15.447136513 ProcessGroupNCCL.cpp:2732] [PG ID 0 PG GUID 0(default_pg) Rank 0] First PG on this rank to signal dumping.
+[rank2]:[E1120 09:57:15.475554143 ProcessGroupNCCL.cpp:741] [PG GUID 0(default_pg) Rank 2] Watchdog caught collective operation timeout: WorkNCCL(SeqNum=3940, OpType=ALLREDUCE, NumelIn=1049600, NumelOut=1049600, Timeout(ms)=600000) ran for 600051 milliseconds before timing out.
+[rank2]:[E1120 09:57:15.478049354 ProcessGroupNCCL.cpp:2591] Rank 2
+	 - [2] Timeout at collective: ALLREDUCE, #3942
+	 - To our best knowledge, the lagging/dead/mismatched ranks that caused the desync are:
+	   - [3] joined but didn't finish collective #3939 (count from 1)
+	 - Snapshot of ranks' latest states:
+	   #3939 started ranks:
+	     [3] started ALLREDUCE
+	   #3942 started ranks:
+	     [0, 1, 2] started ALLREDUCE
+[rank2]:[E1120 09:57:15.478072307 ProcessGroupNCCL.cpp:2390] [PG ID 0 PG GUID 0(default_pg) Rank 2]  failure detected by watchdog at work sequence id: 3940 PG status: last enqueued work: 3942, last started work: 3940 (ALLREDUCE), last completed work: 3939
+[rank2]:[E1120 09:57:15.478504128 ProcessGroupNCCL.cpp:788] Stack trace of the failed collective not found, potentially because FlightRecorder is disabled. You can enable it by setting TORCH_NCCL_TRACE_BUFFER_SIZE to a non-zero value.
+[rank2]:[E1120 09:57:15.478561227 ProcessGroupNCCL.cpp:2732] [PG ID 0 PG GUID 0(default_pg) Rank 2] First PG on this rank to signal dumping.
+[rank1]:[E1120 09:57:15.512241305 ProcessGroupNCCL.cpp:741] [PG GUID 0(default_pg) Rank 1] Watchdog caught collective operation timeout: WorkNCCL(SeqNum=3940, OpType=ALLREDUCE, NumelIn=1049600, NumelOut=1049600, Timeout(ms)=600000) ran for 600087 milliseconds before timing out.
+[rank1]:[E1120 09:57:15.513793124 ProcessGroupNCCL.cpp:2591] Rank 1
+	 - [1] Timeout at collective: ALLREDUCE, #3942
+	 - To our best knowledge, the lagging/dead/mismatched ranks that caused the desync are:
+	   - [3] joined but didn't finish collective #3939 (count from 1)
+	 - Snapshot of ranks' latest states:
+	   #3939 started ranks:
+	     [3] started ALLREDUCE
+	   #3942 started ranks:
+	     [0, 1, 2] started ALLREDUCE
+[rank1]:[E1120 09:57:15.513805207 ProcessGroupNCCL.cpp:2390] [PG ID 0 PG GUID 0(default_pg) Rank 1]  failure detected by watchdog at work sequence id: 3940 PG status: last enqueued work: 3942, last started work: 3940 (ALLREDUCE), last completed work: 3939
+[rank1]:[E1120 09:57:15.514118001 ProcessGroupNCCL.cpp:788] Stack trace of the failed collective not found, potentially because FlightRecorder is disabled. You can enable it by setting TORCH_NCCL_TRACE_BUFFER_SIZE to a non-zero value.
+[rank1]:[E1120 09:57:15.514155953 ProcessGroupNCCL.cpp:2732] [PG ID 0 PG GUID 0(default_pg) Rank 1] First PG on this rank to signal dumping.
+[rank1]:[E1120 09:57:15.550650400 ProcessGroupNCCL.cpp:1982] [PG ID 0 PG GUID 0(default_pg) Rank 1] Received a dump signal due to a collective timeout from this local rank and we will try our best to dump the debug info. Last enqueued NCCL work: 3942, last completed NCCL work: 3939.This is most likely caused by incorrect usages of collectives, e.g., wrong sizes used across ranks, the order of collectives is not same for all ranks or the scheduled collective, for some reason, didn't run. Additionally, this can be caused by GIL deadlock or other reasons such as network errors or bugs in the communications library (e.g. NCCL), etc. 
+[rank1]:[E1120 09:57:15.551111947 ProcessGroupNCCL.cpp:1694] [PG ID 0 PG GUID 0(default_pg) Rank 1] ProcessGroupNCCL preparing to dump debug info. Include stack trace: 1, only active collectives: 0
+[rank1]:[W1120 09:57:15.581072228 Utils.hpp:112] Warning: Environment variable TORCH_NCCL_DEBUG_INFO_TEMP_FILE is deprecated; use TORCH_FR_DUMP_TEMP_FILE instead (function operator())
+[rank2]:[E1120 09:57:15.667326698 ProcessGroupNCCL.cpp:1982] [PG ID 0 PG GUID 0(default_pg) Rank 2] Received a dump signal due to a collective timeout from this local rank and we will try our best to dump the debug info. Last enqueued NCCL work: 3942, last completed NCCL work: 3939.This is most likely caused by incorrect usages of collectives, e.g., wrong sizes used across ranks, the order of collectives is not same for all ranks or the scheduled collective, for some reason, didn't run. Additionally, this can be caused by GIL deadlock or other reasons such as network errors or bugs in the communications library (e.g. NCCL), etc. 
+[rank2]:[E1120 09:57:15.667639112 ProcessGroupNCCL.cpp:1694] [PG ID 0 PG GUID 0(default_pg) Rank 2] ProcessGroupNCCL preparing to dump debug info. Include stack trace: 1, only active collectives: 0
+[rank0]:[E1120 09:57:15.681174481 ProcessGroupNCCL.cpp:1982] [PG ID 0 PG GUID 0(default_pg) Rank 0] Received a dump signal due to a collective timeout from this local rank and we will try our best to dump the debug info. Last enqueued NCCL work: 3942, last completed NCCL work: 3939.This is most likely caused by incorrect usages of collectives, e.g., wrong sizes used across ranks, the order of collectives is not same for all ranks or the scheduled collective, for some reason, didn't run. Additionally, this can be caused by GIL deadlock or other reasons such as network errors or bugs in the communications library (e.g. NCCL), etc. 
+[rank0]:[E1120 09:57:15.681448362 ProcessGroupNCCL.cpp:1694] [PG ID 0 PG GUID 0(default_pg) Rank 0] ProcessGroupNCCL preparing to dump debug info. Include stack trace: 1, only active collectives: 0
+[rank2]:[W1120 09:57:15.697762412 Utils.hpp:112] Warning: Environment variable TORCH_NCCL_DEBUG_INFO_TEMP_FILE is deprecated; use TORCH_FR_DUMP_TEMP_FILE instead (function operator())
+[rank0]:[W1120 09:57:15.712859169 Utils.hpp:112] Warning: Environment variable TORCH_NCCL_DEBUG_INFO_TEMP_FILE is deprecated; use TORCH_FR_DUMP_TEMP_FILE instead (function operator())
+38af56512508:9511:9543 [0] NCCL INFO ncclOsSocketProgressOpt: abort called
+38af56512508:9511:9543 [0] NCCL INFO misc/socket.cc:51 (socketProgress) -> 3
+38af56512508:9511:9543 [0] NCCL INFO misc/socket.cc:68 (socketWait) -> 3
+38af56512508:9511:9543 [0] NCCL INFO misc/socket.cc:632 (ncclSocketSend) -> 3
+38af56512508:9511:9551 [0] NCCL INFO ncclOsSocketProgressOpt: abort called
+38af56512508:9511:9551 [0] NCCL INFO misc/socket.cc:707 (ncclSocketTryRecv) -> 3
+38af56512508:9511:9543 [0] NCCL INFO ncclOsSocketProgressOpt: abort called
+38af56512508:9511:9543 [0] NCCL INFO misc/socket.cc:51 (socketProgress) -> 3
+38af56512508:9511:9543 [0] NCCL INFO misc/socket.cc:68 (socketWait) -> 3
+38af56512508:9511:9543 [0] NCCL INFO misc/socket.cc:632 (ncclSocketSend) -> 3
+38af56512508:9511:9543 [0] NCCL INFO ncclOsSocketProgressOpt: abort called
+38af56512508:9511:9543 [0] NCCL INFO misc/socket.cc:51 (socketProgress) -> 3
+38af56512508:9511:9543 [0] NCCL INFO misc/socket.cc:68 (socketWait) -> 3
+38af56512508:9511:9543 [0] NCCL INFO misc/socket.cc:632 (ncclSocketSend) -> 3
+38af56512508:9513:9541 [2] NCCL INFO ncclOsSocketProgressOpt: abort called
+38af56512508:9513:9541 [2] NCCL INFO misc/socket.cc:51 (socketProgress) -> 3
+38af56512508:9513:9541 [2] NCCL INFO misc/socket.cc:68 (socketWait) -> 3
+38af56512508:9513:9541 [2] NCCL INFO misc/socket.cc:632 (ncclSocketSend) -> 3
+38af56512508:9513:9541 [2] NCCL INFO ncclOsSocketProgressOpt: abort called
+38af56512508:9513:9541 [2] NCCL INFO misc/socket.cc:51 (socketProgress) -> 3
+38af56512508:9513:9541 [2] NCCL INFO misc/socket.cc:68 (socketWait) -> 3
+38af56512508:9513:9541 [2] NCCL INFO misc/socket.cc:632 (ncclSocketSend) -> 3
+38af56512508:9513:9541 [2] NCCL INFO ncclOsSocketProgressOpt: abort called
+38af56512508:9513:9541 [2] NCCL INFO misc/socket.cc:51 (socketProgress) -> 3
+38af56512508:9513:9541 [2] NCCL INFO misc/socket.cc:68 (socketWait) -> 3
+38af56512508:9513:9541 [2] NCCL INFO misc/socket.cc:632 (ncclSocketSend) -> 3
+38af56512508:9513:9553 [2] NCCL INFO ncclOsSocketProgressOpt: abort called
+38af56512508:9513:9553 [2] NCCL INFO misc/socket.cc:707 (ncclSocketTryRecv) -> 3
+38af56512508:9512:9539 [1] NCCL INFO ncclOsSocketProgressOpt: abort called
+38af56512508:9512:9539 [1] NCCL INFO misc/socket.cc:51 (socketProgress) -> 3
+38af56512508:9512:9539 [1] NCCL INFO misc/socket.cc:68 (socketWait) -> 3
+38af56512508:9512:9539 [1] NCCL INFO misc/socket.cc:632 (ncclSocketSend) -> 3
+38af56512508:9511:9551 [0] NCCL INFO ncclOsSocketProgressOpt: abort called
+38af56512508:9511:9551 [0] NCCL INFO misc/socket.cc:707 (ncclSocketTryRecv) -> 3
+38af56512508:9512:9539 [1] NCCL INFO ncclOsSocketProgressOpt: abort called
+38af56512508:9512:9539 [1] NCCL INFO misc/socket.cc:51 (socketProgress) -> 3
+38af56512508:9512:9539 [1] NCCL INFO misc/socket.cc:68 (socketWait) -> 3
+38af56512508:9512:9539 [1] NCCL INFO misc/socket.cc:632 (ncclSocketSend) -> 3
+38af56512508:9512:9552 [1] NCCL INFO ncclOsSocketProgressOpt: abort called
+38af56512508:9512:9539 [1] NCCL INFO ncclOsSocketProgressOpt: abort called
+38af56512508:9512:9539 [1] NCCL INFO misc/socket.cc:51 (socketProgress) -> 3
+38af56512508:9512:9539 [1] NCCL INFO misc/socket.cc:68 (socketWait) -> 3
+38af56512508:9512:9539 [1] NCCL INFO misc/socket.cc:632 (ncclSocketSend) -> 3
+38af56512508:9512:9552 [1] NCCL INFO misc/socket.cc:707 (ncclSocketTryRecv) -> 3
+38af56512508:9513:9553 [2] NCCL INFO ncclOsSocketProgressOpt: abort called
+38af56512508:9513:9553 [2] NCCL INFO misc/socket.cc:707 (ncclSocketTryRecv) -> 3
+[rank2]:[E1120 09:58:15.896619745 ProcessGroupNCCL.cpp:802] [PG GUID 0(default_pg) Rank 2] Some NCCL operations have failed or timed out. Due to the asynchronous nature of CUDA kernels, subsequent GPU operations might run on corrupted/incomplete data.
+[rank2]:[E1120 09:58:15.896652077 ProcessGroupNCCL.cpp:816] [PG GUID 0(default_pg) Rank 2] To avoid data inconsistency, we are taking the entire process down.
+[rank2]:[E1120 09:58:15.897598064 ProcessGroupNCCL.cpp:2192] [PG ID 0 PG GUID 0(default_pg) Rank 2] Process group watchdog thread terminated with exception: [PG GUID 0(default_pg) Rank 2] Watchdog caught collective operation timeout: WorkNCCL(SeqNum=3940, OpType=ALLREDUCE, NumelIn=1049600, NumelOut=1049600, Timeout(ms)=600000) ran for 600051 milliseconds before timing out.
+Exception raised from checkTimeout at /__w/pytorch/pytorch/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:744 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x9d (0x78c4a9d5e60d in /venv/lab/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: c10::DistError::DistError(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x72 (0x78c4a9d5f5e2 in /venv/lab/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #2: c10::DistBackendError::DistBackendError(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x72 (0x78c4a9d5f712 in /venv/lab/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #3: c10d::ProcessGroupNCCL::WorkNCCL::checkTimeout(std::optional<std::chrono::duration<long, std::ratio<1l, 1000l> > >) + 0x2a7 (0x78c3f2b2b847 in /venv/lab/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #4: c10d::ProcessGroupNCCL::Watchdog::runLoop() + 0x15b1 (0x78c3f2b377e1 in /venv/lab/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #5: c10d::ProcessGroupNCCL::Watchdog::run() + 0x157 (0x78c3f2b38a57 in /venv/lab/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xecdb4 (0x78c47a46edb4 in /lib/x86_64-linux-gnu/libstdc++.so.6)
+frame #7: <unknown function> + 0x9cb64 (0x78c4ab27ab64 in /lib/x86_64-linux-gnu/libc.so.6)
+frame #8: __clone + 0x44 (0x78c4ab307c84 in /lib/x86_64-linux-gnu/libc.so.6)
+
+terminate called after throwing an instance of 'c10::DistBackendError'
+  what():  [PG ID 0 PG GUID 0(default_pg) Rank 2] Process group watchdog thread terminated with exception: [PG GUID 0(default_pg) Rank 2] Watchdog caught collective operation timeout: WorkNCCL(SeqNum=3940, OpType=ALLREDUCE, NumelIn=1049600, NumelOut=1049600, Timeout(ms)=600000) ran for 600051 milliseconds before timing out.
+Exception raised from checkTimeout at /__w/pytorch/pytorch/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:744 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x9d (0x78c4a9d5e60d in /venv/lab/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: c10::DistError::DistError(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x72 (0x78c4a9d5f5e2 in /venv/lab/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #2: c10::DistBackendError::DistBackendError(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x72 (0x78c4a9d5f712 in /venv/lab/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #3: c10d::ProcessGroupNCCL::WorkNCCL::checkTimeout(std::optional<std::chrono::duration<long, std::ratio<1l, 1000l> > >) + 0x2a7 (0x78c3f2b2b847 in /venv/lab/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #4: c10d::ProcessGroupNCCL::Watchdog::runLoop() + 0x15b1 (0x78c3f2b377e1 in /venv/lab/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #5: c10d::ProcessGroupNCCL::Watchdog::run() + 0x157 (0x78c3f2b38a57 in /venv/lab/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xecdb4 (0x78c47a46edb4 in /lib/x86_64-linux-gnu/libstdc++.so.6)
+frame #7: <unknown function> + 0x9cb64 (0x78c4ab27ab64 in /lib/x86_64-linux-gnu/libc.so.6)
+frame #8: __clone + 0x44 (0x78c4ab307c84 in /lib/x86_64-linux-gnu/libc.so.6)
+
+Exception raised from run at /__w/pytorch/pytorch/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:2198 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x9d (0x78c4a9d5e60d in /venv/lab/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: c10::DistError::DistError(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x72 (0x78c4a9d5f5e2 in /venv/lab/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #2: c10::DistBackendError::DistBackendError(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x72 (0x78c4a9d5f712 in /venv/lab/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #3: <unknown function> + 0x6cf968 (0x78c3f2235968 in /venv/lab/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #4: <unknown function> + 0xecdb4 (0x78c47a46edb4 in /lib/x86_64-linux-gnu/libstdc++.so.6)
+frame #5: <unknown function> + 0x9cb64 (0x78c4ab27ab64 in /lib/x86_64-linux-gnu/libc.so.6)
+frame #6: __clone + 0x44 (0x78c4ab307c84 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank0]:[E1120 09:58:15.906179268 ProcessGroupNCCL.cpp:802] [PG GUID 0(default_pg) Rank 0] Some NCCL operations have failed or timed out. Due to the asynchronous nature of CUDA kernels, subsequent GPU operations might run on corrupted/incomplete data.
+[rank0]:[E1120 09:58:15.906198395 ProcessGroupNCCL.cpp:816] [PG GUID 0(default_pg) Rank 0] To avoid data inconsistency, we are taking the entire process down.
+09:58:15 [rank 0] exiting with error: DistBackendError('NCCL communicator was aborted on rank 0. ')
+[rank0]:[E1120 09:58:15.906860463 ProcessGroupNCCL.cpp:2192] [PG ID 0 PG GUID 0(default_pg) Rank 0] Process group watchdog thread terminated with exception: [PG GUID 0(default_pg) Rank 0] Watchdog caught collective operation timeout: WorkNCCL(SeqNum=3940, OpType=ALLREDUCE, NumelIn=1049600, NumelOut=1049600, Timeout(ms)=600000) ran for 600021 milliseconds before timing out.
+Exception raised from checkTimeout at /__w/pytorch/pytorch/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:744 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x9d (0x7a61a9b5e60d in /venv/lab/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: c10::DistError::DistError(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x72 (0x7a61a9b5f5e2 in /venv/lab/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #2: c10::DistBackendError::DistBackendError(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x72 (0x7a61a9b5f712 in /venv/lab/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #3: c10d::ProcessGroupNCCL::WorkNCCL::checkTimeout(std::optional<std::chrono::duration<long, std::ratio<1l, 1000l> > >) + 0x2a7 (0x7a60f2f2b847 in /venv/lab/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #4: c10d::ProcessGroupNCCL::Watchdog::runLoop() + 0x15b1 (0x7a60f2f377e1 in /venv/lab/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #5: c10d::ProcessGroupNCCL::Watchdog::run() + 0x157 (0x7a60f2f38a57 in /venv/lab/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xecdb4 (0x7a617a86edb4 in /lib/x86_64-linux-gnu/libstdc++.so.6)
+frame #7: <unknown function> + 0x9cb64 (0x7a61ab54bb64 in /lib/x86_64-linux-gnu/libc.so.6)
+frame #8: __clone + 0x44 (0x7a61ab5d8c84 in /lib/x86_64-linux-gnu/libc.so.6)
+
+terminate called after throwing an instance of 'c10::DistBackendError'
+  what():  [PG ID 0 PG GUID 0(default_pg) Rank 0] Process group watchdog thread terminated with exception: [PG GUID 0(default_pg) Rank 0] Watchdog caught collective operation timeout: WorkNCCL(SeqNum=3940, OpType=ALLREDUCE, NumelIn=1049600, NumelOut=1049600, Timeout(ms)=600000) ran for 600021 milliseconds before timing out.
+Exception raised from checkTimeout at /__w/pytorch/pytorch/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:744 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x9d (0x7a61a9b5e60d in /venv/lab/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: c10::DistError::DistError(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x72 (0x7a61a9b5f5e2 in /venv/lab/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #2: c10::DistBackendError::DistBackendError(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x72 (0x7a61a9b5f712 in /venv/lab/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #3: c10d::ProcessGroupNCCL::WorkNCCL::checkTimeout(std::optional<std::chrono::duration<long, std::ratio<1l, 1000l> > >) + 0x2a7 (0x7a60f2f2b847 in /venv/lab/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #4: c10d::ProcessGroupNCCL::Watchdog::runLoop() + 0x15b1 (0x7a60f2f377e1 in /venv/lab/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #5: c10d::ProcessGroupNCCL::Watchdog::run() + 0x157 (0x7a60f2f38a57 in /venv/lab/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xecdb4 (0x7a617a86edb4 in /lib/x86_64-linux-gnu/libstdc++.so.6)
+frame #7: <unknown function> + 0x9cb64 (0x7a61ab54bb64 in /lib/x86_64-linux-gnu/libc.so.6)
+frame #8: __clone + 0x44 (0x7a61ab5d8c84 in /lib/x86_64-linux-gnu/libc.so.6)
+
+Exception raised from run at /__w/pytorch/pytorch/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:2198 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x9d (0x7a61a9b5e60d in /venv/lab/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: c10::DistError::DistError(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x72 (0x7a61a9b5f5e2 in /venv/lab/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #2: c10::DistBackendError::DistBackendError(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x72 (0x7a61a9b5f712 in /venv/lab/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #3: <unknown function> + 0x6cf968 (0x7a60f2635968 in /venv/lab/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #4: <unknown function> + 0xecdb4 (0x7a617a86edb4 in /lib/x86_64-linux-gnu/libstdc++.so.6)
+frame #5: <unknown function> + 0x9cb64 (0x7a61ab54bb64 in /lib/x86_64-linux-gnu/libc.so.6)
+frame #6: __clone + 0x44 (0x7a61ab5d8c84 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank1]:[E1120 09:58:16.142664236 ProcessGroupNCCL.cpp:802] [PG GUID 0(default_pg) Rank 1] Some NCCL operations have failed or timed out. Due to the asynchronous nature of CUDA kernels, subsequent GPU operations might run on corrupted/incomplete data.
+[rank1]:[E1120 09:58:16.142694503 ProcessGroupNCCL.cpp:816] [PG GUID 0(default_pg) Rank 1] To avoid data inconsistency, we are taking the entire process down.
+09:58:16 [rank 1] exiting with error: DistBackendError('NCCL communicator was aborted on rank 1. ')
+[rank1]:[E1120 09:58:16.143567923 ProcessGroupNCCL.cpp:2192] [PG ID 0 PG GUID 0(default_pg) Rank 1] Process group watchdog thread terminated with exception: [PG GUID 0(default_pg) Rank 1] Watchdog caught collective operation timeout: WorkNCCL(SeqNum=3940, OpType=ALLREDUCE, NumelIn=1049600, NumelOut=1049600, Timeout(ms)=600000) ran for 600087 milliseconds before timing out.
+Exception raised from checkTimeout at /__w/pytorch/pytorch/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:744 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x9d (0x781c8df5e60d in /venv/lab/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: c10::DistError::DistError(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x72 (0x781c8df5f5e2 in /venv/lab/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #2: c10::DistBackendError::DistBackendError(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x72 (0x781c8df5f712 in /venv/lab/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #3: c10d::ProcessGroupNCCL::WorkNCCL::checkTimeout(std::optional<std::chrono::duration<long, std::ratio<1l, 1000l> > >) + 0x2a7 (0x781bd732b847 in /venv/lab/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #4: c10d::ProcessGroupNCCL::Watchdog::runLoop() + 0x15b1 (0x781bd73377e1 in /venv/lab/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #5: c10d::ProcessGroupNCCL::Watchdog::run() + 0x157 (0x781bd7338a57 in /venv/lab/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xecdb4 (0x781c5ec6edb4 in /lib/x86_64-linux-gnu/libstdc++.so.6)
+frame #7: <unknown function> + 0x9cb64 (0x781c8f932b64 in /lib/x86_64-linux-gnu/libc.so.6)
+frame #8: __clone + 0x44 (0x781c8f9bfc84 in /lib/x86_64-linux-gnu/libc.so.6)
+
+terminate called after throwing an instance of 'c10::DistBackendError'
+  what():  [PG ID 0 PG GUID 0(default_pg) Rank 1] Process group watchdog thread terminated with exception: [PG GUID 0(default_pg) Rank 1] Watchdog caught collective operation timeout: WorkNCCL(SeqNum=3940, OpType=ALLREDUCE, NumelIn=1049600, NumelOut=1049600, Timeout(ms)=600000) ran for 600087 milliseconds before timing out.
+Exception raised from checkTimeout at /__w/pytorch/pytorch/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:744 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x9d (0x781c8df5e60d in /venv/lab/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: c10::DistError::DistError(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x72 (0x781c8df5f5e2 in /venv/lab/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #2: c10::DistBackendError::DistBackendError(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x72 (0x781c8df5f712 in /venv/lab/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #3: c10d::ProcessGroupNCCL::WorkNCCL::checkTimeout(std::optional<std::chrono::duration<long, std::ratio<1l, 1000l> > >) + 0x2a7 (0x781bd732b847 in /venv/lab/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #4: c10d::ProcessGroupNCCL::Watchdog::runLoop() + 0x15b1 (0x781bd73377e1 in /venv/lab/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #5: c10d::ProcessGroupNCCL::Watchdog::run() + 0x157 (0x781bd7338a57 in /venv/lab/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xecdb4 (0x781c5ec6edb4 in /lib/x86_64-linux-gnu/libstdc++.so.6)
+frame #7: <unknown function> + 0x9cb64 (0x781c8f932b64 in /lib/x86_64-linux-gnu/libc.so.6)
+frame #8: __clone + 0x44 (0x781c8f9bfc84 in /lib/x86_64-linux-gnu/libc.so.6)
+
+Exception raised from run at /__w/pytorch/pytorch/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:2198 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x9d (0x781c8df5e60d in /venv/lab/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: c10::DistError::DistError(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x72 (0x781c8df5f5e2 in /venv/lab/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #2: c10::DistBackendError::DistBackendError(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x72 (0x781c8df5f712 in /venv/lab/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #3: <unknown function> + 0x6cf968 (0x781bd6a35968 in /venv/lab/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #4: <unknown function> + 0xecdb4 (0x781c5ec6edb4 in /lib/x86_64-linux-gnu/libstdc++.so.6)
+frame #5: <unknown function> + 0x9cb64 (0x781c8f932b64 in /lib/x86_64-linux-gnu/libc.so.6)
+frame #6: __clone + 0x44 (0x781c8f9bfc84 in /lib/x86_64-linux-gnu/libc.so.6)
+
+W1120 09:58:16.147000 9442 torch/distributed/elastic/multiprocessing/api.py:1028] Sending process 9511 closing signal SIGTERM
+W1120 09:58:16.148000 9442 torch/distributed/elastic/multiprocessing/api.py:1028] Sending process 9512 closing signal SIGTERM
+W1120 09:58:16.148000 9442 torch/distributed/elastic/multiprocessing/api.py:1028] Sending process 9514 closing signal SIGTERM
+W1120 09:58:46.148000 9442 torch/distributed/elastic/multiprocessing/api.py:1047] Unable to shutdown process 9514 via 15, forcefully exiting via 9
+E1120 09:58:46.465000 9442 torch/distributed/elastic/multiprocessing/api.py:1002] failed (exitcode: -6) local_rank: 2 (pid: 9513) of binary: /venv/lab/bin/python
+09:58:49 [rank 0] world=4 node=38af56512508 pod=38af56512508 gpu=GPU-fd7d192a-6ac3-ae3c-0105-6d66ffafd645 backend=nccl attempt=1
+09:58:49 [rank 3] world=4 node=38af56512508 pod=38af56512508 gpu=GPU-808df975-5fbc-99f8-d1fe-b72a9d08c85f backend=nccl attempt=1
+09:58:49 [rank 1] world=4 node=38af56512508 pod=38af56512508 gpu=GPU-eea9343d-8510-ccab-7430-b8b2790e46f5 backend=nccl attempt=1
+09:58:49 [rank 2] world=4 node=38af56512508 pod=38af56512508 gpu=GPU-340fe3aa-b6a5-2c4a-f4ed-f844cdbcf8c2 backend=nccl attempt=1
+38af56512508:10301:10301 [0] NCCL INFO ncclOsDlopen(libnccl-env.so) failed: libnccl-env.so: cannot open shared object file: No such file or directory
+38af56512508:10301:10301 [0] NCCL INFO ENV/Plugin: Could not find: libnccl-env.so
+38af56512508:10301:10301 [0] NCCL INFO cudaDriverVersion 13020
+38af56512508:10301:10301 [0] NCCL INFO NCCL version 2.30.7+cuda13.3
+38af56512508:10301:10301 [0] NCCL INFO NCCL git version HEAD a5187fa2e
+38af56512508:10304:10304 [3] NCCL INFO ncclOsDlopen(libnccl-env.so) failed: libnccl-env.so: cannot open shared object file: No such file or directory
+38af56512508:10304:10304 [3] NCCL INFO ENV/Plugin: Could not find: libnccl-env.so
+38af56512508:10302:10302 [1] NCCL INFO ncclOsDlopen(libnccl-env.so) failed: libnccl-env.so: cannot open shared object file: No such file or directory
+38af56512508:10302:10302 [1] NCCL INFO ENV/Plugin: Could not find: libnccl-env.so
+38af56512508:10304:10304 [3] NCCL INFO cudaDriverVersion 13020
+38af56512508:10302:10302 [1] NCCL INFO cudaDriverVersion 13020
+38af56512508:10303:10303 [2] NCCL INFO ncclOsDlopen(libnccl-env.so) failed: libnccl-env.so: cannot open shared object file: No such file or directory
+38af56512508:10303:10303 [2] NCCL INFO ENV/Plugin: Could not find: libnccl-env.so
+38af56512508:10303:10303 [2] NCCL INFO cudaDriverVersion 13020
+38af56512508:10304:10304 [3] NCCL INFO NCCL version 2.30.7+cuda13.3
+38af56512508:10304:10304 [3] NCCL INFO NCCL git version HEAD a5187fa2e
+38af56512508:10303:10303 [2] NCCL INFO NCCL version 2.30.7+cuda13.3
+38af56512508:10303:10303 [2] NCCL INFO NCCL git version HEAD a5187fa2e
+38af56512508:10302:10302 [1] NCCL INFO NCCL version 2.30.7+cuda13.3
+38af56512508:10302:10302 [1] NCCL INFO NCCL git version HEAD a5187fa2e
+38af56512508:10303:10303 [2] NCCL INFO ncclOsDlopen(libnccl-net.so) failed: libnccl-net.so: cannot open shared object file: No s38af56512508:10302:10302 [1] NCCL INFO ncclOsDlopen(libnccl-net.so) failed: libnccl-net.so: cannot open shared object file: No such file or directory
+uch file or directory
+38af56512508:10303:10303 [2] NCCL INFO NET/Plugin: Could not find: libnccl-net.so
+38af56512508:10302:10302 [1] NCCL INFO NET/Plugin: Could not find: libnccl-net.so
+38af56512508:10302:10302 [1] NCCL INFO Count not open libibverbs.so
+38af56512508:10303:10303 [2] NCCL INFO Count not open libibverbs.so
+38af56512508:10304:10304 [3] NCCL INFO ncclOsDlopen(libnccl-net.so) failed: libnccl-net.so: cannot open shared object file: No such file or directory
+38af56512508:10304:10304 [3] NCCL INFO NET/Plugin: Could not find: libnccl-net.so
+38af56512508:10301:10301 [0] NCCL INFO ncclOsDlopen(libnccl-net.so) failed: libnccl-net.so: cannot open shared object file: No such file or directory
+38af56512508:10301:10301 [0] NCCL INFO NET/Plugin: Could not find: libnccl-net.so
+38af56512508:10304:10304 [3] NCCL INFO Count not open libibverbs.so
+38af56512508:10301:10301 [0] NCCL INFO Count not open libibverbs.so
+38af56512508:10303:10303 [2] NCCL INFO dlvsym failed on mlx5dv_get_data_direct_sysfs_path - /lib/x86_64-linux-gnu/libmlx5.so.1: 38af56512508:10302:10302 [1] NCCL INFO dlvsym failed on mlx5dv_get_data_direct_sysfs_path - /lib/x86_64-linux-gnu/libmlx5.so.1: undefined symbol: mlx5dv_get_data_direct_sysfs_path, version MLX5_1.25 version MLX5_1.25
+undefined symbol: mlx5dv_get_data_direct_sysfs_path, version MLX5_1.25 version MLX5_1.25
+38af56512508:10302:10302 [1] NCCL INFO dlvsym failed on mlx5dv_reg_dmabuf_mr - /lib/x86_64-linux-gnu/libmlx5.so.1: undefined sym38af56512508:10303:10303 [2] NCCL INFO dlvsym failed on mlx5dv_reg_dmabuf_mr - /lib/x86_64-linux-gnu/libmlx5.so.1: undefined symbol: mlx5dv_reg_dmabuf_mr, version MLX5_1.25 version MLX5_1.25
+bol: mlx5dv_reg_dmabuf_mr, version MLX5_1.25 version MLX5_1.25
+38af56512508:10304:10304 [3] NCCL INFO dlvsym failed on mlx5dv_get_data_direct_sysfs_path - /lib/x86_64-linux-gnu/libmlx5.so.1: undefined symbol: mlx5dv_get_data_direct_sysfs_path, version MLX5_1.25 version MLX5_1.25
+38af56512508:10304:10304 [3] NCCL INFO dlvsym failed on mlx5dv_reg_dmabuf_mr - /lib/x86_64-linux-gnu/libmlx5.so.1: undefined symbol: mlx5dv_reg_dmabuf_mr, version MLX5_1.25 version MLX5_1.25
+38af56512508:10301:10301 [0] NCCL INFO dlvsym failed on mlx5dv_get_data_direct_sysfs_path - /lib/x86_64-linux-gnu/libmlx5.so.1: undefined symbol: mlx5dv_get_data_direct_sysfs_path, version MLX5_1.25 version MLX5_1.25
+38af56512508:10301:10301 [0] NCCL INFO dlvsym failed on mlx5dv_reg_dmabuf_mr - /lib/x86_64-linux-gnu/libmlx5.so.1: undefined symbol: mlx5dv_reg_dmabuf_mr, version MLX5_1.25 version MLX5_1.25
+38af56512508:10303:10303 [2] NCCL INFO NET/IB : No device found.
+38af56512508:10302:10302 [1] NCCL INFO NET/IB : No device found.
+38af56512508:10302:10302 [1] NCCL INFO NET/IB : Using [RO]; OOB eth0:172.17.0.3<0>
+38af56512508:10303:10303 [2] NCCL INFO NET/IB : Using [RO]; OOB eth0:172.17.0.3<0>
+38af56512508:10302:10302 [1] NCCL INFO Failed to initialize NET plugin IB
+38af56512508:10303:10303 [2] NCCL INFO Failed to initialize NET plugin IB
+38af56512508:10304:10304 [3] NCCL INFO NET/IB : No device found.
+38af56512508:10304:10304 [3] NCCL INFO NET/IB : Using [RO]; OOB eth0:172.17.0.3<0>
+38af56512508:10304:10304 [3] NCCL INFO Failed to initialize NET plugin IB
+38af56512508:10301:10301 [0] NCCL INFO NET/IB : No device found.
+38af56512508:10301:10301 [0] NCCL INFO NET/IB : Using [RO]; OOB eth0:172.17.0.3<0>
+38af56512508:10303:10303 [2] NCCL INFO NET/Socket : Using [0]eth0:172.17.0.3<0>
+38af56512508:10302:10302 [1] NCCL INFO NET/Socket : Using [0]eth0:172.17.0.3<0>
+38af56512508:10303:10303 [2] NCCL INFO Initialized NET plugin Socket
+38af56512508:10302:10302 [1] NCCL INFO Initialized NET plugin Socket
+38af56512508:10301:10301 [0] NCCL INFO Failed to initialize NET plugin IB
+38af56512508:10302:10302 [1] NCCL INFO Assigned NET plugin Socket to comm
+38af56512508:10303:10303 [2] NCCL INFO Assigned NET plugin Socket to comm
+38af56512508:10304:10304 [3] NCCL INFO NET/Socket : Using [0]eth0:172.17.0.3<0>
+38af56512508:10302:10302 [1] NCCL INFO ncclOsDlopen(libnccl-rma.so) failed: libnccl-rma.so: cannot open shared object file: No such file or directory
+38af56512508:10304:10304 [3] NCCL INFO Initialized NET plugin Socket
+38af56512508:10302:10302 [1] NCCL INFO RMA/Plugin: Could not find: libnccl-rma.so
+38af56512508:10302:10302 [1] NCCL INFO RMA/Plugin: Failed to load external plugin libnccl-rma.so, dlHandle: (nil), ncclRma: (nil)
+38af56512508:10302:10302 [1] NCCL INFO RMA/Plugin: Failed to initialize any plugin
+38af56512508:10303:10303 [2] NCCL INFO ncclOsDlopen(libnccl-rma.so) failed: libnccl-rma.so: cannot open shared object file: No such file or directory
+38af56512508:10304:10304 [3] NCCL INFO Assigned NET plugin Socket to comm
+38af56512508:10303:10303 [2] NCCL INFO RMA/Plugin: Could not find: libnccl-rma.so
+38af56512508:10303:10303 [2] NCCL INFO RMA/Plugin: Failed to load external plugin libnccl-rma.so, dlHandle: (nil), ncclRma: (nil)
+38af56512508:10303:10303 [2] NCCL INFO RMA/Plugin: Failed to initialize any plugin
+38af56512508:10302:10302 [1] NCCL INFO ncclOsDlopen(libnccl-gin.so) failed: libnccl-gin.so: cannot open shared object file: No such file or directory
+38af56512508:10302:10302 [1] NCCL INFO GIN/Plugin: Could not find: libnccl-gin.so
+38af56512508:10302:10302 [1] NCCL INFO GIN/Plugin: Failed to load external plugin libnccl-gin.so, dlHandle: (nil), ncclGin: (nil)
+38af56512508:10302:10302 [1] NCCL INFO GIN/Plugin: Failed to initialize any GIN plugin
+38af56512508:10302:10302 [1] NCCL INFO Using network Socket
+38af56512508:10304:10304 [3] NCCL INFO ncclOsDlopen(libnccl-rma.so) failed: libnccl-rma.so: cannot open shared object file: No such file or directory
+38af56512508:10301:10301 [0] NCCL INFO NET/Socket : Using [0]eth0:172.17.0.3<0>
+38af56512508:10304:10304 [3] NCCL INFO RMA/Plugin: Could not find: libnccl-rma.so
+38af56512508:10301:10301 [0] NCCL INFO Initialized NET plugin Socket
+38af56512508:10303:10303 [2] NCCL INFO ncclOsDlopen(libnccl-gin.so) failed: libnccl-gin.so: cannot open shared object file: No s38af56512508:10304:10304 [3] NCCL INFO RMA/Plugin: Failed to load external plugin libnccl-rma.so, dlHandle: (nil), ncclRma: (niluch file or directory
+)
+38af56512508:10303:10303 [2] NCCL INFO GIN/Plugin: Could not find: libnccl-gin.so
+38af56512508:10304:10304 [3] NCCL INFO RMA/Plugin: Failed to initialize any plugin
+38af56512508:10302:10302 [1] NCCL INFO Loaded NVML from libnvidia-ml.so.1
+38af56512508:10303:10303 [2] NCCL INFO GIN/Plugin: Failed to load external plugin libnccl-gin.so, dlHandle: (nil), ncclGin: (nil)
+38af56512508:10303:10303 [2] NCCL INFO GIN/Plugin: Failed to initialize any GIN plugin
+38af56512508:10303:10303 [2] NCCL INFO Using network Socket
+38af56512508:10301:10301 [0] NCCL INFO Assigned NET plugin Socket to comm
+38af56512508:10303:10303 [2] NCCL INFO Loaded NVML from libnvidia-ml.so.1
+38af56512508:10304:10304 [3] NCCL INFO ncclOsDlopen(libnccl-gin.so) failed: libnccl-gin.so: cannot open shared object file: No such file or directory
+38af56512508:10304:10304 [3] NCCL INFO GIN/Plugin: Could not find: libnccl-gin.so
+38af56512508:10304:10304 [3] NCCL INFO GIN/Plugin: Failed to load external plugin libnccl-gin.so, dlHandle: (nil), ncclGin: (nil)
+38af56512508:10304:10304 [3] NCCL INFO GIN/Plugin: Failed to initialize any GIN plugin
+38af56512508:10304:10304 [3] NCCL INFO Using network Socket
+38af56512508:10301:10301 [0] NCCL INFO ncclOsDlopen(libnccl-rma.so) failed: libnccl-rma.so: cannot open shared object file: No such file or directory
+38af56512508:10301:10301 [0] NCCL INFO RMA/Plugin: Could not find: libnccl-rma.so
+38af56512508:10301:10301 [0] NCCL INFO RMA/Plugin: Failed to load external plugin libnccl-rma.so, dlHandle: (nil), ncclRma: (nil38af56512508:10304:10304 [3] NCCL INFO Loaded NVML from libnvidia-ml.so.1
+)
+38af56512508:10301:10301 [0] NCCL INFO RMA/Plugin: Failed to initialize any plugin
+38af56512508:10301:10301 [0] NCCL INFO ncclOsDlopen(libnccl-gin.so) failed: libnccl-gin.so: cannot open shared object file: No such file or directory
+38af56512508:10301:10301 [0] NCCL INFO GIN/Plugin: Could not find: libnccl-gin.so
+38af56512508:10301:10301 [0] NCCL INFO GIN/Plugin: Failed to load external plugin libnccl-gin.so, dlHandle: (nil), ncclGin: (nil)
+38af56512508:10301:10301 [0] NCCL INFO GIN/Plugin: Failed to initialize any GIN plugin
+38af56512508:10301:10301 [0] NCCL INFO Using network Socket
+38af56512508:10301:10301 [0] NCCL INFO Loaded NVML from libnvidia-ml.so.1
+38af56512508:10301:10301 [0] NCCL INFO [Rank 0] ncclCommInitRankConfig comm 0x468ae7b0 rank 0 nranks 4 cudaDev 0 nvmlDev 0 busId 1000 commId 0x16d9800fa6b04dc7 - Init START
+38af56512508:10304:10304 [3] NCCL INFO [Rank 3] ncclCommInitRankConfig comm 0x10acca50 rank 3 nranks 4 cudaDev 3 nvmlDev 3 busId 61000 commId 0x16d9800fa6b04dc7 - Init START
+38af56512508:10302:10302 [1] NCCL INFO [Rank 1] ncclCommInitRankConfig comm 0x4863b290 rank 1 nranks 4 cudaDev 1 nvmlDev 1 busId 22000 commId 0x16d9800fa6b04dc7 - Init START
+38af56512508:10301:10301 [0] NCCL INFO RAS client listening socket at ::1<28028>
+38af56512508:10303:10303 [2] NCCL INFO [Rank 2] ncclCommInitRankConfig comm 0x39a37680 rank 2 nranks 4 cudaDev 2 nvmlDev 2 busId 41000 commId 0x16d9800fa6b04dc7 - Init START
+38af56512508:10302:10302 [1] NCCL INFO RAS client listening socket at ::1<28028>
+38af56512508:10304:10304 [3] NCCL INFO RAS client listening socket at ::1<28028>
+38af56512508:10303:10303 [2] NCCL INFO RAS client listening socket at ::1<28028>
+38af56512508:10303:10303 [2] NCCL INFO NET/Socket : GPU Direct RDMA Disabled for HCA 0 'eth0'
+38af56512508:10304:10304 [3] NCCL INFO NET/Socket : GPU Direct RDMA Disabled for HCA 0 'eth0'
+38af56512508:10302:10302 [1] NCCL INFO NET/Socket : GPU Direct RDMA Disabled for HCA 0 'eth0'
+38af56512508:10301:10301 [0] NCCL INFO NET/Socket : GPU Direct RDMA Disabled for HCA 0 'eth0'
+38af56512508:10302:10302 [1] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 1 is 0-63. (GPU affinity = 0-63 ; CPU affinity = 0-127).
+38af56512508:10302:10302 [1] NCCL INFO NVLS multicast support is not available on dev 1
+38af56512508:10304:10304 [3] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 3 is 0-63. (GPU affinity = 0-63 ; CPU affinity = 0-127).
+38af56512508:10302:10302 [1] NCCL INFO Rank 1: 1 Net devices
+38af56512508:10302:10302 [1] NCCL INFO Rank 1: 0 CollNet devices
+38af56512508:10304:10304 [3] NCCL INFO NVLS multicast support is not available on dev 3
+38af56512508:10303:10303 [2] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 2 is 0-63. (GPU affinity = 0-63 ; CPU affinity = 0-127).
+38af56512508:10304:10304 [3] NCCL INFO Rank 3: 1 Net devices
+38af56512508:10304:10304 [3] NCCL INFO Rank 3: 0 CollNet devices
+38af56512508:10303:10303 [2] NCCL INFO NVLS multicast support is not available on dev 2
+38af56512508:10301:10301 [0] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 0 is 0-63. (GPU affinity = 0-63 ; CPU affinity = 0-127).
+38af56512508:10301:10301 [0] NCCL INFO NVLS multicast support is not available on dev 0
+38af56512508:10303:10303 [2] NCCL INFO Rank 2: 1 Net devices
+38af56512508:10303:10303 [2] NCCL INFO Rank 2: 0 CollNet devices
+38af56512508:10301:10301 [0] NCCL INFO Rank 0: 1 Net devices
+38af56512508:10301:10301 [0] NCCL INFO Rank 0: 0 CollNet devices
+38af56512508:10304:10304 [3] NCCL INFO comm 0x10acca50 rank 3 nRanks 4 nNodes 1 localRanks 4 localRank 3 MNNVL 0
+38af56512508:10303:10303 [2] NCCL INFO comm 0x39a37680 rank 2 nRanks 4 nNodes 1 localRanks 4 localRank 2 MNNVL 0
+38af56512508:10302:10302 [1] NCCL INFO comm 0x4863b290 rank 1 nRanks 4 nNodes 1 localRanks 4 localRank 1 MNNVL 0
+38af56512508:10301:10301 [0] NCCL INFO Local Net device counts across ranks: min 1 max 1
+38af56512508:10301:10301 [0] NCCL INFO Local CollNet device counts across ranks: min 0 max 0
+38af56512508:10303:10303 [2] NCCL INFO Trees [0] 3/-1/-1->2->1 [1] 3/-1/-1->2->1 [2] 3/-1/-1->2->1 [3] 3/-1/-1->2->1
+38af56512508:10301:10301 [0] NCCL INFO comm 0x468ae7b0 rank 0 nRanks 4 nNodes 1 localRanks 4 localRank 0 MNNVL 0
+38af56512508:10303:10303 [2] NCCL INFO P2P Chunksize set to 131072
+38af56512508:10304:10304 [3] NCCL INFO Trees [0] -1/-1/-1->3->2 [1] -1/-1/-1->3->2 [2] -1/-1/-1->3->2 [3] -1/-1/-1->3->2
+38af56512508:10304:10304 [3] NCCL INFO P2P Chunksize set to 131072
+38af56512508:10302:10302 [1] NCCL INFO Trees [0] 2/-1/-1->1->0 [1] 2/-1/-1->1->0 [2] 2/-1/-1->1->0 [3] 2/-1/-1->1->0
+38af56512508:10301:10301 [0] NCCL INFO Channel 00/04 : 0 1 2 3
+38af56512508:10301:10301 [0] NCCL INFO Channel 01/04 : 0 1 2 3
+38af56512508:10302:10302 [1] NCCL INFO P2P Chunksize set to 131072
+38af56512508:10301:10301 [0] NCCL INFO Channel 02/04 : 0 1 2 3
+38af56512508:10301:10301 [0] NCCL INFO Channel 03/04 : 0 1 2 3
+38af56512508:10301:10301 [0] NCCL INFO Trees [0] 1/-1/-1->0->-1 [1] 1/-1/-1->0->-1 [2] 1/-1/-1->0->-1 [3] 1/-1/-1->0->-1
+38af56512508:10301:10301 [0] NCCL INFO P2P Chunksize set to 131072
+38af56512508:10303:10303 [2] NCCL INFO ncclOsDlopen(libnccl-profiler.so) failed: libnccl-profiler.so: cannot open shared object file: No such file or directory
+38af56512508:10303:10303 [2] NCCL INFO PROFILER/Plugin: Could not find: libnccl-profiler.so
+38af56512508:10301:10301 [0] NCCL INFO ncclOsDlopen(libnccl-profiler.so) failed: libnccl-profiler.so: cannot open shared object 38af56512508:10304:10304 [3] NCCL INFO ncclOsDlopen(libnccl-profiler.so) failed: libnccl-profiler.so: cannot open shared object 38af56512508:10302:10302 [1] NCCL INFO ncclOsDlopen(libnccl-profiler.so) failed: libnccl-profiler.so: cannot open shared object 38af56512508:10303:10303 [2] NCCL INFO Check P2P Type isAllDirectP2p 0 directMode 0 isAllCudaP2p 1
+file: No such file or directory
+file: No such file or directory
+file: No such file or directory
+38af56512508:10301:10301 [0] NCCL INFO PROFILER/Plugin: Could not find: libnccl-profiler.so
+38af56512508:10304:10304 [3] NCCL INFO PROFILER/Plugin: Could not find: libnccl-profiler.so
+38af56512508:10302:10302 [1] NCCL INFO PROFILER/Plugin: Could not find: libnccl-profiler.so
+38af56512508:10301:10301 [0] NCCL INFO Check P2P Type isAllDirectP2p 0 directMode 0 isAllCudaP2p 1
+38af56512508:10302:10302 [1] NCCL INFO Check P2P Type isAllDirectP2p 0 directMode 0 isAllCudaP2p 1
+38af56512508:10304:10304 [3] NCCL INFO Check P2P Type isAllDirectP2p 0 directMode 0 isAllCudaP2p 1
+38af56512508:10301:10341 [0] NCCL INFO [Proxy Service] Device 0 CPU core 19
+38af56512508:10303:10343 [0] NCCL INFO [Proxy Service] Device 2 CPU core 25
+38af56512508:10301:10341 [0] NCCL INFO proxy listening socket at 172.17.0.3<53597>
+38af56512508:10303:10343 [2] NCCL INFO proxy listening socket at 172.17.0.3<58315>
+38af56512508:10304:10342 [0] NCCL INFO [Proxy Service] Device 3 CPU core 21
+38af56512508:10301:10345 [0] NCCL INFO [Proxy Service UDS] Device 0 CPU core 10
+38af56512508:10303:10346 [0] NCCL INFO [Proxy Service UDS] Device 2 CPU core 57
+38af56512508:10304:10342 [3] NCCL INFO proxy listening socket at 172.17.0.3<50445>
+38af56512508:10304:10348 [0] NCCL INFO [Proxy Service UDS] Device 3 CPU core 57
+38af56512508:10302:10344 [0] NCCL INFO [Proxy Service] Device 1 CPU core 21
+38af56512508:10302:10344 [1] NCCL INFO proxy listening socket at 172.17.0.3<36175>
+38af56512508:10302:10347 [0] NCCL INFO [Proxy Service UDS] Device 1 CPU core 57
+38af56512508:10303:10303 [2] NCCL INFO ncclOsDlopen(libnccl-tuner.so) failed: libnccl-tuner.so: cannot open shared object file: No such file or directory
+38af56512508:10303:10303 [2] NCCL INFO TUNER/Plugin: Could not find: libnccl-tuner.so
+38af56512508:10303:10303 [2] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512
+38af56512508:10303:10303 [2] NCCL INFO 4 coll channels, 4 collnet channels, 0 nvls channels, 4 p2p channels, 2 p2p channels per peer
+38af56512508:10301:10301 [0] NCCL INFO ncclOsDlopen(libnccl-tuner.so) failed: libnccl-tuner.so: cannot open shared object file: No such file or directory
+38af56512508:10301:10301 [0] NCCL INFO TUNER/Plugin: Could not find: libnccl-tuner.so
+38af56512508:10301:10301 [0] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512
+38af56512508:10301:10301 [0] NCCL INFO 4 coll channels, 4 collnet channels, 0 nvls channels, 4 p2p channels, 2 p2p channels per peer
+38af56512508:10302:10302 [1] NCCL INFO ncclOsDlopen(libnccl-tuner.so) failed: libnccl-tuner.so: cannot open shared object file: No such file or directory
+38af56512508:10302:10302 [1] NCCL INFO TUNER/Plugin: Could not find: libnccl-tuner.so
+38af56512508:10302:10302 [1] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512
+38af56512508:10302:10302 [1] NCCL INFO 4 coll channels, 4 collnet channels, 0 nvls channels, 4 p2p channels, 2 p2p channels per peer
+38af56512508:10301:10301 [0] NCCL INFO CC Off, workFifoBytes 1048576
+38af56512508:10304:10304 [3] NCCL INFO ncclOsDlopen(libnccl-tuner.so) failed: libnccl-tuner.so: cannot open shared object file: No such file or directory
+38af56512508:10304:10304 [3] NCCL INFO TUNER/Plugin: Could not find: libnccl-tuner.so
+38af56512508:10304:10304 [3] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512
+38af56512508:10304:10304 [3] NCCL INFO 4 coll channels, 4 collnet channels, 0 nvls channels, 4 p2p channels, 2 p2p channels per peer
+38af56512508:10303:10303 [2] NCCL INFO ncclCommInitRankConfig comm 0x39a37680 rank 2 nranks 4 cudaDev 2 nvmlDev 2 busId 41000 commId 0x16d9800fa6b04dc7 - Init COMPLETE
+38af56512508:10301:10301 [0] NCCL INFO ncclCommInitRankConfig comm 0x468ae7b0 rank 0 nranks 4 cudaDev 0 nvmlDev 0 busId 1000 com38af56512508:10303:10303 [2] NCCL INFO Init timings - ncclCommInitRankConfig: rank 2 nranks 4 total 0.34 (kernels 0.20, alloc 0.mId 0x16d9800fa6b04dc7 - Init COMPLETE
+07, bootstrap 0.00, allgathers 0.00, topo 0.04, graphs 0.00, connections 0.01, rest 0.00)
+38af56512508:10301:10301 [0] NCCL INFO Init timings - ncclCommInitRankConfig: rank 0 nranks 4 total 0.34 (kernels 0.21, alloc 0.06, bootstrap 0.01, allgathers 0.00, topo 0.04, graphs 0.00, connections 0.01, rest 0.00)
+38af56512508:10302:10302 [1] NCCL INFO ncclCommInitRankConfig comm 0x4863b290 rank 1 nranks 4 cudaDev 1 nvmlDev 1 busId 22000 commId 0x16d9800fa6b04dc7 - Init COMPLETE
+38af56512508:10302:10302 [1] NCCL INFO Init timings - ncclCommInitRankConfig: rank 1 nranks 4 total 0.34 (kernels 0.20, alloc 0.07, bootstrap 0.00, allgathers 0.00, topo 0.04, graphs 0.00, connections 0.01, rest 0.00)
+38af56512508:10304:10304 [3] NCCL INFO ncclCommInitRankConfig comm 0x10acca50 rank 3 nranks 4 cudaDev 3 nvmlDev 3 busId 61000 commId 0x16d9800fa6b04dc7 - Init COMPLETE
+38af56512508:10304:10304 [3] NCCL INFO Init timings - ncclCommInitRankConfig: rank 3 nranks 4 total 0.34 (kernels 0.21, alloc 0.07, bootstrap 0.01, allgathers 0.00, topo 0.04, graphs 0.00, connections 0.01, rest 0.00)
+[W1120 09:58:49.631499609 Utils.hpp:137] Warning: Environment variable TORCH_NCCL_TRACE_BUFFER_SIZE is deprecated; use TORCH_FR_BUFFER_SIZE instead (function operator())
+[W1120 09:58:49.631590552 Utils.hpp:137] Warning: Environment variable TORCH_NCCL_TRACE_BUFFER_SIZE is deprecated; use TORCH_FR_BUFFER_SIZE instead (function operator())
+[W1120 09:58:49.631840888 Utils.hpp:137] Warning: Environment variable TORCH_NCCL_TRACE_BUFFER_SIZE is deprecated; use TORCH_FR_BUFFER_SIZE instead (function operator())
+09:58:49 [rank 1] process group up (collective timeout 600s)09:58:49 [rank 3] process group up (collective timeout 600s)
+
+[W1120 09:58:49.631967007 Utils.hpp:137] Warning: Environment variable TORCH_NCCL_TRACE_BUFFER_SIZE is deprecated; use TORCH_FR_BUFFER_SIZE instead (function operator())
+09:58:49 [rank 0] process group up (collective timeout 600s)
+09:58:49 [rank 2] process group up (collective timeout 600s)
+38af56512508:10303:10303 [2] NCCL INFO Symmetric VA size=40GB
+38af56512508:10303:10303 [2] NCCL INFO Channel 00 : 2[2] -> 3[3] via SHM/direct
+38af56512508:10303:10303 [2] NCCL INFO Channel 01 : 2[2] -> 3[3] via SHM/direct
+38af56512508:10303:10303 [2] NCCL INFO Channel 02 : 2[2] -> 3[3] via SHM/direct
+38af56512508:10303:10303 [2] NCCL INFO Channel 03 : 2[2] -> 3[3] via SHM/direct
+38af56512508:10302:10302 [1] NCCL INFO Symmetric VA size=40GB
+38af56512508:10304:10304 [3] NCCL INFO Symmetric VA size=40GB
+38af56512508:10302:10302 [1] NCCL INFO Channel 00 : 1[1] -> 2[2] via SHM/direct
+38af56512508:10301:10301 [0] NCCL INFO Symmetric VA size=40GB
+38af56512508:10302:10302 [1] NCCL INFO Channel 01 : 1[1] -> 2[2] via SHM/direct
+38af56512508:10302:10302 [1] NCCL INFO Channel 02 : 1[1] -> 2[2] via SHM/direct
+38af56512508:10302:10302 [1] NCCL INFO Channel 03 : 1[1] -> 2[2] via SHM/direct
+38af56512508:10304:10304 [3] NCCL INFO Channel 00 : 3[3] -> 0[0] via SHM/direct
+38af56512508:10304:10304 [3] NCCL INFO Channel 01 : 3[3] -> 0[0] via SHM/direct
+38af56512508:10304:10304 [3] NCCL INFO Channel 02 : 3[3] -> 0[0] via SHM/direct
+38af56512508:10301:10301 [0] NCCL INFO Channel 00 : 0[0] -> 1[1] via SHM/direct
+38af56512508:10304:10304 [3] NCCL INFO Channel 03 : 3[3] -> 0[0] via SHM/direct
+38af56512508:10301:10301 [0] NCCL INFO Channel 01 : 0[0] -> 1[1] via SHM/direct
+38af56512508:10301:10301 [0] NCCL INFO Channel 02 : 0[0] -> 1[1] via SHM/direct
+38af56512508:10301:10301 [0] NCCL INFO Channel 03 : 0[0] -> 1[1] via SHM/direct
+38af56512508:10304:10304 [3] NCCL INFO Connected all rings, use ring PXN 0 GDR 1
+38af56512508:10301:10301 [0] NCCL INFO Connected all rings, use ring PXN 0 GDR 1
+38af56512508:10302:10302 [1] NCCL INFO Connected all rings, use ring PXN 0 GDR 1
+38af56512508:10303:10303 [2] NCCL INFO Connected all rings, use ring PXN 0 GDR 1
+09:58:51 [rank 2] resumed from local checkpoint step 1300
+09:58:51 [rank 0] resumed from local checkpoint step 1300
+09:58:51 [rank 1] resumed from local checkpoint step 1300
+09:58:51 [rank 3] resumed from local checkpoint step 1300
+09:58:51 [rank 1] step 1300 loss 0.37834 step_time 416 ms
+09:58:51 [rank 2] step 1300 loss 0.37824 step_time 419 ms
+09:58:51 [rank 3] step 1300 loss 0.37823 step_time 420 ms
+09:58:51 [rank 0] step 1300 loss 0.37832 step_time 425 ms
+09:58:57 [rank 2] step 1350 loss 0.37562 step_time 117 ms
+09:58:57 [rank 1] step 1350 loss 0.37566 step_time 117 ms09:58:57 [rank 3] step 1350 loss 0.37567 step_time 117 ms
+
+09:58:57 [rank 0] step 1350 loss 0.37557 step_time 119 ms
+09:59:03 [rank 1] step 1400 loss 0.38395 step_time 116 ms
+09:59:03 [rank 0] step 1400 loss 0.38381 step_time 120 ms
+09:59:03 [rank 3] step 1400 loss 0.38394 step_time 117 ms
+09:59:03 [rank 2] step 1400 loss 0.38398 step_time 122 ms
+09:59:09 [rank 3] step 1450 loss 0.37554 step_time 118 ms
+09:59:09 [rank 1] step 1450 loss 0.37566 step_time 118 ms
+09:59:09 [rank 2] step 1450 loss 0.37563 step_time 118 ms
+09:59:09 [rank 0] step 1450 loss 0.37564 step_time 118 ms
+09:59:15 [rank 2] step 1500 loss 0.37313 step_time 124 ms
+09:59:15 [rank 0] step 1500 loss 0.37312 step_time 124 ms
+09:59:15 [rank 3] step 1500 loss 0.37305 step_time 117 ms
+09:59:15 [rank 1] step 1500 loss 0.37309 step_time 118 ms
+09:59:21 [rank 2] step 1550 loss 0.37765 step_time 120 ms
+09:59:21 [rank 1] step 1550 loss 0.37771 step_time 120 ms
+09:59:21 [rank 3] step 1550 loss 0.37771 step_time 120 ms
+09:59:21 [rank 0] step 1550 loss 0.37768 step_time 121 ms
+09:59:27 [rank 1] step 1600 loss 0.37212 step_time 117 ms
+09:59:27 [rank 0] step 1600 loss 0.37216 step_time 122 ms
+09:59:27 [rank 2] step 1600 loss 0.37220 step_time 122 ms
+09:59:27 [rank 3] step 1600 loss 0.37213 step_time 118 ms
+09:59:33 [rank 1] step 1650 loss 0.37100 step_time 119 ms
+09:59:33 [rank 0] step 1650 loss 0.37106 step_time 119 ms
+09:59:33 [rank 2] step 1650 loss 0.37105 step_time 119 ms
+09:59:33 [rank 3] step 1650 loss 0.37107 step_time 119 ms
+09:59:39 [rank 3] step 1700 loss 0.37028 step_time 118 ms09:59:39 [rank 1] step 1700 loss 0.37029 step_time 118 ms
+
+09:59:39 [rank 0] step 1700 loss 0.37032 step_time 125 ms
+09:59:39 [rank 2] step 1700 loss 0.37024 step_time 125 ms
+09:59:45 [rank 0] step 1750 loss 0.37335 step_time 120 ms09:59:45 [rank 1] step 1750 loss 0.37342 step_time 120 ms
+
+09:59:45 [rank 3] step 1750 loss 0.37346 step_time 120 ms
+09:59:45 [rank 2] step 1750 loss 0.37336 step_time 120 ms
+09:59:51 [rank 2] step 1800 loss 0.37144 step_time 124 ms
+09:59:51 [rank 3] step 1800 loss 0.37147 step_time 118 ms
+09:59:51 [rank 0] step 1800 loss 0.37156 step_time 125 ms
+09:59:51 [rank 1] step 1800 loss 0.37158 step_time 121 ms
+09:59:57 [rank 0] step 1850 loss 0.37006 step_time 121 ms
+09:59:57 [rank 3] step 1850 loss 0.37009 step_time 122 ms
+09:59:57 [rank 1] step 1850 loss 0.37014 step_time 122 ms
+09:59:57 [rank 2] step 1850 loss 0.37007 step_time 122 ms
+10:00:03 [rank 1] step 1900 loss 0.36687 step_time 118 ms
+10:00:03 [rank 0] step 1900 loss 0.36688 step_time 121 ms
+10:00:03 [rank 3] step 1900 loss 0.36694 step_time 125 ms10:00:03 [rank 2] step 1900 loss 0.36697 step_time 125 ms
+
+10:00:09 [rank 1] step 1950 loss 0.36623 step_time 121 ms
+10:00:09 [rank 0] step 1950 loss 0.36620 step_time 121 ms
+10:00:09 [rank 3] step 1950 loss 0.36620 step_time 121 ms10:00:09 [rank 2] step 1950 loss 0.36623 step_time 121 ms
+
+10:00:15 [rank 1] step 2000 loss 0.36984 step_time 126 ms
+10:00:15 [rank 2] step 2000 loss 0.36981 step_time 129 ms
+10:00:15 [rank 3] step 2000 loss 0.36991 step_time 118 ms
+10:00:15 [rank 0] step 2000 loss 0.36985 step_time 129 ms
+10:00:21 [rank 1] step 2050 loss 0.36559 step_time 121 ms
+10:00:21 [rank 0] step 2050 loss 0.36555 step_time 121 ms
+10:00:21 [rank 3] step 2050 loss 0.36544 step_time 121 ms
+10:00:21 [rank 2] step 2050 loss 0.36555 step_time 121 ms
+10:00:27 [rank 2] step 2100 loss 0.36401 step_time 129 ms
+10:00:27 [rank 1] step 2100 loss 0.36410 step_time 125 ms
+10:00:27 [rank 3] step 2100 loss 0.36411 step_time 122 ms
+10:00:27 [rank 0] step 2100 loss 0.36408 step_time 119 ms
+10:00:34 [rank 1] step 2150 loss 0.36348 step_time 121 ms
+10:00:34 [rank 2] step 2150 loss 0.36342 step_time 122 ms
+10:00:34 [rank 0] step 2150 loss 0.36336 step_time 122 ms
+10:00:34 [rank 3] step 2150 loss 0.36338 step_time 122 ms
+10:00:40 [rank 1] step 2200 loss 0.36504 step_time 119 ms10:00:40 [rank 3] step 2200 loss 0.36508 step_time 118 ms
+
+10:00:40 [rank 2] step 2200 loss 0.36505 step_time 125 ms
+10:00:40 [rank 0] step 2200 loss 0.36498 step_time 122 ms
+10:00:46 [rank 3] step 2250 loss 0.36367 step_time 121 ms
+10:00:46 [rank 1] step 2250 loss 0.36358 step_time 121 ms
+10:00:46 [rank 2] step 2250 loss 0.36373 step_time 122 ms
+10:00:46 [rank 0] step 2250 loss 0.36366 step_time 121 ms
+10:00:52 [rank 1] step 2300 loss 0.36197 step_time 122 ms
+10:00:52 [rank 3] step 2300 loss 0.36196 step_time 119 ms
+10:00:52 [rank 2] step 2300 loss 0.36187 step_time 120 ms
+10:00:52 [rank 0] step 2300 loss 0.36181 step_time 119 ms
+10:00:58 [rank 1] step 2350 loss 0.36129 step_time 120 ms
+10:00:58 [rank 2] step 2350 loss 0.36132 step_time 120 ms
+10:00:58 [rank 3] step 2350 loss 0.36137 step_time 120 ms
+10:00:58 [rank 0] step 2350 loss 0.36123 step_time 121 ms
+10:01:04 [rank 2] step 2400 loss 0.36018 step_time 124 ms
+10:01:04 [rank 3] step 2400 loss 0.36009 step_time 118 ms
+10:01:04 [rank 1] step 2400 loss 0.36017 step_time 121 ms
+10:01:04 [rank 0] step 2400 loss 0.36016 step_time 119 ms
+10:01:10 [rank 2] step 2450 loss 0.36485 step_time 121 ms
+10:01:10 [rank 1] step 2450 loss 0.36484 step_time 121 ms
+10:01:10 [rank 3] step 2450 loss 0.36501 step_time 121 ms
+10:01:10 [rank 0] step 2450 loss 0.36488 step_time 121 ms
+10:01:16 [rank 2] step 2500 loss 0.36000 step_time 126 ms10:01:16 [rank 3] step 2500 loss 0.36001 step_time 118 ms
+
+10:01:16 [rank 1] step 2500 loss 0.36002 step_time 122 ms
+10:01:16 [rank 0] step 2500 loss 0.35997 step_time 123 ms
+10:01:22 [rank 1] step 2550 loss 0.35939 step_time 121 ms
+10:01:22 [rank 0] step 2550 loss 0.35945 step_time 121 ms
+10:01:22 [rank 2] step 2550 loss 0.35946 step_time 121 ms
+10:01:22 [rank 3] step 2550 loss 0.35932 step_time 121 ms
+10:01:28 [rank 2] step 2600 loss 0.35810 step_time 131 ms10:01:28 [rank 1] step 2600 loss 0.35810 step_time 125 ms
+
+10:01:28 [rank 3] step 2600 loss 0.35817 step_time 123 ms
+10:01:28 [rank 0] step 2600 loss 0.35802 step_time 119 ms
+10:01:34 [rank 1] step 2650 loss 0.35754 step_time 122 ms
+10:01:34 [rank 0] step 2650 loss 0.35752 step_time 122 ms
+10:01:34 [rank 2] step 2650 loss 0.35756 step_time 122 ms
+10:01:34 [rank 3] step 2650 loss 0.35754 step_time 122 ms
+10:01:41 [rank 2] step 2700 loss 0.35765 step_time 125 ms
+10:01:41 [rank 3] step 2700 loss 0.35771 step_time 118 ms10:01:41 [rank 1] step 2700 loss 0.35771 step_time 123 ms
+
+10:01:41 [rank 0] step 2700 loss 0.35770 step_time 120 ms
+10:01:47 [rank 1] step 2750 loss 0.35677 step_time 122 ms
+10:01:47 [rank 0] step 2750 loss 0.35680 step_time 122 ms
+10:01:47 [rank 2] step 2750 loss 0.35674 step_time 122 ms
+10:01:47 [rank 3] step 2750 loss 0.35672 step_time 122 ms
+10:01:53 [rank 1] step 2800 loss 0.35574 step_time 122 ms
+10:01:53 [rank 3] step 2800 loss 0.35583 step_time 117 ms
+10:01:53 [rank 2] step 2800 loss 0.35570 step_time 125 ms
+10:01:53 [rank 0] step 2800 loss 0.35568 step_time 120 ms
+10:01:59 [rank 2] step 2850 loss 0.35542 step_time 121 ms
+10:01:59 [rank 1] step 2850 loss 0.35533 step_time 122 ms
+10:01:59 [rank 3] step 2850 loss 0.35532 step_time 121 ms
+10:01:59 [rank 0] step 2850 loss 0.35531 step_time 122 ms
+10:02:05 [rank 2] step 2900 loss 0.35555 step_time 123 ms10:02:05 [rank 3] step 2900 loss 0.35563 step_time 118 ms
+
+10:02:05 [rank 1] step 2900 loss 0.35558 step_time 121 ms
+10:02:05 [rank 0] step 2900 loss 0.35568 step_time 121 ms
+10:02:11 [rank 1] step 2950 loss 0.35451 step_time 123 ms
+10:02:11 [rank 0] step 2950 loss 0.35450 step_time 123 ms
+10:02:11 [rank 3] step 2950 loss 0.35447 step_time 123 ms
+10:02:11 [rank 2] step 2950 loss 0.35452 step_time 122 ms
+10:02:17 [rank 1] step 3000 loss 0.35411 step_time 122 ms
+10:02:17 [rank 0] step 3000 loss 0.35394 step_time 120 ms
+10:02:17 [rank 2] step 3000 loss 0.35408 step_time 124 ms10:02:17 [rank 3] step 3000 loss 0.35401 step_time 120 ms
+
+10:02:23 [rank 1] step 3050 loss 0.35372 step_time 121 ms
+10:02:23 [rank 0] step 3050 loss 0.35372 step_time 121 ms
+10:02:23 [rank 2] step 3050 loss 0.35375 step_time 121 ms
+10:02:23 [rank 3] step 3050 loss 0.35381 step_time 121 ms
+10:02:29 [rank 1] step 3100 loss 0.35310 step_time 124 ms
+10:02:29 [rank 3] step 3100 loss 0.35303 step_time 119 ms10:02:29 [rank 2] step 3100 loss 0.35321 step_time 126 ms
+
+10:02:29 [rank 0] step 3100 loss 0.35306 step_time 119 ms
+10:02:35 [rank 1] step 3150 loss 0.35288 step_time 121 ms
+10:02:35 [rank 0] step 3150 loss 0.35276 step_time 121 ms
+10:02:35 [rank 3] step 3150 loss 0.35287 step_time 121 ms10:02:35 [rank 2] step 3150 loss 0.35283 step_time 121 ms
+
+10:02:42 [rank 2] step 3200 loss 0.35335 step_time 129 ms
+10:02:42 [rank 3] step 3200 loss 0.35343 step_time 123 ms
+10:02:42 [rank 1] step 3200 loss 0.35328 step_time 125 ms
+10:02:42 [rank 0] step 3200 loss 0.35338 step_time 120 ms
+10:02:48 [rank 2] step 3250 loss 0.35239 step_time 121 ms10:02:48 [rank 1] step 3250 loss 0.35232 step_time 121 ms
+
+10:02:48 [rank 3] step 3250 loss 0.35238 step_time 121 ms
+10:02:48 [rank 0] step 3250 loss 0.35234 step_time 121 ms
+10:02:54 [rank 2] step 3300 loss 0.35099 step_time 123 ms
+10:02:54 [rank 1] step 3300 loss 0.35100 step_time 120 ms10:02:54 [rank 3] step 3300 loss 0.35105 step_time 118 ms
+
+10:02:54 [rank 0] step 3300 loss 0.35101 step_time 119 ms
+10:03:00 [rank 0] step 3350 loss 0.35132 step_time 122 ms
+10:03:00 [rank 1] step 3350 loss 0.35128 step_time 122 ms
+10:03:00 [rank 2] step 3350 loss 0.35125 step_time 121 ms10:03:00 [rank 3] step 3350 loss 0.35125 step_time 122 ms
+
+10:03:06 [rank 1] step 3400 loss 0.35097 step_time 126 ms
+10:03:06 [rank 3] step 3400 loss 0.35092 step_time 125 ms10:03:06 [rank 2] step 3400 loss 0.35094 step_time 127 ms
+
+10:03:06 [rank 0] step 3400 loss 0.35095 step_time 119 ms
+10:03:12 [rank 1] step 3450 loss 0.34987 step_time 120 ms10:03:12 [rank 2] step 3450 loss 0.34981 step_time 120 ms
+
+10:03:12 [rank 3] step 3450 loss 0.34979 step_time 120 ms
+10:03:12 [rank 0] step 3450 loss 0.34976 step_time 120 ms
+10:03:18 [rank 3] step 3500 loss 0.35349 step_time 123 ms
+10:03:18 [rank 1] step 3500 loss 0.35355 step_time 126 ms
+10:03:18 [rank 0] step 3500 loss 0.35342 step_time 120 ms
+10:03:18 [rank 2] step 3500 loss 0.35352 step_time 128 ms
+10:03:24 [rank 1] step 3550 loss 0.34946 step_time 120 ms
+10:03:24 [rank 0] step 3550 loss 0.34935 step_time 120 ms
+10:03:24 [rank 3] step 3550 loss 0.34935 step_time 120 ms
+10:03:24 [rank 2] step 3550 loss 0.34948 step_time 120 ms
+10:03:30 [rank 0] step 3600 loss 0.34857 step_time 120 ms
+10:03:30 [rank 3] step 3600 loss 0.34840 step_time 122 ms
+10:03:30 [rank 2] step 3600 loss 0.34844 step_time 129 ms
+10:03:30 [rank 1] step 3600 loss 0.34850 step_time 124 ms
+10:03:36 [rank 0] step 3650 loss 0.35202 step_time 121 ms
+10:03:36 [rank 3] step 3650 loss 0.35205 step_time 121 ms
+10:03:36 [rank 2] step 3650 loss 0.35213 step_time 121 ms
+10:03:36 [rank 1] step 3650 loss 0.35194 step_time 122 ms
+10:03:42 [rank 3] step 3700 loss 0.34819 step_time 117 ms10:03:42 [rank 2] step 3700 loss 0.34824 step_time 123 ms
+
+10:03:42 [rank 1] step 3700 loss 0.34817 step_time 119 ms
+10:03:42 [rank 0] step 3700 loss 0.34805 step_time 121 ms
+10:03:49 [rank 1] step 3750 loss 0.34748 step_time 121 ms10:03:49 [rank 0] step 3750 loss 0.34746 step_time 121 ms
+
+10:03:49 [rank 3] step 3750 loss 0.34747 step_time 121 ms
+10:03:49 [rank 2] step 3750 loss 0.34751 step_time 121 ms
+10:03:55 [rank 1] step 3800 loss 0.34771 step_time 119 ms10:03:55 [rank 3] step 3800 loss 0.34761 step_time 118 ms
+
+10:03:55 [rank 2] step 3800 loss 0.34761 step_time 125 ms
+10:03:55 [rank 0] step 3800 loss 0.34758 step_time 122 ms
+10:04:01 [rank 2] step 3850 loss 0.34643 step_time 121 ms
+10:04:01 [rank 3] step 3850 loss 0.34642 step_time 121 ms
+10:04:01 [rank 0] step 3850 loss 0.34636 step_time 121 ms10:04:01 [rank 1] step 3850 loss 0.34640 step_time 121 ms
+
+10:04:07 [rank 3] step 3900 loss 0.35477 step_time 119 ms10:04:07 [rank 2] step 3900 loss 0.35482 step_time 124 ms10:04:07 [rank 1] step 3900 loss 0.35476 step_time 120 ms
+
+
+10:04:07 [rank 0] step 3900 loss 0.35476 step_time 120 ms
+10:04:13 [rank 1] step 3950 loss 0.34574 step_time 121 ms10:04:13 [rank 2] step 3950 loss 0.34574 step_time 120 ms
+
+10:04:13 [rank 0] step 3950 loss 0.34589 step_time 120 ms
+10:04:13 [rank 3] step 3950 loss 0.34584 step_time 120 ms
+10:04:19 [rank 1] step 4000 loss 0.34605 step_time 124 ms
+10:04:19 [rank 2] step 4000 loss 0.34598 step_time 129 ms
+10:04:19 [rank 3] step 4000 loss 0.34592 step_time 121 ms
+10:04:19 [rank 0] step 4000 loss 0.34604 step_time 119 ms
+10:04:25 [rank 3] step 4050 loss 0.34527 step_time 122 ms
+10:04:25 [rank 0] step 4050 loss 0.34525 step_time 122 ms10:04:25 [rank 1] step 4050 loss 0.34522 step_time 122 ms
+
+10:04:25 [rank 2] step 4050 loss 0.34524 step_time 122 ms
+10:04:31 [rank 2] step 4100 loss 0.34446 step_time 125 ms
+10:04:31 [rank 0] step 4100 loss 0.34460 step_time 119 ms10:04:31 [rank 3] step 4100 loss 0.34440 step_time 118 ms
+
+10:04:31 [rank 1] step 4100 loss 0.34461 step_time 120 ms
+10:04:37 [rank 0] step 4150 loss 0.35145 step_time 121 ms
+10:04:37 [rank 1] step 4150 loss 0.35144 step_time 121 ms
+10:04:37 [rank 2] step 4150 loss 0.35143 step_time 121 ms
+10:04:37 [rank 3] step 4150 loss 0.35138 step_time 121 ms
+10:04:43 [rank 2] step 4200 loss 0.34438 step_time 124 ms
+10:04:43 [rank 1] step 4200 loss 0.34442 step_time 120 ms10:04:43 [rank 3] step 4200 loss 0.34450 step_time 119 ms
+
+10:04:43 [rank 0] step 4200 loss 0.34433 step_time 123 ms
+10:04:49 [rank 0] step 4250 loss 0.34876 step_time 120 ms
+10:04:49 [rank 1] step 4250 loss 0.34896 step_time 120 ms
+10:04:49 [rank 2] step 4250 loss 0.34887 step_time 121 ms
+10:04:49 [rank 3] step 4250 loss 0.34886 step_time 121 ms
+10:04:56 [rank 3] step 4300 loss 0.34321 step_time 120 ms10:04:56 [rank 2] step 4300 loss 0.34302 step_time 126 ms
+
+10:04:56 [rank 1] step 4300 loss 0.34316 step_time 123 ms10:04:56 [rank 0] step 4300 loss 0.34314 step_time 119 ms
+
+10:05:02 [rank 0] step 4350 loss 0.34280 step_time 121 ms
+10:05:02 [rank 1] step 4350 loss 0.34275 step_time 121 ms
+10:05:02 [rank 3] step 4350 loss 0.34304 step_time 121 ms
+10:05:02 [rank 2] step 4350 loss 0.34278 step_time 121 ms
+10:05:08 [rank 1] step 4400 loss 0.34259 step_time 122 ms10:05:08 [rank 2] step 4400 loss 0.34265 step_time 126 ms
+
+10:05:08 [rank 3] step 4400 loss 0.34269 step_time 118 ms
+10:05:08 [rank 0] step 4400 loss 0.34264 step_time 122 ms
+10:05:14 [rank 1] step 4450 loss 0.34207 step_time 121 ms10:05:14 [rank 0] step 4450 loss 0.34190 step_time 121 ms
+
+10:05:14 [rank 3] step 4450 loss 0.34206 step_time 121 ms
+10:05:14 [rank 2] step 4450 loss 0.34202 step_time 121 ms
+10:05:20 [rank 1] step 4500 loss 0.34226 step_time 120 ms10:05:20 [rank 2] step 4500 loss 0.34228 step_time 123 ms
+
+10:05:20 [rank 0] step 4500 loss 0.34227 step_time 120 ms
+10:05:20 [rank 3] step 4500 loss 0.34237 step_time 118 ms
+10:05:26 [rank 0] step 4550 loss 0.34157 step_time 121 ms
+10:05:26 [rank 1] step 4550 loss 0.34154 step_time 121 ms
+10:05:26 [rank 3] step 4550 loss 0.34161 step_time 121 ms
+10:05:26 [rank 2] step 4550 loss 0.34154 step_time 121 ms
+10:05:32 [rank 1] step 4600 loss 0.34126 step_time 120 ms
+10:05:32 [rank 0] step 4600 loss 0.34135 step_time 120 ms
+10:05:32 [rank 3] step 4600 loss 0.34134 step_time 119 ms
+10:05:32 [rank 2] step 4600 loss 0.34129 step_time 120 ms
+10:05:38 [rank 1] step 4650 loss 0.34049 step_time 121 ms
+10:05:38 [rank 0] step 4650 loss 0.34053 step_time 121 ms
+10:05:38 [rank 3] step 4650 loss 0.34053 step_time 121 ms10:05:38 [rank 2] step 4650 loss 0.34049 step_time 121 ms
+
+10:05:44 [rank 1] step 4700 loss 0.34183 step_time 120 ms
+10:05:44 [rank 2] step 4700 loss 0.34189 step_time 123 ms
+10:05:44 [rank 0] step 4700 loss 0.34182 step_time 120 ms10:05:44 [rank 3] step 4700 loss 0.34180 step_time 119 ms
+
+10:05:50 [rank 1] step 4750 loss 0.33995 step_time 121 ms
+10:05:50 [rank 0] step 4750 loss 0.33996 step_time 121 ms
+10:05:50 [rank 3] step 4750 loss 0.34001 step_time 121 ms
+10:05:50 [rank 2] step 4750 loss 0.33987 step_time 121 ms
+10:05:56 [rank 1] step 4800 loss 0.34266 step_time 121 ms10:05:56 [rank 2] step 4800 loss 0.34256 step_time 124 ms
+
+10:05:56 [rank 3] step 4800 loss 0.34263 step_time 117 ms
+10:05:56 [rank 0] step 4800 loss 0.34259 step_time 121 ms
+10:06:02 [rank 1] step 4850 loss 0.33967 step_time 121 ms10:06:02 [rank 0] step 4850 loss 0.33968 step_time 121 ms
+
+10:06:02 [rank 2] step 4850 loss 0.33966 step_time 121 ms
+10:06:02 [rank 3] step 4850 loss 0.33972 step_time 121 ms
+10:06:09 [rank 2] step 4900 loss 0.34173 step_time 123 ms
+10:06:09 [rank 1] step 4900 loss 0.34187 step_time 119 ms
+10:06:09 [rank 3] step 4900 loss 0.34178 step_time 118 ms
+10:06:09 [rank 0] step 4900 loss 0.34186 step_time 119 ms
+10:06:15 [rank 0] step 4950 loss 0.33895 step_time 122 ms10:06:15 [rank 1] step 4950 loss 0.33881 step_time 122 ms
+
+10:06:15 [rank 3] step 4950 loss 0.33881 step_time 122 ms
+10:06:15 [rank 2] step 4950 loss 0.33891 step_time 122 ms
+10:06:21 [rank 1] step 5000 loss 0.33869 step_time 119 ms10:06:21 [rank 0] step 5000 loss 0.33855 step_time 119 ms
+
+10:06:21 [rank 3] step 5000 loss 0.33852 step_time 117 ms10:06:21 [rank 2] step 5000 loss 0.33861 step_time 123 ms
+
+10:06:27 [rank 0] step 5050 loss 0.33866 step_time 121 ms
+10:06:27 [rank 1] step 5050 loss 0.33870 step_time 121 ms
+10:06:27 [rank 3] step 5050 loss 0.33876 step_time 121 ms
+10:06:27 [rank 2] step 5050 loss 0.33877 step_time 120 ms
+10:06:33 [rank 1] step 5100 loss 0.33778 step_time 120 ms10:06:33 [rank 0] step 5100 loss 0.33793 step_time 120 ms
+
+10:06:33 [rank 3] step 5100 loss 0.33801 step_time 118 ms
+10:06:33 [rank 2] step 5100 loss 0.33785 step_time 120 ms
+10:06:39 [rank 0] step 5150 loss 0.33766 step_time 122 ms10:06:39 [rank 1] step 5150 loss 0.33767 step_time 121 ms
+
+10:06:39 [rank 3] step 5150 loss 0.33759 step_time 122 ms
+10:06:39 [rank 2] step 5150 loss 0.33755 step_time 122 ms
+10:06:45 [rank 1] step 5200 loss 0.33952 step_time 119 ms10:06:45 [rank 2] step 5200 loss 0.33950 step_time 121 ms10:06:45 [rank 0] step 5200 loss 0.33944 step_time 119 ms
+
+
+10:06:45 [rank 3] step 5200 loss 0.33942 step_time 118 ms
+10:06:51 [rank 0] step 5250 loss 0.33671 step_time 122 ms
+10:06:51 [rank 1] step 5250 loss 0.33675 step_time 122 ms
+10:06:51 [rank 3] step 5250 loss 0.33675 step_time 122 ms
+10:06:51 [rank 2] step 5250 loss 0.33668 step_time 122 ms
+10:06:57 [rank 0] step 5300 loss 0.33666 step_time 120 ms10:06:57 [rank 1] step 5300 loss 0.33671 step_time 122 ms
+
+10:06:57 [rank 2] step 5300 loss 0.33664 step_time 124 ms
+10:06:57 [rank 3] step 5300 loss 0.33665 step_time 120 ms
+10:07:03 [rank 0] step 5350 loss 0.33694 step_time 121 ms
+10:07:03 [rank 1] step 5350 loss 0.33701 step_time 121 ms
+10:07:03 [rank 2] step 5350 loss 0.33702 step_time 121 ms
+10:07:03 [rank 3] step 5350 loss 0.33705 step_time 121 ms
+10:07:09 [rank 1] step 5400 loss 0.33601 step_time 119 ms10:07:09 [rank 0] step 5400 loss 0.33593 step_time 120 ms10:07:09 [rank 3] step 5400 loss 0.33589 step_time 118 ms
+
+
+10:07:09 [rank 2] step 5400 loss 0.33589 step_time 123 ms
+10:07:15 [rank 1] step 5450 loss 0.33585 step_time 121 ms
+10:07:15 [rank 0] step 5450 loss 0.33591 step_time 121 ms
+10:07:15 [rank 3] step 5450 loss 0.33595 step_time 120 ms
+10:07:15 [rank 2] step 5450 loss 0.33581 step_time 120 ms
+10:07:22 [rank 1] step 5500 loss 0.33536 step_time 118 ms
+10:07:22 [rank 2] step 5500 loss 0.33539 step_time 124 ms10:07:22 [rank 3] step 5500 loss 0.33534 step_time 119 ms
+
+10:07:22 [rank 0] step 5500 loss 0.33533 step_time 121 ms
+10:07:28 [rank 0] step 5550 loss 0.33590 step_time 121 ms10:07:28 [rank 1] step 5550 loss 0.33581 step_time 121 ms
+
+10:07:28 [rank 3] step 5550 loss 0.33589 step_time 121 ms
+10:07:28 [rank 2] step 5550 loss 0.33596 step_time 120 ms
+10:07:34 [rank 1] step 5600 loss 0.33446 step_time 120 ms10:07:34 [rank 2] step 5600 loss 0.33456 step_time 120 ms
+
+10:07:34 [rank 0] step 5600 loss 0.33442 step_time 121 ms
+10:07:34 [rank 3] step 5600 loss 0.33432 step_time 118 ms
+10:07:40 [rank 0] step 5650 loss 0.33472 step_time 121 ms10:07:40 [rank 1] step 5650 loss 0.33477 step_time 121 ms
+
+10:07:40 [rank 3] step 5650 loss 0.33470 step_time 121 ms
+10:07:40 [rank 2] step 5650 loss 0.33459 step_time 121 ms
+10:07:46 [rank 2] step 5700 loss 0.33381 step_time 120 ms
+10:07:46 [rank 3] step 5700 loss 0.33385 step_time 118 ms10:07:46 [rank 0] step 5700 loss 0.33377 step_time 119 ms
+
+10:07:46 [rank 1] step 5700 loss 0.33384 step_time 120 ms
+10:07:52 [rank 1] step 5750 loss 0.33438 step_time 122 ms
+10:07:52 [rank 3] step 5750 loss 0.33439 step_time 122 ms
+10:07:52 [rank 0] step 5750 loss 0.33441 step_time 122 ms
+10:07:52 [rank 2] step 5750 loss 0.33442 step_time 122 ms
+10:07:58 [rank 3] step 5800 loss 0.33365 step_time 119 ms
+10:07:58 [rank 1] step 5800 loss 0.33370 step_time 121 ms10:07:58 [rank 0] step 5800 loss 0.33362 step_time 119 ms
+
+10:07:58 [rank 2] step 5800 loss 0.33357 step_time 125 ms
+10:08:04 [rank 0] step 5850 loss 0.33449 step_time 122 ms10:08:04 [rank 1] step 5850 loss 0.33448 step_time 122 ms
+
+10:08:04 [rank 3] step 5850 loss 0.33443 step_time 122 ms
+10:08:04 [rank 2] step 5850 loss 0.33437 step_time 122 ms
+10:08:10 [rank 1] step 5900 loss 0.33264 step_time 120 ms10:08:10 [rank 2] step 5900 loss 0.33280 step_time 125 ms
+
+10:08:10 [rank 3] step 5900 loss 0.33265 step_time 119 ms
+10:08:10 [rank 0] step 5900 loss 0.33267 step_time 121 ms
+10:08:16 [rank 0] step 5950 loss 0.34137 step_time 121 ms10:08:16 [rank 1] step 5950 loss 0.34137 step_time 121 ms
+
+10:08:16 [rank 3] step 5950 loss 0.34129 step_time 121 ms10:08:16 [rank 2] step 5950 loss 0.34127 step_time 121 ms
+
+10:08:22 [rank 2] step 6000 loss 0.33273 step_time 123 ms
+10:08:22 [rank 1] step 6000 loss 0.33257 step_time 118 ms10:08:22 [rank 3] step 6000 loss 0.33265 step_time 119 ms
+
+10:08:22 [rank 0] step 6000 loss 0.33258 step_time 121 ms
+10:08:28 [rank 3] step 6050 loss 0.33239 step_time 121 ms
+10:08:28 [rank 1] step 6050 loss 0.33243 step_time 121 ms
+10:08:28 [rank 0] step 6050 loss 0.33247 step_time 121 ms
+10:08:28 [rank 2] step 6050 loss 0.33245 step_time 121 ms
+10:08:35 [rank 1] step 6100 loss 0.33209 step_time 120 ms10:08:35 [rank 2] step 6100 loss 0.33217 step_time 124 ms
+
+10:08:35 [rank 0] step 6100 loss 0.33210 step_time 120 ms
+10:08:35 [rank 3] step 6100 loss 0.33212 step_time 118 ms
+10:08:41 [rank 0] step 6150 loss 0.33190 step_time 121 ms
+10:08:41 [rank 1] step 6150 loss 0.33177 step_time 121 ms
+10:08:41 [rank 3] step 6150 loss 0.33171 step_time 121 ms10:08:41 [rank 2] step 6150 loss 0.33201 step_time 121 ms
+
+10:08:47 [rank 2] step 6200 loss 0.33246 step_time 124 ms
+10:08:47 [rank 0] step 6200 loss 0.33243 step_time 120 ms
+10:08:47 [rank 3] step 6200 loss 0.33242 step_time 117 ms
+10:08:47 [rank 1] step 6200 loss 0.33234 step_time 120 ms
+10:08:53 [rank 0] step 6250 loss 0.33133 step_time 121 ms
+10:08:53 [rank 2] step 6250 loss 0.33122 step_time 121 ms10:08:53 [rank 3] step 6250 loss 0.33136 step_time 121 ms
+
+10:08:53 [rank 1] step 6250 loss 0.33122 step_time 121 ms
+10:08:59 [rank 0] step 6300 loss 0.33481 step_time 120 ms
+10:08:59 [rank 1] step 6300 loss 0.33482 step_time 120 ms
+10:08:59 [rank 3] step 6300 loss 0.33483 step_time 119 ms
+10:08:59 [rank 2] step 6300 loss 0.33478 step_time 120 ms
+10:09:05 [rank 3] step 6350 loss 0.33136 step_time 121 ms10:09:05 [rank 0] step 6350 loss 0.33146 step_time 121 ms
+
+10:09:05 [rank 1] step 6350 loss 0.33147 step_time 121 ms
+10:09:05 [rank 2] step 6350 loss 0.33140 step_time 121 ms
+10:09:11 [rank 2] step 6400 loss 0.33227 step_time 122 ms
+10:09:11 [rank 3] step 6400 loss 0.33222 step_time 118 ms10:09:11 [rank 0] step 6400 loss 0.33228 step_time 120 ms
+
+10:09:11 [rank 1] step 6400 loss 0.33233 step_time 119 ms
+10:09:17 [rank 1] step 6450 loss 0.33097 step_time 121 ms
+10:09:17 [rank 0] step 6450 loss 0.33092 step_time 121 ms
+10:09:17 [rank 3] step 6450 loss 0.33094 step_time 121 ms10:09:17 [rank 2] step 6450 loss 0.33098 step_time 121 ms
+
+10:09:23 [rank 3] step 6500 loss 0.33014 step_time 118 ms10:09:23 [rank 0] step 6500 loss 0.33029 step_time 119 ms10:09:23 [rank 2] step 6500 loss 0.33021 step_time 123 ms
+
+
+10:09:23 [rank 1] step 6500 loss 0.33020 step_time 119 ms
+10:09:29 [rank 2] step 6550 loss 0.33041 step_time 121 ms
+10:09:29 [rank 3] step 6550 loss 0.33038 step_time 121 ms
+10:09:29 [rank 0] step 6550 loss 0.33039 step_time 121 ms
+10:09:29 [rank 1] step 6550 loss 0.33044 step_time 121 ms
+10:09:35 [rank 2] step 6600 loss 0.33000 step_time 124 ms
+10:09:35 [rank 3] step 6600 loss 0.33003 step_time 118 ms10:09:35 [rank 1] step 6600 loss 0.33008 step_time 120 ms
+
+10:09:35 [rank 0] step 6600 loss 0.32999 step_time 120 ms
+10:09:41 [rank 2] step 6650 loss 0.33218 step_time 121 ms
+10:09:41 [rank 3] step 6650 loss 0.33212 step_time 121 ms
+10:09:41 [rank 0] step 6650 loss 0.33211 step_time 121 ms10:09:41 [rank 1] step 6650 loss 0.33222 step_time 121 ms
+
+10:09:48 [rank 2] step 6700 loss 0.32955 step_time 124 ms
+10:09:48 [rank 3] step 6700 loss 0.32953 step_time 118 ms
+10:09:48 [rank 1] step 6700 loss 0.32942 step_time 119 ms
+10:09:48 [rank 0] step 6700 loss 0.32958 step_time 120 ms
+10:09:54 [rank 3] step 6750 loss 0.32978 step_time 122 ms10:09:54 [rank 1] step 6750 loss 0.32969 step_time 122 ms10:09:54 [rank 2] step 6750 loss 0.32977 step_time 121 ms
+
+
+10:09:54 [rank 0] step 6750 loss 0.32976 step_time 122 ms
+10:10:00 [rank 3] step 6800 loss 0.33044 step_time 117 ms10:10:00 [rank 2] step 6800 loss 0.33028 step_time 119 ms
+
+10:10:00 [rank 1] step 6800 loss 0.33033 step_time 121 ms
+10:10:00 [rank 0] step 6800 loss 0.33023 step_time 121 ms
+10:10:06 [rank 1] step 6850 loss 0.32882 step_time 123 ms10:10:06 [rank 0] step 6850 loss 0.32883 step_time 123 ms
+
+10:10:06 [rank 3] step 6850 loss 0.32875 step_time 123 ms10:10:06 [rank 2] step 6850 loss 0.32886 step_time 123 ms
+
+10:10:12 [rank 2] step 6900 loss 0.33028 step_time 124 ms
+10:10:12 [rank 1] step 6900 loss 0.33028 step_time 120 ms10:10:12 [rank 3] step 6900 loss 0.33022 step_time 119 ms
+
+10:10:12 [rank 0] step 6900 loss 0.33031 step_time 119 ms
+10:10:18 [rank 1] step 6950 loss 0.32826 step_time 121 ms
+10:10:18 [rank 0] step 6950 loss 0.32843 step_time 121 ms
+10:10:18 [rank 2] step 6950 loss 0.32838 step_time 121 ms
+10:10:18 [rank 3] step 6950 loss 0.32831 step_time 121 ms
+10:10:24 [rank 2] step 7000 loss 0.32835 step_time 123 ms
+10:10:24 [rank 1] step 7000 loss 0.32848 step_time 119 ms10:10:24 [rank 3] step 7000 loss 0.32833 step_time 117 ms
+
+10:10:24 [rank 0] step 7000 loss 0.32838 step_time 119 ms
+10:10:30 [rank 0] step 7050 loss 0.32910 step_time 121 ms
+10:10:30 [rank 1] step 7050 loss 0.32889 step_time 121 ms
+10:10:30 [rank 3] step 7050 loss 0.32888 step_time 121 ms
+10:10:30 [rank 2] step 7050 loss 0.32893 step_time 121 ms
+10:10:36 [rank 3] step 7100 loss 0.32790 step_time 119 ms10:10:36 [rank 2] step 7100 loss 0.32782 step_time 124 ms
+
+10:10:36 [rank 0] step 7100 loss 0.32774 step_time 121 ms
+10:10:36 [rank 1] step 7100 loss 0.32773 step_time 120 ms
+10:10:42 [rank 0] step 7150 loss 0.32890 step_time 121 ms
+10:10:42 [rank 1] step 7150 loss 0.32887 step_time 121 ms
+10:10:42 [rank 2] step 7150 loss 0.32879 step_time 121 ms10:10:42 [rank 3] step 7150 loss 0.32876 step_time 121 ms
+
+10:10:48 [rank 2] step 7200 loss 0.32717 step_time 123 ms
+10:10:48 [rank 3] step 7200 loss 0.32715 step_time 117 ms
+10:10:48 [rank 1] step 7200 loss 0.32723 step_time 118 ms
+10:10:48 [rank 0] step 7200 loss 0.32725 step_time 119 ms
+10:10:54 [rank 0] step 7250 loss 0.33084 step_time 121 ms
+10:10:54 [rank 1] step 7250 loss 0.33082 step_time 121 ms
+10:10:54 [rank 3] step 7250 loss 0.33090 step_time 121 ms
+10:10:54 [rank 2] step 7250 loss 0.33089 step_time 121 ms
+10:11:01 [rank 3] step 7300 loss 0.32716 step_time 120 ms10:11:01 [rank 2] step 7300 loss 0.32718 step_time 124 ms
+
+10:11:01 [rank 1] step 7300 loss 0.32723 step_time 119 ms
+10:11:01 [rank 0] step 7300 loss 0.32722 step_time 119 ms
+10:11:07 [rank 1] step 7350 loss 0.32676 step_time 122 ms
+10:11:07 [rank 0] step 7350 loss 0.32677 step_time 122 ms
+10:11:07 [rank 3] step 7350 loss 0.32670 step_time 122 ms10:11:07 [rank 2] step 7350 loss 0.32658 step_time 122 ms
+
+Thread 0x0000717da2ffd6c0 (most recent call first):
+  <no Python frame>
+
+Thread 0x0000717da37fe6c0 (most recent call first):
+  <no Python frame>
+
+Thread 0x0000717da3fff6c0 (most recent call first):
+  <no Python frame>
+
+Thread 0x0000717e608766c0 (most recent call first):
+  <no Python frame>
+
+Thread 0x0000717ede99c6c0 (most recent call first):
+  File "/usr/lib/python3.12/selectors.py", line 415 in select
+  File "/usr/lib/python3.12/socketserver.py", line 235 in serve_forever
+  File "/usr/lib/python3.12/threading.py", line 1010 in run
+  File "/usr/lib/python3.12/threading.py", line 1073 in _bootstrap_inner
+  File "/usr/lib/python3.12/threading.py", line 1030 in _bootstrap
+
+Current thread 0x0000717faff74140 (most recent call first):
+  File "/venv/lab/lib/python3.12/site-packages/torch/cuda/__init__.py", line 1281 in synchronize
+  File "/workspace/gpu-lab/trainer.py", line 295 in main
+  File "/workspace/gpu-lab/trainer.py", line 320 in <module>
+10:11:13 [rank 0] step 7400 loss 0.32836 step_time 120 ms10:11:13 [rank 1] step 7400 loss 0.32822 step_time 120 ms
+
+10:11:13 [rank 3] step 7400 loss 0.32832 step_time 119 ms
+10:11:13 [rank 2] step 7400 loss 0.32833 step_time 119 ms
+10:11:19 [rank 1] step 7450 loss 0.32638 step_time 121 ms
+10:11:19 [rank 0] step 7450 loss 0.32653 step_time 121 ms
+10:11:19 [rank 3] step 7450 loss 0.32637 step_time 121 ms
+10:11:19 [rank 2] step 7450 loss 0.32650 step_time 121 ms
+10:11:25 [rank 2] step 7500 loss 0.33074 step_time 124 ms
+10:11:25 [rank 3] step 7500 loss 0.33070 step_time 119 ms
+10:11:25 [rank 1] step 7500 loss 0.33080 step_time 120 ms10:11:25 [rank 0] step 7500 loss 0.33084 step_time 121 ms
+
+10:11:31 [rank 1] step 7550 loss 0.32605 step_time 121 ms10:11:31 [rank 0] step 7550 loss 0.32620 step_time 121 ms
+
+10:11:31 [rank 3] step 7550 loss 0.32622 step_time 121 ms
+10:11:31 [rank 2] step 7550 loss 0.32619 step_time 121 ms
+10:11:37 [rank 0] step 7600 loss 0.32585 step_time 120 ms10:11:37 [rank 2] step 7600 loss 0.32579 step_time 124 ms
+10:11:37 [rank 1] step 7600 loss 0.32583 step_time 119 ms
+10:11:37 [rank 3] step 7600 loss 0.32580 step_time 118 ms
+
+10:11:43 [rank 0] step 7650 loss 0.32692 step_time 121 ms
+10:11:43 [rank 1] step 7650 loss 0.32683 step_time 121 ms
+10:11:43 [rank 3] step 7650 loss 0.32700 step_time 121 ms
+10:11:43 [rank 2] step 7650 loss 0.32706 step_time 121 ms
+10:11:49 [rank 2] step 7700 loss 0.32569 step_time 124 ms10:11:49 [rank 3] step 7700 loss 0.32555 step_time 118 ms
+
+10:11:49 [rank 0] step 7700 loss 0.32552 step_time 120 ms
+10:11:49 [rank 1] step 7700 loss 0.32544 step_time 120 ms
+10:11:55 [rank 0] step 7750 loss 0.32867 step_time 121 ms10:11:55 [rank 1] step 7750 loss 0.32865 step_time 121 ms
+
+10:11:55 [rank 3] step 7750 loss 0.32854 step_time 121 ms
+10:11:55 [rank 2] step 7750 loss 0.32854 step_time 121 ms
+10:12:01 [rank 0] step 7800 loss 0.32529 step_time 123 ms
+10:12:01 [rank 1] step 7800 loss 0.32528 step_time 117 ms
+10:12:01 [rank 3] step 7800 loss 0.32521 step_time 120 ms
+10:12:01 [rank 2] step 7800 loss 0.32533 step_time 124 ms
+10:12:07 [rank 0] step 7850 loss 0.32499 step_time 121 ms
+10:12:07 [rank 3] step 7850 loss 0.32508 step_time 121 ms
+10:12:07 [rank 1] step 7850 loss 0.32508 step_time 121 ms
+10:12:07 [rank 2] step 7850 loss 0.32493 step_time 121 ms
+10:12:14 [rank 0] step 7900 loss 0.32520 step_time 119 ms
+10:12:14 [rank 2] step 7900 loss 0.32518 step_time 123 ms10:12:14 [rank 1] step 7900 loss 0.32533 step_time 119 ms
+10:12:14 [rank 3] step 7900 loss 0.32522 step_time 118 ms
+
+10:12:20 [rank 0] step 7950 loss 0.32481 step_time 121 ms
+10:12:20 [rank 1] step 7950 loss 0.32482 step_time 121 ms
+10:12:20 [rank 3] step 7950 loss 0.32474 step_time 121 ms
+10:12:20 [rank 2] step 7950 loss 0.32473 step_time 121 ms
+10:12:26 [rank 0] step 8000 loss 0.32537 step_time 121 ms10:12:26 [rank 2] step 8000 loss 0.32531 step_time 124 ms10:12:26 [rank 3] step 8000 loss 0.32535 step_time 119 ms
+
+
+10:12:26 [rank 1] step 8000 loss 0.32534 step_time 120 ms
+10:12:32 [rank 0] step 8050 loss 0.32508 step_time 122 ms
+10:12:32 [rank 1] step 8050 loss 0.32493 step_time 122 ms
+10:12:32 [rank 2] step 8050 loss 0.32504 step_time 122 ms
+10:12:32 [rank 3] step 8050 loss 0.32494 step_time 122 ms
+10:12:38 [rank 0] step 8100 loss 0.32406 step_time 120 ms10:12:38 [rank 3] step 8100 loss 0.32409 step_time 118 ms
+
+10:12:38 [rank 2] step 8100 loss 0.32407 step_time 122 ms10:12:38 [rank 1] step 8100 loss 0.32404 step_time 119 ms
+
+10:12:44 [rank 0] step 8150 loss 0.33027 step_time 121 ms
+10:12:44 [rank 1] step 8150 loss 0.33024 step_time 121 ms
+10:12:44 [rank 3] step 8150 loss 0.33016 step_time 121 ms
+10:12:44 [rank 2] step 8150 loss 0.33019 step_time 121 ms
+10:12:50 [rank 0] step 8200 loss 0.32393 step_time 119 ms
+10:12:50 [rank 3] step 8200 loss 0.32393 step_time 118 ms10:12:50 [rank 2] step 8200 loss 0.32402 step_time 123 ms
+10:12:50 [rank 1] step 8200 loss 0.32395 step_time 119 ms
+
+10:12:56 [rank 0] step 8250 loss 0.32347 step_time 121 ms
+10:12:56 [rank 1] step 8250 loss 0.32350 step_time 121 ms
+10:12:56 [rank 3] step 8250 loss 0.32357 step_time 121 ms
+10:12:56 [rank 2] step 8250 loss 0.32356 step_time 121 ms
+10:13:02 [rank 0] step 8300 loss 0.32406 step_time 120 ms
+10:13:02 [rank 1] step 8300 loss 0.32393 step_time 119 ms10:13:02 [rank 3] step 8300 loss 0.32390 step_time 118 ms
+
+10:13:02 [rank 2] step 8300 loss 0.32397 step_time 124 ms
+10:13:08 [rank 0] step 8350 loss 0.32350 step_time 120 ms
+10:13:08 [rank 1] step 8350 loss 0.32351 step_time 120 ms
+10:13:08 [rank 3] step 8350 loss 0.32348 step_time 120 ms
+10:13:08 [rank 2] step 8350 loss 0.32364 step_time 120 ms
+10:13:14 [rank 2] step 8400 loss 0.32491 step_time 121 ms10:13:14 [rank 3] step 8400 loss 0.32488 step_time 118 ms
+
+10:13:14 [rank 1] step 8400 loss 0.32505 step_time 120 ms
+10:13:14 [rank 0] step 8400 loss 0.32480 step_time 119 ms
+10:13:20 [rank 0] step 8450 loss 0.32351 step_time 122 ms
+10:13:20 [rank 1] step 8450 loss 0.32356 step_time 122 ms
+10:13:20 [rank 3] step 8450 loss 0.32350 step_time 122 ms
+10:13:20 [rank 2] step 8450 loss 0.32344 step_time 122 ms
+10:13:27 [rank 2] step 8500 loss 0.32282 step_time 122 ms10:13:27 [rank 3] step 8500 loss 0.32287 step_time 118 ms
+
+10:13:27 [rank 0] step 8500 loss 0.32286 step_time 119 ms
+10:13:27 [rank 1] step 8500 loss 0.32285 step_time 119 ms
+10:13:33 [rank 3] step 8550 loss 0.32505 step_time 121 ms10:13:33 [rank 0] step 8550 loss 0.32508 step_time 121 ms
+
+10:13:33 [rank 1] step 8550 loss 0.32501 step_time 121 ms
+10:13:33 [rank 2] step 8550 loss 0.32500 step_time 121 ms
+10:13:39 [rank 2] step 8600 loss 0.32353 step_time 123 ms
+10:13:39 [rank 1] step 8600 loss 0.32350 step_time 119 ms
+10:13:39 [rank 3] step 8600 loss 0.32351 step_time 118 ms10:13:39 [rank 0] step 8600 loss 0.32355 step_time 119 ms
+
+10:13:45 [rank 0] step 8650 loss 0.32248 step_time 121 ms
+10:13:45 [rank 1] step 8650 loss 0.32239 step_time 121 ms
+10:13:45 [rank 3] step 8650 loss 0.32240 step_time 121 ms10:13:45 [rank 2] step 8650 loss 0.32253 step_time 121 ms
+
+10:13:51 [rank 2] step 8700 loss 0.32675 step_time 125 ms
+10:13:51 [rank 1] step 8700 loss 0.32670 step_time 122 ms
+10:13:51 [rank 0] step 8700 loss 0.32677 step_time 121 ms
+10:13:51 [rank 3] step 8700 loss 0.32689 step_time 118 ms
+10:13:57 [rank 1] step 8750 loss 0.32221 step_time 121 ms
+10:13:57 [rank 0] step 8750 loss 0.32218 step_time 121 ms
+10:13:57 [rank 2] step 8750 loss 0.32205 step_time 121 ms
+10:13:57 [rank 3] step 8750 loss 0.32217 step_time 120 ms
+10:14:03 [rank 2] step 8800 loss 0.32193 step_time 124 ms10:14:03 [rank 3] step 8800 loss 0.32191 step_time 117 ms
+10:14:03 [rank 0] step 8800 loss 0.32178 step_time 121 ms
+10:14:03 [rank 1] step 8800 loss 0.32185 step_time 120 ms
+
+10:14:09 [rank 0] step 8850 loss 0.32347 step_time 121 ms
+10:14:09 [rank 1] step 8850 loss 0.32349 step_time 121 ms
+10:14:09 [rank 3] step 8850 loss 0.32348 step_time 121 ms
+10:14:09 [rank 2] step 8850 loss 0.32344 step_time 121 ms
+10:14:15 [rank 1] step 8900 loss 0.32190 step_time 119 ms
+10:14:15 [rank 0] step 8900 loss 0.32187 step_time 120 ms
+10:14:15 [rank 2] step 8900 loss 0.32170 step_time 124 ms
+10:14:15 [rank 3] step 8900 loss 0.32187 step_time 117 ms
+10:14:21 [rank 1] step 8950 loss 0.32246 step_time 122 ms10:14:21 [rank 0] step 8950 loss 0.32245 step_time 122 ms
+
+10:14:21 [rank 2] step 8950 loss 0.32229 step_time 122 ms
+10:14:21 [rank 3] step 8950 loss 0.32242 step_time 122 ms
+10:14:27 [rank 0] step 9000 loss 0.32156 step_time 125 ms
+10:14:27 [rank 1] step 9000 loss 0.32153 step_time 122 ms10:14:27 [rank 3] step 9000 loss 0.32150 step_time 122 ms
+
+10:14:27 [rank 2] step 9000 loss 0.32150 step_time 119 ms
+10:14:34 [rank 0] step 9050 loss 0.32118 step_time 121 ms
+10:14:34 [rank 1] step 9050 loss 0.32111 step_time 121 ms
+10:14:34 [rank 2] step 9050 loss 0.32107 step_time 121 ms
+10:14:34 [rank 3] step 9050 loss 0.32118 step_time 121 ms
+10:14:40 [rank 1] step 9100 loss 0.32605 step_time 119 ms10:14:40 [rank 0] step 9100 loss 0.32602 step_time 119 ms
+
+10:14:40 [rank 2] step 9100 loss 0.32611 step_time 123 ms
+10:14:40 [rank 3] step 9100 loss 0.32595 step_time 118 ms
+10:14:46 [rank 0] step 9150 loss 0.32088 step_time 121 ms
+10:14:46 [rank 3] step 9150 loss 0.32106 step_time 120 ms10:14:46 [rank 2] step 9150 loss 0.32106 step_time 120 ms
+
+10:14:46 [rank 1] step 9150 loss 0.32098 step_time 121 ms
+10:14:52 [rank 2] step 9200 loss 0.32111 step_time 124 ms
+10:14:52 [rank 3] step 9200 loss 0.32094 step_time 118 ms
+10:14:52 [rank 1] step 9200 loss 0.32090 step_time 120 ms10:14:52 [rank 0] step 9200 loss 0.32093 step_time 121 ms
+
+10:14:58 [rank 0] step 9250 loss 0.32099 step_time 122 ms
+10:14:58 [rank 1] step 9250 loss 0.32089 step_time 121 ms
+10:14:58 [rank 2] step 9250 loss 0.32086 step_time 121 ms10:14:58 [rank 3] step 9250 loss 0.32087 step_time 121 ms
+
+10:15:04 [rank 0] step 9300 loss 0.32045 step_time 120 ms10:15:04 [rank 3] step 9300 loss 0.32049 step_time 118 ms10:15:04 [rank 2] step 9300 loss 0.32040 step_time 123 ms
+
+
+10:15:04 [rank 1] step 9300 loss 0.32048 step_time 120 ms
+10:15:10 [rank 0] step 9350 loss 0.32026 step_time 121 ms
+10:15:10 [rank 1] step 9350 loss 0.32034 step_time 121 ms
+10:15:10 [rank 3] step 9350 loss 0.32029 step_time 121 ms
+10:15:10 [rank 2] step 9350 loss 0.32038 step_time 122 ms
+10:15:16 [rank 3] step 9400 loss 0.32085 step_time 119 ms
+10:15:16 [rank 2] step 9400 loss 0.32083 step_time 122 ms
+10:15:16 [rank 1] step 9400 loss 0.32090 step_time 118 ms
+10:15:16 [rank 0] step 9400 loss 0.32090 step_time 120 ms
+10:15:22 [rank 2] step 9450 loss 0.31995 step_time 120 ms
+10:15:22 [rank 1] step 9450 loss 0.32007 step_time 120 ms
+10:15:22 [rank 3] step 9450 loss 0.31996 step_time 120 ms
+10:15:22 [rank 0] step 9450 loss 0.32002 step_time 120 ms
+10:15:28 [rank 1] step 9500 loss 0.32209 step_time 118 ms
+10:15:28 [rank 0] step 9500 loss 0.32218 step_time 121 ms
+10:15:28 [rank 2] step 9500 loss 0.32217 step_time 125 ms10:15:28 [rank 3] step 9500 loss 0.32213 step_time 121 ms
+
+10:15:34 [rank 1] step 9550 loss 0.32037 step_time 121 ms10:15:34 [rank 0] step 9550 loss 0.32031 step_time 121 ms
+
+10:15:34 [rank 3] step 9550 loss 0.32043 step_time 121 ms
+10:15:34 [rank 2] step 9550 loss 0.32032 step_time 121 ms
+10:15:40 [rank 2] step 9600 loss 0.31944 step_time 122 ms
+10:15:40 [rank 1] step 9600 loss 0.31953 step_time 120 ms10:15:40 [rank 3] step 9600 loss 0.31939 step_time 118 ms
+
+10:15:40 [rank 0] step 9600 loss 0.31944 step_time 120 ms
+10:15:47 [rank 0] step 9650 loss 0.32639 step_time 120 ms
+10:15:47 [rank 1] step 9650 loss 0.32645 step_time 120 ms
+10:15:47 [rank 3] step 9650 loss 0.32653 step_time 120 ms
+10:15:47 [rank 2] step 9650 loss 0.32643 step_time 120 ms
+10:15:53 [rank 2] step 9700 loss 0.31949 step_time 124 ms10:15:53 [rank 1] step 9700 loss 0.31949 step_time 120 ms
+
+10:15:53 [rank 3] step 9700 loss 0.31949 step_time 118 ms10:15:53 [rank 0] step 9700 loss 0.31950 step_time 118 ms
+
+10:15:59 [rank 3] step 9750 loss 0.31908 step_time 120 ms10:15:59 [rank 2] step 9750 loss 0.31909 step_time 120 ms
+
+10:15:59 [rank 1] step 9750 loss 0.31901 step_time 120 ms
+10:15:59 [rank 0] step 9750 loss 0.31920 step_time 120 ms
+10:16:05 [rank 2] step 9800 loss 0.31928 step_time 124 ms10:16:05 [rank 1] step 9800 loss 0.31940 step_time 121 ms
+
+10:16:05 [rank 3] step 9800 loss 0.31934 step_time 119 ms
+10:16:05 [rank 0] step 9800 loss 0.31939 step_time 118 ms
+10:16:11 [rank 0] step 9850 loss 0.31892 step_time 121 ms
+10:16:11 [rank 1] step 9850 loss 0.31878 step_time 121 ms
+10:16:11 [rank 3] step 9850 loss 0.31879 step_time 121 ms
+10:16:11 [rank 2] step 9850 loss 0.31878 step_time 122 ms
+10:16:17 [rank 1] step 9900 loss 0.31978 step_time 120 ms10:16:17 [rank 0] step 9900 loss 0.31971 step_time 119 ms
+
+10:16:17 [rank 3] step 9900 loss 0.31964 step_time 118 ms
+10:16:17 [rank 2] step 9900 loss 0.31955 step_time 123 ms
+10:16:23 [rank 3] step 9950 loss 0.31872 step_time 120 ms
+10:16:23 [rank 1] step 9950 loss 0.31883 step_time 121 ms
+10:16:23 [rank 2] step 9950 loss 0.31874 step_time 120 ms
+10:16:23 [rank 0] step 9950 loss 0.31876 step_time 121 ms
+10:16:29 [rank 1] step 10000 loss 0.31828 step_time 121 ms10:16:29 [rank 3] step 10000 loss 0.31810 step_time 118 ms10:16:29 [rank 0] step 10000 loss 0.31810 step_time 120 ms
+
+
+10:16:29 [rank 2] step 10000 loss 0.31814 step_time 125 ms
+10:16:35 [rank 2] step 10050 loss 0.32351 step_time 121 ms
+10:16:35 [rank 3] step 10050 loss 0.32351 step_time 121 ms10:16:35 [rank 1] step 10050 loss 0.32353 step_time 121 ms
+
+10:16:35 [rank 0] step 10050 loss 0.32342 step_time 122 ms
+10:16:41 [rank 3] step 10100 loss 0.31775 step_time 118 ms10:16:41 [rank 1] step 10100 loss 0.31785 step_time 119 ms10:16:41 [rank 2] step 10100 loss 0.31776 step_time 123 ms
+
+
+10:16:41 [rank 0] step 10100 loss 0.31791 step_time 120 ms
+10:16:47 [rank 0] step 10150 loss 0.31769 step_time 121 ms
+10:16:47 [rank 1] step 10150 loss 0.31774 step_time 121 ms
+10:16:47 [rank 2] step 10150 loss 0.31785 step_time 121 ms10:16:47 [rank 3] step 10150 loss 0.31772 step_time 121 ms
+
+10:16:54 [rank 0] step 10200 loss 0.31922 step_time 120 ms
+10:16:54 [rank 1] step 10200 loss 0.31911 step_time 120 ms
+10:16:54 [rank 3] step 10200 loss 0.31910 step_time 118 ms
+10:16:54 [rank 2] step 10200 loss 0.31909 step_time 122 ms
+10:17:00 [rank 0] step 10250 loss 0.31754 step_time 121 ms
+10:17:00 [rank 1] step 10250 loss 0.31746 step_time 121 ms
+10:17:00 [rank 3] step 10250 loss 0.31756 step_time 121 ms10:17:00 [rank 2] step 10250 loss 0.31738 step_time 121 ms
+
+10:17:06 [rank 1] step 10300 loss 0.31869 step_time 120 ms
+10:17:06 [rank 0] step 10300 loss 0.31865 step_time 119 ms10:17:06 [rank 2] step 10300 loss 0.31876 step_time 124 ms
+
+10:17:06 [rank 3] step 10300 loss 0.31856 step_time 119 ms
+10:17:12 [rank 1] step 10350 loss 0.31766 step_time 120 ms
+10:17:12 [rank 0] step 10350 loss 0.31776 step_time 120 ms
+10:17:12 [rank 3] step 10350 loss 0.31762 step_time 120 ms10:17:12 [rank 2] step 10350 loss 0.31765 step_time 120 ms
+
+10:17:18 [rank 2] step 10400 loss 0.31706 step_time 124 ms10:17:18 [rank 1] step 10400 loss 0.31723 step_time 120 ms
+10:17:18 [rank 0] step 10400 loss 0.31713 step_time 120 ms
+10:17:18 [rank 3] step 10400 loss 0.31722 step_time 119 ms
+
+10:17:24 [rank 0] step 10450 loss 0.32230 step_time 122 ms
+10:17:24 [rank 1] step 10450 loss 0.32236 step_time 122 ms
+10:17:24 [rank 3] step 10450 loss 0.32231 step_time 122 ms
+10:17:24 [rank 2] step 10450 loss 0.32236 step_time 122 ms
+10:17:30 [rank 0] step 10500 loss 0.31718 step_time 119 ms10:17:30 [rank 3] step 10500 loss 0.31719 step_time 118 ms
+
+10:17:30 [rank 1] step 10500 loss 0.31716 step_time 120 ms
+10:17:30 [rank 2] step 10500 loss 0.31702 step_time 121 ms
+10:17:36 [rank 0] step 10550 loss 0.31679 step_time 122 ms
+10:17:36 [rank 1] step 10550 loss 0.31662 step_time 122 ms
+10:17:36 [rank 3] step 10550 loss 0.31666 step_time 122 ms
+10:17:36 [rank 2] step 10550 loss 0.31670 step_time 122 ms
+10:17:42 [rank 1] step 10600 loss 0.32073 step_time 120 ms10:17:42 [rank 0] step 10600 loss 0.32078 step_time 120 ms
+
+10:17:42 [rank 2] step 10600 loss 0.32083 step_time 124 ms
+10:17:42 [rank 3] step 10600 loss 0.32066 step_time 118 ms
+10:17:48 [rank 0] step 10650 loss 0.31740 step_time 120 ms
+10:17:48 [rank 1] step 10650 loss 0.31751 step_time 120 ms
+10:17:48 [rank 2] step 10650 loss 0.31746 step_time 120 ms10:17:48 [rank 3] step 10650 loss 0.31728 step_time 120 ms
+
+10:17:54 [rank 1] step 10700 loss 0.31623 step_time 120 ms
+10:17:54 [rank 0] step 10700 loss 0.31620 step_time 122 ms
+10:17:54 [rank 3] step 10700 loss 0.31628 step_time 119 ms
+10:17:54 [rank 2] step 10700 loss 0.31615 step_time 126 ms
+10:18:00 [rank 1] step 10750 loss 0.31687 step_time 121 ms
+10:18:00 [rank 0] step 10750 loss 0.31682 step_time 121 ms
+10:18:00 [rank 3] step 10750 loss 0.31679 step_time 121 ms10:18:00 [rank 2] step 10750 loss 0.31682 step_time 121 ms
+
+10:18:07 [rank 0] step 10800 loss 0.31654 step_time 121 ms10:18:07 [rank 1] step 10800 loss 0.31641 step_time 118 ms
+
+10:18:07 [rank 3] step 10800 loss 0.31643 step_time 118 ms10:18:07 [rank 2] step 10800 loss 0.31643 step_time 124 ms
+
+10:18:13 [rank 0] step 10850 loss 0.31597 step_time 121 ms
+10:18:13 [rank 1] step 10850 loss 0.31586 step_time 121 ms
+10:18:13 [rank 3] step 10850 loss 0.31597 step_time 121 ms
+10:18:13 [rank 2] step 10850 loss 0.31580 step_time 121 ms
+10:18:19 [rank 3] step 10900 loss 0.31604 step_time 118 ms10:18:19 [rank 2] step 10900 loss 0.31606 step_time 125 ms
+
+10:18:19 [rank 0] step 10900 loss 0.31622 step_time 120 ms
+10:18:19 [rank 1] step 10900 loss 0.31605 step_time 120 ms
+10:18:25 [rank 2] step 10950 loss 0.31607 step_time 121 ms10:18:25 [rank 3] step 10950 loss 0.31614 step_time 121 ms
+
+10:18:25 [rank 1] step 10950 loss 0.31598 step_time 121 ms10:18:25 [rank 0] step 10950 loss 0.31611 step_time 121 ms
+
+10:18:31 [rank 2] step 11000 loss 0.31566 step_time 125 ms
+10:18:31 [rank 3] step 11000 loss 0.31559 step_time 120 ms
+10:18:31 [rank 0] step 11000 loss 0.31560 step_time 122 ms
+10:18:31 [rank 1] step 11000 loss 0.31569 step_time 122 ms
+10:18:37 [rank 3] step 11050 loss 0.31639 step_time 121 ms10:18:37 [rank 0] step 11050 loss 0.31630 step_time 121 ms
+10:18:37 [rank 1] step 11050 loss 0.31624 step_time 121 ms
+
+10:18:37 [rank 2] step 11050 loss 0.31637 step_time 122 ms
+10:18:43 [rank 0] step 11100 loss 0.31537 step_time 121 ms10:18:43 [rank 1] step 11100 loss 0.31545 step_time 120 ms10:18:43 [rank 3] step 11100 loss 0.31523 step_time 119 ms
+
+
+10:18:43 [rank 2] step 11100 loss 0.31536 step_time 123 ms
+10:18:49 [rank 0] step 11150 loss 0.31512 step_time 121 ms
+10:18:49 [rank 1] step 11150 loss 0.31501 step_time 121 ms
+10:18:49 [rank 3] step 11150 loss 0.31507 step_time 121 ms
+10:18:49 [rank 2] step 11150 loss 0.31506 step_time 121 ms
+10:18:55 [rank 2] step 11200 loss 0.31563 step_time 123 ms
+10:18:55 [rank 0] step 11200 loss 0.31556 step_time 122 ms10:18:55 [rank 3] step 11200 loss 0.31556 step_time 119 ms10:18:55 [rank 1] step 11200 loss 0.31570 step_time 119 ms
+
+
+10:19:01 [rank 0] step 11250 loss 0.31492 step_time 121 ms
+10:19:01 [rank 1] step 11250 loss 0.31488 step_time 121 ms
+10:19:01 [rank 3] step 11250 loss 0.31501 step_time 122 ms
+10:19:01 [rank 2] step 11250 loss 0.31496 step_time 122 ms
+10:19:07 [rank 0] step 11300 loss 0.31767 step_time 121 ms
+10:19:07 [rank 1] step 11300 loss 0.31770 step_time 118 ms
+10:19:07 [rank 3] step 11300 loss 0.31749 step_time 119 ms
+10:19:07 [rank 2] step 11300 loss 0.31740 step_time 123 ms
+10:19:13 [rank 0] step 11350 loss 0.31517 step_time 121 ms
+10:19:13 [rank 1] step 11350 loss 0.31517 step_time 121 ms
+10:19:13 [rank 2] step 11350 loss 0.31535 step_time 121 ms10:19:13 [rank 3] step 11350 loss 0.31537 step_time 121 ms
+
+10:19:20 [rank 3] step 11400 loss 0.31460 step_time 118 ms10:19:20 [rank 0] step 11400 loss 0.31470 step_time 120 ms
+
+10:19:20 [rank 1] step 11400 loss 0.31469 step_time 120 ms10:19:20 [rank 2] step 11400 loss 0.31475 step_time 122 ms
+
+10:19:26 [rank 1] step 11450 loss 0.31529 step_time 122 ms
+10:19:26 [rank 0] step 11450 loss 0.31542 step_time 122 ms
+10:19:26 [rank 3] step 11450 loss 0.31534 step_time 122 ms
+10:19:26 [rank 2] step 11450 loss 0.31524 step_time 122 ms

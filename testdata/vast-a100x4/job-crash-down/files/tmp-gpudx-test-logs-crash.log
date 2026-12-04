@@ -1,0 +1,118 @@
+W1124 06:08:02.487000 18780 torch/distributed/run.py:982] 
+W1124 06:08:02.487000 18780 torch/distributed/run.py:982] *****************************************
+W1124 06:08:02.487000 18780 torch/distributed/run.py:982] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W1124 06:08:02.487000 18780 torch/distributed/run.py:982] *****************************************
+06:08:06 [rank 3] world=4 node=38af56512508 pod=38af56512508 gpu=GPU-808df975-5fbc-99f8-d1fe-b72a9d08c85f backend=nccl attempt=0 fault=crash@rank1/step200
+06:08:06 [rank 2] world=4 node=38af56512508 pod=38af56512508 gpu=GPU-340fe3aa-b6a5-2c4a-f4ed-f844cdbcf8c2 backend=nccl attempt=0 fault=crash@rank1/step200
+06:08:06 [rank 0] world=4 node=38af56512508 pod=38af56512508 gpu=GPU-fd7d192a-6ac3-ae3c-0105-6d66ffafd645 backend=nccl attempt=0 fault=crash@rank1/step200
+06:08:06 [rank 1] world=4 node=38af56512508 pod=38af56512508 gpu=GPU-eea9343d-8510-ccab-7430-b8b2790e46f5 backend=nccl attempt=0 fault=crash@rank1/step200
+06:08:06 [rank 2] process group up (collective timeout 120s)
+06:08:06 [rank 3] process group up (collective timeout 120s)
+06:08:06 [rank 0] process group up (collective timeout 120s)
+06:08:06 [rank 1] process group up (collective timeout 120s)
+06:08:08 [rank 0] no checkpoint found, starting from step 006:08:08 [rank 1] no checkpoint found, starting from step 006:08:08 [rank 3] no checkpoint found, starting from step 006:08:08 [rank 2] no checkpoint found, starting from step 0
+
+
+
+06:08:08 [rank 0] step 0 loss 0.43266 step_time 433 ms
+06:08:08 [rank 1] step 0 loss 0.43264 step_time 436 ms
+06:08:08 [rank 2] step 0 loss 0.43276 step_time 438 ms
+06:08:08 [rank 3] step 0 loss 0.43275 step_time 438 ms
+06:08:09 [rank 0] step 10 loss 0.43238 step_time 117 ms
+06:08:09 [rank 1] step 10 loss 0.43241 step_time 117 ms06:08:09 [rank 3] step 10 loss 0.43247 step_time 117 ms06:08:09 [rank 2] step 10 loss 0.43249 step_time 117 ms
+
+
+06:08:11 [rank 1] step 20 loss 0.43236 step_time 117 ms06:08:11 [rank 0] step 20 loss 0.43229 step_time 117 ms
+
+06:08:11 [rank 3] step 20 loss 0.43236 step_time 117 ms06:08:11 [rank 2] step 20 loss 0.43221 step_time 116 ms
+
+06:08:12 [rank 2] step 30 loss 0.43241 step_time 117 ms06:08:12 [rank 0] step 30 loss 0.43225 step_time 117 ms
+
+06:08:12 [rank 3] step 30 loss 0.43241 step_time 117 ms
+06:08:12 [rank 1] step 30 loss 0.43233 step_time 117 ms
+06:08:13 [rank 0] step 40 loss 0.43239 step_time 117 ms
+06:08:13 [rank 2] step 40 loss 0.43237 step_time 117 ms
+06:08:13 [rank 3] step 40 loss 0.43237 step_time 117 ms06:08:13 [rank 1] step 40 loss 0.43236 step_time 117 ms
+
+06:08:14 [rank 2] step 50 loss 0.43227 step_time 117 ms
+06:08:14 [rank 3] step 50 loss 0.43235 step_time 117 ms
+06:08:14 [rank 1] step 50 loss 0.43239 step_time 117 ms
+06:08:14 [rank 0] step 50 loss 0.43239 step_time 117 ms
+06:08:15 [rank 3] step 60 loss 0.43224 step_time 118 ms06:08:15 [rank 0] step 60 loss 0.43231 step_time 118 ms06:08:15 [rank 2] step 60 loss 0.43232 step_time 118 ms
+
+06:08:15 [rank 1] step 60 loss 0.43232 step_time 118 ms
+
+06:08:16 [rank 0] step 70 loss 0.43237 step_time 118 ms
+06:08:16 [rank 3] step 70 loss 0.43240 step_time 118 ms
+06:08:16 [rank 1] step 70 loss 0.43232 step_time 118 ms
+06:08:16 [rank 2] step 70 loss 0.43234 step_time 118 ms
+06:08:18 [rank 3] step 80 loss 0.43231 step_time 118 ms06:08:18 [rank 2] step 80 loss 0.43237 step_time 118 ms
+
+06:08:18 [rank 0] step 80 loss 0.43227 step_time 118 ms
+06:08:18 [rank 1] step 80 loss 0.43235 step_time 118 ms
+06:08:19 [rank 3] step 90 loss 0.43207 step_time 118 ms06:08:19 [rank 2] step 90 loss 0.43198 step_time 118 ms
+
+06:08:19 [rank 0] step 90 loss 0.43207 step_time 118 ms
+06:08:19 [rank 1] step 90 loss 0.43202 step_time 118 ms
+06:08:20 [rank 3] step 100 loss 0.43178 step_time 130 ms06:08:20 [rank 2] step 100 loss 0.43168 step_time 128 ms
+
+06:08:20 [rank 1] step 100 loss 0.43164 step_time 124 ms
+06:08:20 [rank 0] step 100 loss 0.43180 step_time 117 ms
+06:08:21 [rank 0] step 110 loss 0.43117 step_time 119 ms
+06:08:21 [rank 3] step 110 loss 0.43118 step_time 119 ms06:08:21 [rank 2] step 110 loss 0.43127 step_time 119 ms06:08:21 [rank 1] step 110 loss 0.43111 step_time 119 ms
+
+
+06:08:22 [rank 3] step 120 loss 0.42953 step_time 117 ms06:08:22 [rank 2] step 120 loss 0.42945 step_time 117 ms06:08:22 [rank 0] step 120 loss 0.42948 step_time 117 ms
+06:08:22 [rank 1] step 120 loss 0.42950 step_time 117 ms
+
+
+06:08:24 [rank 1] step 130 loss 0.42814 step_time 118 ms06:08:24 [rank 3] step 130 loss 0.42801 step_time 118 ms
+06:08:24 [rank 2] step 130 loss 0.42802 step_time 118 ms
+
+06:08:24 [rank 0] step 130 loss 0.42803 step_time 118 ms
+06:08:25 [rank 0] step 140 loss 0.42664 step_time 117 ms06:08:25 [rank 1] step 140 loss 0.42666 step_time 117 ms06:08:25 [rank 2] step 140 loss 0.42670 step_time 118 ms
+
+06:08:25 [rank 3] step 140 loss 0.42664 step_time 118 ms
+
+06:08:26 [rank 2] step 150 loss 0.42565 step_time 118 ms
+06:08:26 [rank 3] step 150 loss 0.42570 step_time 118 ms
+06:08:26 [rank 0] step 150 loss 0.42566 step_time 118 ms
+06:08:26 [rank 1] step 150 loss 0.42560 step_time 119 ms
+06:08:27 [rank 2] step 160 loss 0.42506 step_time 118 ms06:08:27 [rank 3] step 160 loss 0.42492 step_time 118 ms
+
+06:08:27 [rank 0] step 160 loss 0.42482 step_time 118 ms
+06:08:27 [rank 1] step 160 loss 0.42492 step_time 118 ms
+06:08:28 [rank 0] step 170 loss 0.42351 step_time 118 ms06:08:28 [rank 1] step 170 loss 0.42350 step_time 118 ms
+
+06:08:28 [rank 2] step 170 loss 0.42360 step_time 118 ms06:08:28 [rank 3] step 170 loss 0.42346 step_time 118 ms
+
+06:08:30 [rank 0] step 180 loss 0.42261 step_time 118 ms06:08:30 [rank 1] step 180 loss 0.42253 step_time 118 ms
+
+06:08:30 [rank 3] step 180 loss 0.42264 step_time 118 ms
+06:08:30 [rank 2] step 180 loss 0.42253 step_time 118 ms
+06:08:31 [rank 0] step 190 loss 0.42171 step_time 118 ms
+06:08:31 [rank 1] step 190 loss 0.42153 step_time 118 ms
+06:08:31 [rank 3] step 190 loss 0.42169 step_time 118 ms
+06:08:31 [rank 2] step 190 loss 0.42159 step_time 118 ms
+06:08:32 [rank 1] exiting with error: RuntimeError('FAULT crash at step 200: simulated application error')
+[rank1]: Traceback (most recent call last):
+[rank1]:   File "/tmp/gpudx-test/trainer.py", line 348, in <module>
+[rank1]:     main()
+[rank1]:   File "/venv/lab/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 380, in wrapper
+[rank1]:     return f(*args, **kwargs)
+[rank1]:            ^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/tmp/gpudx-test/trainer.py", line 303, in main
+[rank1]:     raise RuntimeError(f"FAULT crash at step {step}: simulated application error")
+[rank1]: RuntimeError: FAULT crash at step 200: simulated application error
+W1124 06:08:33.423000 18780 torch/distributed/elastic/multiprocessing/api.py:1028] Sending process 18860 closing signal SIGTERM
+W1124 06:08:33.424000 18780 torch/distributed/elastic/multiprocessing/api.py:1028] Sending process 18862 closing signal SIGTERM
+W1124 06:08:33.424000 18780 torch/distributed/elastic/multiprocessing/api.py:1028] Sending process 18863 closing signal SIGTERM
+E1124 06:08:33.890000 18780 torch/distributed/elastic/multiprocessing/api.py:1002] failed (exitcode: 1) local_rank: 1 (pid: 18861) of binary: /venv/lab/bin/python
+06:08:36 [rank 0] world=4 node=38af56512508 pod=38af56512508 gpu=GPU-fd7d192a-6ac3-ae3c-0105-6d66ffafd645 backend=nccl attempt=1 fault=crash@rank1/step200
+06:08:36 [rank 2] world=4 node=38af56512508 pod=38af56512508 gpu=GPU-340fe3aa-b6a5-2c4a-f4ed-f844cdbcf8c2 backend=nccl attempt=1 fault=crash@rank1/step200
+06:08:36 [rank 3] world=4 node=38af56512508 pod=38af56512508 gpu=GPU-808df975-5fbc-99f8-d1fe-b72a9d08c85f backend=nccl attempt=1 fault=crash@rank1/step200
+06:08:36 [rank 1] world=4 node=38af56512508 pod=38af56512508 gpu=GPU-eea9343d-8510-ccab-7430-b8b2790e46f5 backend=nccl attempt=1 fault=crash@rank1/step200
+06:08:36 [rank 0] process group up (collective timeout 120s)06:08:36 [rank 2] process group up (collective timeout 120s)
+
+06:08:36 [rank 3] process group up (collective timeout 120s)
+06:08:36 [rank 1] process group up (collective timeout 120s)

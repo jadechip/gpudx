@@ -1,0 +1,16 @@
+[Wed Nov 25 07:46:57 2026] cni0: port 21(vethcfc657c7) entered blocking state
+[Wed Nov 25 07:46:57 2026] cni0: port 21(vethcfc657c7) entered disabled state
+[Wed Nov 25 07:46:57 2026] vethcfc657c7: entered allmulticast mode
+[Wed Nov 25 07:46:57 2026] vethcfc657c7: entered promiscuous mode
+[Wed Nov 25 07:46:57 2026] cni0: port 21(vethcfc657c7) entered blocking state
+[Wed Nov 25 07:46:57 2026] cni0: port 21(vethcfc657c7) entered forwarding state
+[Wed Nov 25 07:57:48 2026] cni0: port 21(vethcfc657c7) entered disabled state
+[Wed Nov 25 07:57:48 2026] vethcfc657c7 (unregistering): left allmulticast mode
+[Wed Nov 25 07:57:48 2026] vethcfc657c7 (unregistering): left promiscuous mode
+[Wed Nov 25 07:57:48 2026] cni0: port 21(vethcfc657c7) entered disabled state
+[Wed Nov 25 07:57:50 2026] cni0: port 21(veth89989cbb) entered blocking state
+[Wed Nov 25 07:57:50 2026] cni0: port 21(veth89989cbb) entered disabled state
+[Wed Nov 25 07:57:50 2026] veth89989cbb: entered allmulticast mode
+[Wed Nov 25 07:57:50 2026] veth89989cbb: entered promiscuous mode
+[Wed Nov 25 07:57:50 2026] cni0: port 21(veth89989cbb) entered blocking state
+[Wed Nov 25 07:57:50 2026] cni0: port 21(veth89989cbb) entered forwarding state

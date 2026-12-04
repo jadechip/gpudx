@@ -1,0 +1,14 @@
+/usr/bin/nvidia-smi
+/usr/bin/dcgmi
+/usr/bin/nv-hostengine
+/usr/local/cuda/bin/nvcc
+/usr/sbin/ibstat
+/usr/bin/dmesg
+/usr/bin/journalctl
+/usr/local/bin/supervisorctl
+/usr/bin/systemctl
+/usr/local/bin/uv
+/usr/bin/git
+/usr/bin/curl
+/usr/bin/make
+/usr/bin/apt-get

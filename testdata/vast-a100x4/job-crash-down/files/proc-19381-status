@@ -1,0 +1,61 @@
+Name:	python
+Umask:	0002
+State:	D (disk sleep)
+Tgid:	19381
+Ngid:	0
+Pid:	19381
+PPid:	18780
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	64
+Groups:	0 
+NStgid:	19381
+NSpid:	19381
+NSpgid:	19381
+NSsid:	19381
+Kthread:	0
+VmPeak:	20642296 kB
+VmSize:	20611312 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	  590008 kB
+VmRSS:	  590008 kB
+RssAnon:	  304060 kB
+RssFile:	  285948 kB
+RssShmem:	       0 kB
+VmData:	  793016 kB
+VmStk:	     136 kB
+VmExe:	    2956 kB
+VmLib:	 1759612 kB
+VmPTE:	    2160 kB
+VmSwap:	       0 kB
+HugetlbPages:	       0 kB
+CoreDumping:	0
+THP_enabled:	1
+untag_mask:	0xffffffffffffffff
+Threads:	4
+SigQ:	4/4126579
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	0000000001001000
+SigCgt:	00000001000006ea
+CapInh:	0000000000000000
+CapPrm:	00000000a80405fb
+CapEff:	00000000a80405fb
+CapBnd:	00000000a80405fb
+CapAmb:	0000000000000000
+NoNewPrivs:	0
+Seccomp:	2
+Seccomp_filters:	1
+Speculation_Store_Bypass:	thread vulnerable
+SpeculationIndirectBranch:	conditional enabled
+Cpus_allowed:	ffffffff,ffffffff,ffffffff,ffffffff
+Cpus_allowed_list:	0-127
+Mems_allowed:	00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000003
+Mems_allowed_list:	0-1
+voluntary_ctxt_switches:	639
+nonvoluntary_ctxt_switches:	134
+x86_Thread_features:	
+x86_Thread_features_locked:	

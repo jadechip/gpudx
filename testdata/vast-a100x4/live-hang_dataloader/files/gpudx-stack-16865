@@ -1,0 +1,23 @@
+Thread 0x0000729c30ffc6c0 (most recent call first):
+  <no Python frame>
+
+Thread 0x0000729c317fd6c0 (most recent call first):
+  <no Python frame>
+
+Thread 0x0000729c31ffe6c0 (most recent call first):
+  <no Python frame>
+
+Thread 0x0000729c327ff6c0 (most recent call first):
+  <no Python frame>
+
+Thread 0x0000729ca0dde6c0 (most recent call first):
+  File "/usr/lib/python3.12/selectors.py", line 415 in select
+  File "/usr/lib/python3.12/socketserver.py", line 235 in serve_forever
+  File "/usr/lib/python3.12/threading.py", line 1010 in run
+  File "/usr/lib/python3.12/threading.py", line 1073 in _bootstrap_inner
+  File "/usr/lib/python3.12/threading.py", line 1030 in _bootstrap
+
+Current thread 0x0000729d7222f140 (most recent call first):
+  File "/venv/lab/lib/python3.12/site-packages/torch/cuda/__init__.py", line 1281 in synchronize
+  File "/tmp/gpudx-test/lab/trainer.py", line 295 in main
+  File "/tmp/gpudx-test/lab/trainer.py", line 320 in <module>

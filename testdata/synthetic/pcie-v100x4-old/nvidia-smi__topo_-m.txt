@@ -1,0 +1,16 @@
+	[4mGPU0	GPU1	GPU2	GPU3	mlx5_0	CPU Affinity	NUMA Affinity[0m
+GPU0	 X 	PIX	SYS	SYS	PIX	0-19,40-59	0
+GPU1	PIX	 X 	SYS	SYS	PIX	0-19,40-59	0
+GPU2	SYS	SYS	 X 	PIX	SYS	20-39,60-79	1
+GPU3	SYS	SYS	PIX	 X 	SYS	20-39,60-79	1
+mlx5_0	PIX	PIX	SYS	SYS	 X 		
+
+Legend:
+
+  X    = Self
+  SYS  = Connection traversing PCIe as well as the SMP interconnect between NUMA nodes (e.g., QPI/UPI)
+  NODE = Connection traversing PCIe as well as the interconnect between PCIe Host Bridges within a NUMA node
+  PHB  = Connection traversing PCIe as well as a PCIe Host Bridge (typically the CPU)
+  PXB  = Connection traversing multiple PCIe bridges (without traversing the PCIe Host Bridge)
+  PIX  = Connection traversing at most a single PCIe bridge
+  NV#  = Connection traversing a bonded set of # NVLinks

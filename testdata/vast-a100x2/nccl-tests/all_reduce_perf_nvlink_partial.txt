@@ -1,0 +1,11 @@
+#                                                              out-of-place                       in-place          
+#       size         count      type   redop    root     time   algbw   busbw  #wrong     time   algbw   busbw  #wrong 
+#        (B)    (elements)                               (us)  (GB/s)  (GB/s)             (us)  (GB/s)  (GB/s)         
+     8388608       2097152     float     sum      -1   109.02   76.95   76.95       0   102.23   82.06   82.06       0
+    33554432       8388608     float     sum      -1   257.35  130.38  130.38       0   256.48  130.83  130.83       0
+   134217728      33554432     float     sum      -1   812.04  165.28  165.28       0   764.79  175.50  175.50       0
+# Out of bounds values : 0 OK
+# Avg bus bandwidth    : 126.832 
+#
+# Collective test concluded: all_reduce_perf
+#

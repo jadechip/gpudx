@@ -1,0 +1,2 @@
+Filesystem      Size  Used Avail Use% Mounted on
+shm             251G     0  251G   0% /dev/shm

@@ -1,0 +1,6 @@
+/usr/bin/nvidia-smi
+/usr/bin/dmesg
+/usr/bin/git
+/usr/bin/curl
+/usr/bin/make
+/usr/bin/apt-get

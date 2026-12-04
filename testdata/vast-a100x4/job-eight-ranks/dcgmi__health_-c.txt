@@ -1,0 +1,1 @@
+Error: Health watches not enabled. Please enable watches. 

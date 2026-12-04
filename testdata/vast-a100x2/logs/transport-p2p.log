@@ -1,0 +1,363 @@
+W1119 06:52:54.756000 27984 torch/distributed/run.py:874] 
+W1119 06:52:54.756000 27984 torch/distributed/run.py:874] *****************************************
+W1119 06:52:54.756000 27984 torch/distributed/run.py:874] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W1119 06:52:54.756000 27984 torch/distributed/run.py:874] *****************************************
+06:52:57 [rank 1] world=2 node=d78894b6904f pod=d78894b6904f gpu=GPU-6161e0f3-67ae-555b-f069-dbe4b0f787e2 backend=nccl attempt=0 fault=none@rank1/step0
+06:52:57 [rank 0] world=2 node=d78894b6904f pod=d78894b6904f gpu=GPU-bf8b2e46-ec16-1488-cc4e-37858fbf2ca5 backend=nccl attempt=0 fault=none@rank1/step0
+d78894b6904f:28054:28054 [0] NCCL INFO ENV/Plugin: Could not find: libnccl-env.so
+d78894b6904f:28054:28054 [0] NCCL INFO cudaDriverVersion 12080
+d78894b6904f:28054:28054 [0] NCCL INFO NCCL version 2.29.7+cuda12.9
+d78894b6904f:28054:28054 [0] NCCL INFO NCCL git version stable b81d6a5a3
+d78894b6904f:28055:28055 [1] NCCL INFO ENV/Plugin: Could not find: libnccl-env.so
+d78894b6904f:28055:28055 [1] NCCL INFO cudaDriverVersion 12080
+d78894b6904f:28055:28055 [1] NCCL INFO NCCL version 2.29.7+cuda12.9
+d78894b6904f:28055:28055 [1] NCCL INFO NCCL git version stable b81d6a5a3
+d78894b6904f:28054:28054 [0] NCCL INFO NET/Plugin: Could not find: libnccl-net.so
+d78894b6904f:28054:28054 [0] NCCL INFO dlvsym failed on mlx5dv_get_data_direct_sysfs_path - /usr/lib/x86_64-linux-gnu/libmlx5.so.1: undefined symbol: mlx5dv_get_data_direct_sysfs_path, version MLX5_1.25 version MLX5_1.25
+d78894b6904f:28054:28054 [0] NCCL INFO dlvsym failed on mlx5dv_reg_dmabuf_mr - /usr/lib/x86_64-linux-gnu/libmlx5.so.1: undefined symbol: mlx5dv_reg_dmabuf_mr, version MLX5_1.25 version MLX5_1.25
+d78894b6904f:28054:28054 [0] NCCL INFO NET/IB : No device found.
+d78894b6904f:28054:28054 [0] NCCL INFO NET/IB : Using [RO]; OOB eth0:172.17.0.3<0>
+d78894b6904f:28054:28054 [0] NCCL INFO Failed to initialize NET plugin IB
+d78894b6904f:28054:28054 [0] NCCL INFO NET/Socket : Using [0]eth0:172.17.0.3<0>
+d78894b6904f:28054:28054 [0] NCCL INFO Initialized NET plugin Socket
+d78894b6904f:28054:28054 [0] NCCL INFO Assigned NET plugin Socket to comm
+d78894b6904f:28054:28054 [0] NCCL INFO GIN/Plugin: Could not find: libnccl-gin.so
+d78894b6904f:28054:28054 [0] NCCL INFO Failed to initialize any GIN plugin
+d78894b6904f:28054:28054 [0] NCCL INFO Using network Socket
+d78894b6904f:28055:28055 [1] NCCL INFO NET/Plugin: Could not find: libnccl-net.so
+d78894b6904f:28055:28055 [1] NCCL INFO dlvsym failed on mlx5dv_get_data_direct_sysfs_path - /usr/lib/x86_64-linux-gnu/libmlx5.so.1: undefined symbol: mlx5dv_get_data_direct_sysfs_path, version MLX5_1.25 version MLX5_1.25
+d78894b6904f:28055:28055 [1] NCCL INFO dlvsym failed on mlx5dv_reg_dmabuf_mr - /usr/lib/x86_64-linux-gnu/libmlx5.so.1: undefined symbol: mlx5dv_reg_dmabuf_mr, version MLX5_1.25 version MLX5_1.25
+d78894b6904f:28055:28055 [1] NCCL INFO NET/IB : No device found.
+d78894b6904f:28055:28055 [1] NCCL INFO NET/IB : Using [RO]; OOB eth0:172.17.0.3<0>
+d78894b6904f:28055:28055 [1] NCCL INFO Failed to initialize NET plugin IB
+d78894b6904f:28055:28055 [1] NCCL INFO NET/Socket : Using [0]eth0:172.17.0.3<0>
+d78894b6904f:28055:28055 [1] NCCL INFO Initialized NET plugin Socket
+d78894b6904f:28055:28055 [1] NCCL INFO Assigned NET plugin Socket to comm
+d78894b6904f:28055:28055 [1] NCCL INFO GIN/Plugin: Could not find: libnccl-gin.so
+d78894b6904f:28055:28055 [1] NCCL INFO Failed to initialize any GIN plugin
+d78894b6904f:28055:28055 [1] NCCL INFO Using network Socket
+d78894b6904f:28054:28054 [0] NCCL INFO [Rank 0] ncclCommInitRankConfig comm 0x268e90c0 rank 0 nranks 2 cudaDev 0 nvmlDev 0 busId 51000 commId 0xb9ec69d3df52193b - Init START
+d78894b6904f:28055:28055 [1] NCCL INFO [Rank 1] ncclCommInitRankConfig comm 0x10cfc170 rank 1 nranks 2 cudaDev 1 nvmlDev 1 busId 57000 commId 0xb9ec69d3df52193b - Init START
+d78894b6904f:28055:28055 [1] NCCL INFO RAS client listening socket at ::1<28028>
+d78894b6904f:28054:28054 [0] NCCL INFO RAS client listening socket at ::1<28028>
+d78894b6904f:28055:28055 [1] NCCL INFO NET/Socket : GPU Direct RDMA Disabled for HCA 0 'eth0'
+d78894b6904f:28054:28054 [0] NCCL INFO NET/Socket : GPU Direct RDMA Disabled for HCA 0 'eth0'
+d78894b6904f:28054:28054 [0] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 0 is 0-37,76-113. (GPU affinity = 0-37,76-113 ; CPU affinity = 0-151).
+d78894b6904f:28055:28055 [1] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 1 is 0-37,76-113. (GPU affinity = 0-37,76-113 ; CPU affinity = 0-151).
+d78894b6904f:28054:28054 [0] NCCL INFO NVLS multicast support is not available on dev 0 (NVLS_NCHANNELS 0)
+d78894b6904f:28055:28055 [1] NCCL INFO NVLS multicast support is not available on dev 1 (NVLS_NCHANNELS 0)
+d78894b6904f:28054:28054 [0] NCCL INFO comm 0x268e90c0 rank 0 nRanks 2 nNodes 1 localRanks 2 localRank 0 MNNVL 0
+d78894b6904f:28055:28055 [1] NCCL INFO comm 0x10cfc170 rank 1 nRanks 2 nNodes 1 localRanks 2 localRank 1 MNNVL 0
+d78894b6904f:28054:28054 [0] NCCL INFO Channel 00/24 : 0 1
+d78894b6904f:28054:28054 [0] NCCL INFO Channel 01/24 : 0 1
+d78894b6904f:28054:28054 [0] NCCL INFO Channel 02/24 : 0 1
+d78894b6904f:28054:28054 [0] NCCL INFO Channel 03/24 : 0 1
+d78894b6904f:28054:28054 [0] NCCL INFO Channel 04/24 : 0 1
+d78894b6904f:28054:28054 [0] NCCL INFO Channel 05/24 : 0 1
+d78894b6904f:28054:28054 [0] NCCL INFO Channel 06/24 : 0 1
+d78894b6904f:28054:28054 [0] NCCL INFO Channel 07/24 : 0 1
+d78894b6904f:28054:28054 [0] NCCL INFO Channel 08/24 : 0 1
+d78894b6904f:28054:28054 [0] NCCL INFO Channel 09/24 : 0 1
+d78894b6904f:28055:28055 [1] NCCL INFO Trees [0] -1/-1/-1->1->0 [1] -1/-1/-1->1->0 [2] -1/-1/-1->1->0 [3] -1/-1/-1->1->0 [4] -1/d78894b6904f:28054:28054 [0] NCCL INFO Channel 10/24 : 0 1
+-1/-1->1->0 [5] -1/-1/-1->1->0 [6] 0/-1/-1->1->-1 [7] 0/-1/-1->1->-1 [8] 0/-1/-1->1->-1 [9] 0/-1/-1->1->-1 [10] 0/-1/-1->1->-1 [11] 0/-1/-1->1->-1 [12] -1/-1/-1->1->0 [13] -1/-1/-1->1->0 [14] -1/-1/-1->1->0 [15] -1/-1/-1->1->0 [16] -1/-1/-1->1->0 [17] -1/-1/-1->1->0 [18] 0/-1/-1->1->-1 [19] 0/-1/-1->1->-1 [20] 0/-1/-1->1->-1 [21] 0/-1/-1->1->-1 [22] 0/-1/-1->1->-1 [23] 0/-1/-1->1->d78894b6904f:28054:28054 [0] NCCL INFO Channel 11/24 : 0 1
+-1
+d78894b6904f:28054:28054 [0] NCCL INFO Channel 12/24 : 0 1
+d78894b6904f:28054:28054 [0] NCCL INFO Channel 13/24 : 0 1
+d78894b6904f:28055:28055 [1] NCCL INFO P2P Chunksize set to 524288
+d78894b6904f:28054:28054 [0] NCCL INFO Channel 14/24 : 0 1
+d78894b6904f:28054:28054 [0] NCCL INFO Channel 15/24 : 0 1
+d78894b6904f:28054:28054 [0] NCCL INFO Channel 16/24 : 0 1
+d78894b6904f:28054:28054 [0] NCCL INFO Channel 17/24 : 0 1
+d78894b6904f:28054:28054 [0] NCCL INFO Channel 18/24 : 0 1
+d78894b6904f:28054:28054 [0] NCCL INFO Channel 19/24 : 0 1
+d78894b6904f:28054:28054 [0] NCCL INFO Channel 20/24 : 0 1
+d78894b6904f:28054:28054 [0] NCCL INFO Channel 21/24 : 0 1
+d78894b6904f:28054:28054 [0] NCCL INFO Channel 22/24 : 0 1
+d78894b6904f:28054:28054 [0] NCCL INFO Channel 23/24 : 0 1
+d78894b6904f:28054:28054 [0] NCCL INFO Trees [0] 1/-1/-1->0->-1 [1] 1/-1/-1->0->-1 [2] 1/-1/-1->0->-1 [3] 1/-1/-1->0->-1 [4] 1/-1/-1->0->-1 [5] 1/-1/-1->0->-1 [6] -1/-1/-1->0->1 [7] -1/-1/-1->0->1 [8] -1/-1/-1->0->1 [9] -1/-1/-1->0->1 [10] -1/-1/-1->0->1 [11] -1/-1/-1->0->1 [12] 1/-1/-1->0->-1 [13] 1/-1/-1->0->-1 [14] 1/-1/-1->0->-1 [15] 1/-1/-1->0->-1 [16] 1/-1/-1->0->-1 [17] 1/-1/-1->0->-1 [18] -1/-1/-1->0->1 [19] -1/-1/-1->0->1 [20] -1/-1/-1->0->1 [21] -1/-1/-1->0->1 [22] -1/-1/-1->0->1 [23] -1/-1/-1->0->1
+d78894b6904f:28054:28054 [0] NCCL INFO P2P Chunksize set to 524288
+d78894b6904f:28055:28055 [1] NCCL INFO PROFILER/Plugin: Could not find: libnccl-profiler.so
+d78894b6904f:28055:28055 [1] NCCL INFO Check P2P Type isAllDirectP2p 1 directMode 0 isAllCudaP2p 1
+d78894b6904f:28054:28054 [0] NCCL INFO PROFILER/Plugin: Could not find: libnccl-profiler.so
+d78894b6904f:28054:28054 [0] NCCL INFO Check P2P Type isAllDirectP2p 1 directMode 0 isAllCudaP2p 1
+d78894b6904f:28054:28074 [0] NCCL INFO [Proxy Service UDS] Device 0 CPU core 3
+d78894b6904f:28055:28073 [0] NCCL INFO [Proxy Service UDS] Device 1 CPU core 30
+d78894b6904f:28054:28072 [0] NCCL INFO [Proxy Service] Device 0 CPU core 77
+d78894b6904f:28055:28071 [0] NCCL INFO [Proxy Service] Device 1 CPU core 105
+d78894b6904f:28055:28055 [1] NCCL INFO TUNER/Plugin: Could not find: libnccl-tuner.so
+d78894b6904f:28055:28055 [1] NCCL INFO threadThresholds 8/8/64 | 16/8/64 | 512 | 512
+d78894b6904f:28055:28055 [1] NCCL INFO 24 coll channels, 24 collnet channels, 0 nvls channels, 32 p2p channels, 32 p2p channels per peer
+d78894b6904f:28055:28055 [1] NCCL INFO Symmetric VA size=80GB
+d78894b6904f:28054:28054 [0] NCCL INFO TUNER/Plugin: Could not find: libnccl-tuner.so
+d78894b6904f:28054:28054 [0] NCCL INFO threadThresholds 8/8/64 | 16/8/64 | 512 | 512
+d78894b6904f:28054:28054 [0] NCCL INFO 24 coll channels, 24 collnet channels, 0 nvls channels, 32 p2p channels, 32 p2p channels per peer
+d78894b6904f:28054:28054 [0] NCCL INFO Symmetric VA size=80GB
+d78894b6904f:28054:28054 [0] NCCL INFO CC Off, workFifoBytes 1048576
+d78894b6904f:28055:28055 [1] NCCL INFO ncclCommInitRankConfig comm 0x10cfc170 rank 1 nranks 2 cudaDev 1 nvmlDev 1 busId 57000 commId 0xb9ec69d3df52193b - Init COMPLETE
+d78894b6904f:28055:28055 [1] NCCL INFO Init timings - ncclCommInitRankConfig: rank 1 nranks 2 total 0.21 (kernels 0.14, alloc 0.04, bootstrap 0.00, allgathers 0.00, topo 0.01, graphs 0.00, connections 0.01, rest 0.00)
+d78894b6904f:28054:28054 [0] NCCL INFO ncclCommInitRankConfig comm 0x268e90c0 rank 0 nranks 2 cudaDev 0 nvmlDev 0 busId 51000 commId 0xb9ec69d3df52193b - Init COMPLETE
+d78894b6904f:28054:28054 [0] NCCL INFO Init timings - ncclCommInitRankConfig: rank 0 nranks 2 total 0.21 (kernels 0.14, alloc 0.04, bootstrap 0.00, allgathers 0.00, topo 0.01, graphs 0.00, connections 0.01, rest 0.00)
+[W1119 06:52:57.827320988 Utils.hpp:137] Warning: Environment variable TORCH_NCCL_TRACE_BUFFER_SIZE is deprecated; use TORCH_FR_BUFFER_SIZE instead (function operator())
+[W1119 06:52:57.827368184 Utils.hpp:137] Warning: Environment variable TORCH_NCCL_TRACE_BUFFER_SIZE is deprecated; use TORCH_FR_BUFFER_SIZE instead (function operator())
+06:52:57 [rank 0] process group up (collective timeout 120s)
+06:52:57 [rank 1] process group up (collective timeout 120s)
+d78894b6904f:28054:28054 [0] NCCL INFO Symmetric VA size=80GB
+d78894b6904f:28054:28072 [0] NCCL INFO New proxy recv connection 0 from local rank 0, transport 0
+d78894b6904f:28054:28054 [0] NCCL INFO Connected to proxy localRank 0 -> connection 0x7f1ec4004f70
+d78894b6904f:28054:28072 [0] NCCL INFO New proxy recv connection 1 from local rank 0, transport 0
+d78894b6904f:28054:28054 [0] NCCL INFO Connected to proxy localRank 0 -> connection 0x7f1ec4004ff8
+d78894b6904f:28054:28072 [0] NCCL INFO New proxy recv connection 2 from local rank 0, transport 0
+d78894b6904f:28054:28054 [0] NCCL INFO Connected to proxy localRank 0 -> connection 0x7f1ec4005080
+d78894b6904f:28054:28072 [0] NCCL INFO New proxy recv connection 3 from local rank 0, transport 0
+d78894b6904f:28054:28054 [0] NCCL INFO Connected to proxy localRank 0 -> connection 0x7f1ec4005108
+d78894b6904f:28054:28072 [0] NCCL INFO New proxy recv connection 4 from local rank 0, transport 0
+d78894b6904f:28054:28054 [0] NCCL INFO Connected to proxy localRank 0 -> connection 0x7f1ec4005190
+d78894b6904f:28054:28072 [0] NCCL INFO New proxy recv connection 5 from local rank 0, transport 0
+d78894b6904f:28054:28054 [0] NCCL INFO Connected to proxy localRank 0 -> connection 0x7f1ec4005218
+d78894b6904f:28054:28072 [0] NCCL INFO New proxy recv connection 6 from local rank 0, transport 0
+d78894b6904f:28054:28054 [0] NCCL INFO Connected to proxy localRank 0 -> connection 0x7f1ec40052a0
+d78894b6904f:28054:28072 [0] NCCL INFO New proxy recv connection 7 from local rank 0, transport 0
+d78894b6904f:28054:28054 [0] NCCL INFO Connected to proxy localRank 0 -> connection 0x7f1ec4005328
+d78894b6904f:28054:28072 [0] NCCL INFO New proxy recv connection 8 from local rank 0, transport 0
+d78894b6904f:28054:28054 [0] NCCL INFO Connected to proxy localRank 0 -> connection 0x7f1ec40053b0
+d78894b6904f:28054:28072 [0] NCCL INFO New proxy recv connection 9 from local rank 0, transport 0
+d78894b6904f:28054:28054 [0] NCCL INFO Connected to proxy localRank 0 -> connection 0x7f1ec4005438
+d78894b6904f:28054:28072 [0] NCCL INFO New proxy recv connection 10 from local rank 0, transport 0
+d78894b6904f:28054:28054 [0] NCCL INFO Connected to proxy localRank 0 -> connection 0x7f1ec40054c0
+d78894b6904f:28054:28072 [0] NCCL INFO New proxy recv connection 11 from local rank 0, transport 0
+d78894b6904f:28054:28054 [0] NCCL INFO Connected to proxy localRank 0 -> connection 0x7f1ec4005548
+d78894b6904f:28054:28072 [0] NCCL INFO New proxy recv connection 12 from local rank 0, transport 0
+d78894b6904f:28054:28054 [0] NCCL INFO Connected to proxy localRank 0 -> connection 0x7f1ec40055d0
+d78894b6904f:28054:28072 [0] NCCL INFO New proxy recv connection 13 from local rank 0, transport 0
+d78894b6904f:28054:28054 [0] NCCL INFO Connected to proxy localRank 0 -> connection 0x7f1ec4005658
+d78894b6904f:28054:28072 [0] NCCL INFO New proxy recv connection 14 from local rank 0, transport 0
+d78894b6904f:28054:28054 [0] NCCL INFO Connected to proxy localRank 0 -> connection 0x7f1ec40056e0
+d78894b6904f:28054:28072 [0] NCCL INFO New proxy recv connection 15 from local rank 0, transport 0
+d78894b6904f:28054:28054 [0] NCCL INFO Connected to proxy localRank 0 -> connection 0x7f1ec4005768
+d78894b6904f:28054:28072 [0] NCCL INFO New proxy recv connection 16 from local rank 0, transport 0
+d78894b6904f:28054:28054 [0] NCCL INFO Connected to proxy localRank 0 -> connection 0x7f1ec40057f0
+d78894b6904f:28054:28072 [0] NCCL INFO New proxy recv connection 17 from local rank 0, transport 0
+d78894b6904f:28054:28054 [0] NCCL INFO Connected to proxy localRank 0 -> connection 0x7f1ec4005878
+d78894b6904f:28054:28072 [0] NCCL INFO New proxy recv connection 18 from local rank 0, transport 0
+d78894b6904f:28054:28054 [0] NCCL INFO Connected to proxy localRank 0 -> connection 0x7f1ec4005900
+d78894b6904f:28054:28072 [0] NCCL INFO New proxy recv connection 19 from local rank 0, transport 0
+d78894b6904f:28054:28054 [0] NCCL INFO Connected to proxy localRank 0 -> connection 0x7f1ec4005988
+d78894b6904f:28054:28072 [0] NCCL INFO New proxy recv connection 20 from local rank 0, transport 0
+d78894b6904f:28054:28054 [0] NCCL INFO Connected to proxy localRank 0 -> connection 0x7f1ec4005a10
+d78894b6904f:28054:28072 [0] NCCL INFO New proxy recv connection 21 from local rank 0, transport 0
+d78894b6904f:28054:28054 [0] NCCL INFO Connected to proxy localRank 0 -> connection 0x7f1ec4005a98
+d78894b6904f:28054:28072 [0] NCCL INFO New proxy recv connection 22 from local rank 0, transport 0
+d78894b6904f:28054:28054 [0] NCCL INFO Connected to proxy localRank 0 -> connection 0x7f1ec4005b20
+d78894b6904f:28054:28072 [0] NCCL INFO New proxy recv connection 23 from local rank 0, transport 0
+d78894b6904f:28054:28054 [0] NCCL INFO Connected to proxy localRank 0 -> connection 0x7f1ec4005ba8
+d78894b6904f:28054:28054 [0] NCCL INFO Channel 00/0 : 0[0] -> 1[1] via P2P/CUMEM/read
+d78894b6904f:28054:28072 [0] NCCL INFO New proxy send connection 24 from local rank 0, transport 0
+d78894b6904f:28054:28054 [0] NCCL INFO Connected to proxy localRank 0 -> connection 0x7f1ec4005c30
+d78894b6904f:28054:28054 [0] NCCL INFO Channel 01/0 : 0[0] -> 1[1] via P2P/CUMEM/read
+d78894b6904f:28054:28072 [0] NCCL INFO New proxy send connection 25 from local rank 0, transport 0
+d78894b6904f:28054:28054 [0] NCCL INFO Connected to proxy localRank 0 -> connection 0x7f1ec4005cb8
+d78894b6904f:28054:28054 [0] NCCL INFO Channel 02/0 : 0[0] -> 1[1] via P2P/CUMEM/read
+d78894b6904f:28054:28072 [0] NCCL INFO New proxy send connection 26 from local rank 0, transport 0
+d78894b6904f:28054:28054 [0] NCCL INFO Connected to proxy localRank 0 -> connection 0x7f1ec4005d40
+d78894b6904f:28054:28054 [0] NCCL INFO Channel 03/0 : 0[0] -> 1[1] via P2P/CUMEM/read
+d78894b6904f:28054:28072 [0] NCCL INFO New proxy send connection 27 from local rank 0, transport 0
+d78894b6904f:28054:28054 [0] NCCL INFO Connected to proxy localRank 0 -> connection 0x7f1ec4005dc8
+d78894b6904f:28054:28054 [0] NCCL INFO Channel 04/0 : 0[0] -> 1[1] via P2P/CUMEM/read
+d78894b6904f:28054:28072 [0] NCCL INFO New proxy send connection 28 from local rank 0, transport 0
+d78894b6904f:28054:28054 [0] NCCL INFO Connected to proxy localRank 0 -> connection 0x7f1ec4005e50
+d78894b6904f:28054:28054 [0] NCCL INFO Channel 05/0 : 0[0] -> 1[1] via P2P/CUMEM/read
+d78894b6904f:28054:28072 [0] NCCL INFO New proxy send connection 29 from local rank 0, transport 0
+d78894b6904f:28054:28054 [0] NCCL INFO Connected to proxy localRank 0 -> connection 0x7f1ec4005ed8
+d78894b6904f:28054:28054 [0] NCCL INFO Channel 06/0 : 0[0] -> 1[1] via P2P/CUMEM/read
+d78894b6904f:28054:28072 [0] NCCL INFO New proxy send connection 30 from local rank 0, transport 0
+d78894b6904f:28054:28054 [0] NCCL INFO Connected to proxy localRank 0 -> connection 0x7f1ec4005f60
+d78894b6904f:28054:28054 [0] NCCL INFO Channel 07/0 : 0[0] -> 1[1] via P2P/CUMEM/read
+d78894b6904f:28054:28072 [0] NCCL INFO New proxy send connection 31 from local rank 0, transport 0
+d78894b6904f:28054:28054 [0] NCCL INFO Connected to proxy localRank 0 -> connection 0x7f1ec4005fe8
+d78894b6904f:28054:28054 [0] NCCL INFO Channel 08/0 : 0[0] -> 1[1] via P2P/CUMEM/read
+d78894b6904f:28054:28072 [0] NCCL INFO New proxy send connection 32 from local rank 0, transport 0
+d78894b6904f:28054:28054 [0] NCCL INFO Connected to proxy localRank 0 -> connection 0x7f1ec4006070
+d78894b6904f:28054:28054 [0] NCCL INFO Channel 09/0 : 0[0] -> 1[1] via P2P/CUMEM/read
+d78894b6904f:28054:28072 [0] NCCL INFO New proxy send connection 33 from local rank 0, transport 0
+d78894b6904f:28054:28054 [0] NCCL INFO Connected to proxy localRank 0 -> connection 0x7f1ec40060f8
+d78894b6904f:28054:28054 [0] NCCL INFO Channel 10/0 : 0[0] -> 1[1] via P2P/CUMEM/read
+d78894b6904f:28054:28072 [0] NCCL INFO New proxy send connection 34 from local rank 0, transport 0
+d78894b6904f:28054:28054 [0] NCCL INFO Connected to proxy localRank 0 -> connection 0x7f1ec4006180
+d78894b6904f:28054:28054 [0] NCCL INFO Channel 11/0 : 0[0] -> 1[1] via P2P/CUMEM/read
+d78894b6904f:28054:28072 [0] NCCL INFO New proxy send connection 35 from local rank 0, transport 0
+d78894b6904f:28054:28054 [0] NCCL INFO Connected to proxy localRank 0 -> connection 0x7f1ec4006208
+d78894b6904f:28054:28054 [0] NCCL INFO Channel 12/0 : 0[0] -> 1[1] via P2P/CUMEM/read
+d78894b6904f:28054:28072 [0] NCCL INFO New proxy send connection 36 from local rank 0, transport 0
+d78894b6904f:28054:28054 [0] NCCL INFO Connected to proxy localRank 0 -> connection 0x7f1ec4006290
+d78894b6904f:28054:28054 [0] NCCL INFO Channel 13/0 : 0[0] -> 1[1] via P2P/CUMEM/read
+d78894b6904f:28054:28072 [0] NCCL INFO New proxy send connection 37 from local rank 0, transport 0
+d78894b6904f:28054:28054 [0] NCCL INFO Connected to proxy localRank 0 -> connection 0x7f1ec4006318
+d78894b6904f:28054:28054 [0] NCCL INFO Channel 14/0 : 0[0] -> 1[1] via P2P/CUMEM/read
+d78894b6904f:28054:28072 [0] NCCL INFO New proxy send connection 38 from local rank 0, transport 0
+d78894b6904f:28054:28054 [0] NCCL INFO Connected to proxy localRank 0 -> connection 0x7f1ec40063a0
+d78894b6904f:28054:28054 [0] NCCL INFO Channel 15/0 : 0[0] -> 1[1] via P2P/CUMEM/read
+d78894b6904f:28054:28072 [0] NCCL INFO New proxy send connection 39 from local rank 0, transport 0
+d78894b6904f:28054:28054 [0] NCCL INFO Connected to proxy localRank 0 -> connection 0x7f1ec4006428
+d78894b6904f:28054:28054 [0] NCCL INFO Channel 16/0 : 0[0] -> 1[1] via P2P/CUMEM/read
+d78894b6904f:28054:28072 [0] NCCL INFO New proxy send connection 40 from local rank 0, transport 0
+d78894b6904f:28054:28054 [0] NCCL INFO Connected to proxy localRank 0 -> connection 0x7f1ec40064b0
+d78894b6904f:28054:28054 [0] NCCL INFO Channel 17/0 : 0[0] -> 1[1] via P2P/CUMEM/read
+d78894b6904f:28054:28072 [0] NCCL INFO New proxy send connection 41 from local rank 0, transport 0
+d78894b6904f:28054:28054 [0] NCCL INFO Connected to proxy localRank 0 -> connection 0x7f1ec4006538
+d78894b6904f:28054:28054 [0] NCCL INFO Channel 18/0 : 0[0] -> 1[1] via P2P/CUMEM/read
+d78894b6904f:28054:28072 [0] NCCL INFO New proxy send connection 42 from local rank 0, transport 0
+d78894b6904f:28054:28054 [0] NCCL INFO Connected to proxy localRank 0 -> connection 0x7f1ec40065c0
+d78894b6904f:28054:28054 [0] NCCL INFO Channel 19/0 : 0[0] -> 1[1] via P2P/CUMEM/read
+d78894b6904f:28054:28072 [0] NCCL INFO New proxy send connection 43 from local rank 0, transport 0
+d78894b6904f:28054:28054 [0] NCCL INFO Connected to proxy localRank 0 -> connection 0x7f1ec4006648
+d78894b6904f:28054:28054 [0] NCCL INFO Channel 20/0 : 0[0] -> 1[1] via P2P/CUMEM/read
+d78894b6904f:28054:28072 [0] NCCL INFO New proxy send connection 44 from local rank 0, transport 0
+d78894b6904f:28054:28054 [0] NCCL INFO Connected to proxy localRank 0 -> connection 0x7f1ec40066d0
+d78894b6904f:28054:28054 [0] NCCL INFO Channel 21/0 : 0[0] -> 1[1] via P2P/CUMEM/read
+d78894b6904f:28054:28072 [0] NCCL INFO New proxy send connection 45 from local rank 0, transport 0
+d78894b6904f:28054:28054 [0] NCCL INFO Connected to proxy localRank 0 -> connection 0x7f1ec4006758
+d78894b6904f:28054:28054 [0] NCCL INFO Channel 22/0 : 0[0] -> 1[1] via P2P/CUMEM/read
+d78894b6904f:28054:28072 [0] NCCL INFO New proxy send connection 46 from local rank 0, transport 0
+d78894b6904f:28054:28054 [0] NCCL INFO Connected to proxy localRank 0 -> connection 0x7f1ec40067e0
+d78894b6904f:28054:28054 [0] NCCL INFO Channel 23/0 : 0[0] -> 1[1] via P2P/CUMEM/read
+d78894b6904f:28054:28072 [0] NCCL INFO New proxy send connection 47 from local rank 0, transport 0
+d78894b6904f:28054:28054 [0] NCCL INFO Connected to proxy localRank 0 -> connection 0x7f1ec4006868
+d78894b6904f:28055:28055 [1] NCCL INFO Symmetric VA size=80GB
+d78894b6904f:28055:28071 [1] NCCL INFO New proxy recv connection 0 from local rank 1, transport 0
+d78894b6904f:28055:28055 [1] NCCL INFO Connected to proxy localRank 1 -> connection 0x7f8e1c004f70
+d78894b6904f:28055:28071 [1] NCCL INFO New proxy recv connection 1 from local rank 1, transport 0
+d78894b6904f:28055:28055 [1] NCCL INFO Connected to proxy localRank 1 -> connection 0x7f8e1c004ff8
+d78894b6904f:28055:28071 [1] NCCL INFO New proxy recv connection 2 from local rank 1, transport 0
+d78894b6904f:28055:28055 [1] NCCL INFO Connected to proxy localRank 1 -> connection 0x7f8e1c005080
+d78894b6904f:28055:28071 [1] NCCL INFO New proxy recv connection 3 from local rank 1, transport 0
+d78894b6904f:28055:28055 [1] NCCL INFO Connected to proxy localRank 1 -> connection 0x7f8e1c005108
+d78894b6904f:28055:28071 [1] NCCL INFO New proxy recv connection 4 from local rank 1, transport 0
+d78894b6904f:28055:28055 [1] NCCL INFO Connected to proxy localRank 1 -> connection 0x7f8e1c005190
+d78894b6904f:28055:28071 [1] NCCL INFO New proxy recv connection 5 from local rank 1, transport 0
+d78894b6904f:28055:28055 [1] NCCL INFO Connected to proxy localRank 1 -> connection 0x7f8e1c005218
+d78894b6904f:28055:28071 [1] NCCL INFO New proxy recv connection 6 from local rank 1, transport 0
+d78894b6904f:28055:28055 [1] NCCL INFO Connected to proxy localRank 1 -> connection 0x7f8e1c0052a0
+d78894b6904f:28055:28071 [1] NCCL INFO New proxy recv connection 7 from local rank 1, transport 0
+d78894b6904f:28055:28055 [1] NCCL INFO Connected to proxy localRank 1 -> connection 0x7f8e1c005328
+d78894b6904f:28055:28071 [1] NCCL INFO New proxy recv connection 8 from local rank 1, transport 0
+d78894b6904f:28055:28055 [1] NCCL INFO Connected to proxy localRank 1 -> connection 0x7f8e1c0053b0
+d78894b6904f:28055:28071 [1] NCCL INFO New proxy recv connection 9 from local rank 1, transport 0
+d78894b6904f:28055:28055 [1] NCCL INFO Connected to proxy localRank 1 -> connection 0x7f8e1c005438
+d78894b6904f:28055:28071 [1] NCCL INFO New proxy recv connection 10 from local rank 1, transport 0
+d78894b6904f:28055:28055 [1] NCCL INFO Connected to proxy localRank 1 -> connection 0x7f8e1c0054c0
+d78894b6904f:28055:28071 [1] NCCL INFO New proxy recv connection 11 from local rank 1, transport 0
+d78894b6904f:28055:28055 [1] NCCL INFO Connected to proxy localRank 1 -> connection 0x7f8e1c005548
+d78894b6904f:28055:28071 [1] NCCL INFO New proxy recv connection 12 from local rank 1, transport 0
+d78894b6904f:28055:28055 [1] NCCL INFO Connected to proxy localRank 1 -> connection 0x7f8e1c0055d0
+d78894b6904f:28055:28071 [1] NCCL INFO New proxy recv connection 13 from local rank 1, transport 0
+d78894b6904f:28055:28055 [1] NCCL INFO Connected to proxy localRank 1 -> connection 0x7f8e1c005658
+d78894b6904f:28055:28071 [1] NCCL INFO New proxy recv connection 14 from local rank 1, transport 0
+d78894b6904f:28055:28055 [1] NCCL INFO Connected to proxy localRank 1 -> connection 0x7f8e1c0056e0
+d78894b6904f:28055:28071 [1] NCCL INFO New proxy recv connection 15 from local rank 1, transport 0
+d78894b6904f:28055:28055 [1] NCCL INFO Connected to proxy localRank 1 -> connection 0x7f8e1c005768
+d78894b6904f:28055:28071 [1] NCCL INFO New proxy recv connection 16 from local rank 1, transport 0
+d78894b6904f:28055:28055 [1] NCCL INFO Connected to proxy localRank 1 -> connection 0x7f8e1c0057f0
+d78894b6904f:28055:28071 [1] NCCL INFO New proxy recv connection 17 from local rank 1, transport 0
+d78894b6904f:28055:28055 [1] NCCL INFO Connected to proxy localRank 1 -> connection 0x7f8e1c005878
+d78894b6904f:28055:28071 [1] NCCL INFO New proxy recv connection 18 from local rank 1, transport 0
+d78894b6904f:28055:28055 [1] NCCL INFO Connected to proxy localRank 1 -> connection 0x7f8e1c005900
+d78894b6904f:28055:28071 [1] NCCL INFO New proxy recv connection 19 from local rank 1, transport 0
+d78894b6904f:28055:28055 [1] NCCL INFO Connected to proxy localRank 1 -> connection 0x7f8e1c005988
+d78894b6904f:28055:28071 [1] NCCL INFO New proxy recv connection 20 from local rank 1, transport 0
+d78894b6904f:28055:28055 [1] NCCL INFO Connected to proxy localRank 1 -> connection 0x7f8e1c005a10
+d78894b6904f:28055:28071 [1] NCCL INFO New proxy recv connection 21 from local rank 1, transport 0
+d78894b6904f:28055:28055 [1] NCCL INFO Connected to proxy localRank 1 -> connection 0x7f8e1c005a98
+d78894b6904f:28055:28071 [1] NCCL INFO New proxy recv connection 22 from local rank 1, transport 0
+d78894b6904f:28055:28055 [1] NCCL INFO Connected to proxy localRank 1 -> connection 0x7f8e1c005b20
+d78894b6904f:28055:28071 [1] NCCL INFO New proxy recv connection 23 from local rank 1, transport 0
+d78894b6904f:28055:28055 [1] NCCL INFO Connected to proxy localRank 1 -> connection 0x7f8e1c005ba8
+d78894b6904f:28055:28055 [1] NCCL INFO Channel 00/0 : 1[1] -> 0[0] via P2P/CUMEM/read
+d78894b6904f:28055:28071 [1] NCCL INFO New proxy send connection 24 from local rank 1, transport 0
+d78894b6904f:28055:28055 [1] NCCL INFO Connected to proxy localRank 1 -> connection 0x7f8e1c005c30
+d78894b6904f:28055:28055 [1] NCCL INFO Channel 01/0 : 1[1] -> 0[0] via P2P/CUMEM/read
+d78894b6904f:28055:28071 [1] NCCL INFO New proxy send connection 25 from local rank 1, transport 0
+d78894b6904f:28055:28055 [1] NCCL INFO Connected to proxy localRank 1 -> connection 0x7f8e1c005cb8
+d78894b6904f:28055:28055 [1] NCCL INFO Channel 02/0 : 1[1] -> 0[0] via P2P/CUMEM/read
+d78894b6904f:28055:28071 [1] NCCL INFO New proxy send connection 26 from local rank 1, transport 0
+d78894b6904f:28055:28055 [1] NCCL INFO Connected to proxy localRank 1 -> connection 0x7f8e1c005d40
+d78894b6904f:28055:28055 [1] NCCL INFO Channel 03/0 : 1[1] -> 0[0] via P2P/CUMEM/read
+d78894b6904f:28055:28071 [1] NCCL INFO New proxy send connection 27 from local rank 1, transport 0
+d78894b6904f:28055:28055 [1] NCCL INFO Connected to proxy localRank 1 -> connection 0x7f8e1c005dc8
+d78894b6904f:28055:28055 [1] NCCL INFO Channel 04/0 : 1[1] -> 0[0] via P2P/CUMEM/read
+d78894b6904f:28055:28071 [1] NCCL INFO New proxy send connection 28 from local rank 1, transport 0
+d78894b6904f:28055:28055 [1] NCCL INFO Connected to proxy localRank 1 -> connection 0x7f8e1c005e50
+d78894b6904f:28055:28055 [1] NCCL INFO Channel 05/0 : 1[1] -> 0[0] via P2P/CUMEM/read
+d78894b6904f:28055:28071 [1] NCCL INFO New proxy send connection 29 from local rank 1, transport 0
+d78894b6904f:28055:28055 [1] NCCL INFO Connected to proxy localRank 1 -> connection 0x7f8e1c005ed8
+d78894b6904f:28055:28055 [1] NCCL INFO Channel 06/0 : 1[1] -> 0[0] via P2P/CUMEM/read
+d78894b6904f:28055:28071 [1] NCCL INFO New proxy send connection 30 from local rank 1, transport 0
+d78894b6904f:28055:28055 [1] NCCL INFO Connected to proxy localRank 1 -> connection 0x7f8e1c005f60
+d78894b6904f:28055:28055 [1] NCCL INFO Channel 07/0 : 1[1] -> 0[0] via P2P/CUMEM/read
+d78894b6904f:28055:28071 [1] NCCL INFO New proxy send connection 31 from local rank 1, transport 0
+d78894b6904f:28055:28055 [1] NCCL INFO Connected to proxy localRank 1 -> connection 0x7f8e1c005fe8
+d78894b6904f:28055:28055 [1] NCCL INFO Channel 08/0 : 1[1] -> 0[0] via P2P/CUMEM/read
+d78894b6904f:28055:28071 [1] NCCL INFO New proxy send connection 32 from local rank 1, transport 0
+d78894b6904f:28055:28055 [1] NCCL INFO Connected to proxy localRank 1 -> connection 0x7f8e1c006070
+d78894b6904f:28055:28055 [1] NCCL INFO Channel 09/0 : 1[1] -> 0[0] via P2P/CUMEM/read
+d78894b6904f:28055:28071 [1] NCCL INFO New proxy send connection 33 from local rank 1, transport 0
+d78894b6904f:28055:28055 [1] NCCL INFO Connected to proxy localRank 1 -> connection 0x7f8e1c0060f8
+d78894b6904f:28055:28055 [1] NCCL INFO Channel 10/0 : 1[1] -> 0[0] via P2P/CUMEM/read
+d78894b6904f:28055:28071 [1] NCCL INFO New proxy send connection 34 from local rank 1, transport 0
+d78894b6904f:28055:28055 [1] NCCL INFO Connected to proxy localRank 1 -> connection 0x7f8e1c006180
+d78894b6904f:28055:28055 [1] NCCL INFO Channel 11/0 : 1[1] -> 0[0] via P2P/CUMEM/read
+d78894b6904f:28055:28071 [1] NCCL INFO New proxy send connection 35 from local rank 1, transport 0
+d78894b6904f:28055:28055 [1] NCCL INFO Connected to proxy localRank 1 -> connection 0x7f8e1c006208
+d78894b6904f:28055:28055 [1] NCCL INFO Channel 12/0 : 1[1] -> 0[0] via P2P/CUMEM/read
+d78894b6904f:28055:28071 [1] NCCL INFO New proxy send connection 36 from local rank 1, transport 0
+d78894b6904f:28055:28055 [1] NCCL INFO Connected to proxy localRank 1 -> connection 0x7f8e1c006290
+d78894b6904f:28055:28055 [1] NCCL INFO Channel 13/0 : 1[1] -> 0[0] via P2P/CUMEM/read
+d78894b6904f:28055:28071 [1] NCCL INFO New proxy send connection 37 from local rank 1, transport 0
+d78894b6904f:28055:28055 [1] NCCL INFO Connected to proxy localRank 1 -> connection 0x7f8e1c006318
+d78894b6904f:28055:28055 [1] NCCL INFO Channel 14/0 : 1[1] -> 0[0] via P2P/CUMEM/read
+d78894b6904f:28055:28071 [1] NCCL INFO New proxy send connection 38 from local rank 1, transport 0
+d78894b6904f:28055:28055 [1] NCCL INFO Connected to proxy localRank 1 -> connection 0x7f8e1c0063a0
+d78894b6904f:28055:28055 [1] NCCL INFO Channel 15/0 : 1[1] -> 0[0] via P2P/CUMEM/read
+d78894b6904f:28055:28071 [1] NCCL INFO New proxy send connection 39 from local rank 1, transport 0
+d78894b6904f:28055:28055 [1] NCCL INFO Connected to proxy localRank 1 -> connection 0x7f8e1c006428
+d78894b6904f:28055:28055 [1] NCCL INFO Channel 16/0 : 1[1] -> 0[0] via P2P/CUMEM/read
+d78894b6904f:28055:28071 [1] NCCL INFO New proxy send connection 40 from local rank 1, transport 0
+d78894b6904f:28055:28055 [1] NCCL INFO Connected to proxy localRank 1 -> connection 0x7f8e1c0064b0
+d78894b6904f:28055:28055 [1] NCCL INFO Channel 17/0 : 1[1] -> 0[0] via P2P/CUMEM/read
+d78894b6904f:28055:28071 [1] NCCL INFO New proxy send connection 41 from local rank 1, transport 0
+d78894b6904f:28055:28055 [1] NCCL INFO Connected to proxy localRank 1 -> connection 0x7f8e1c006538
+d78894b6904f:28055:28055 [1] NCCL INFO Channel 18/0 : 1[1] -> 0[0] via P2P/CUMEM/read
+d78894b6904f:28055:28071 [1] NCCL INFO New proxy send connection 42 from local rank 1, transport 0
+d78894b6904f:28055:28055 [1] NCCL INFO Connected to proxy localRank 1 -> connection 0x7f8e1c0065c0
+d78894b6904f:28055:28055 [1] NCCL INFO Channel 19/0 : 1[1] -> 0[0] via P2P/CUMEM/read
+d78894b6904f:28055:28071 [1] NCCL INFO New proxy send connection 43 from local rank 1, transport 0
+d78894b6904f:28055:28055 [1] NCCL INFO Connected to proxy localRank 1 -> connection 0x7f8e1c006648
+d78894b6904f:28055:28055 [1] NCCL INFO Channel 20/0 : 1[1] -> 0[0] via P2P/CUMEM/read
+d78894b6904f:28055:28071 [1] NCCL INFO New proxy send connection 44 from local rank 1, transport 0
+d78894b6904f:28055:28055 [1] NCCL INFO Connected to proxy localRank 1 -> connection 0x7f8e1c0066d0
+d78894b6904f:28055:28055 [1] NCCL INFO Channel 21/0 : 1[1] -> 0[0] via P2P/CUMEM/read
+d78894b6904f:28055:28071 [1] NCCL INFO New proxy send connection 45 from local rank 1, transport 0
+d78894b6904f:28055:28055 [1] NCCL INFO Connected to proxy localRank 1 -> connection 0x7f8e1c006758
+d78894b6904f:28055:28055 [1] NCCL INFO Channel 22/0 : 1[1] -> 0[0] via P2P/CUMEM/read
+d78894b6904f:28055:28071 [1] NCCL INFO New proxy send connection 46 from local rank 1, transport 0
+d78894b6904f:28055:28055 [1] NCCL INFO Connected to proxy localRank 1 -> connection 0x7f8e1c0067e0
+d78894b6904f:28055:28055 [1] NCCL INFO Channel 23/0 : 1[1] -> 0[0] via P2P/CUMEM/read
+d78894b6904f:28055:28071 [1] NCCL INFO New proxy send connection 47 from local rank 1, transport 0
+d78894b6904f:28055:28055 [1] NCCL INFO Connected to proxy localRank 1 -> connection 0x7f8e1c006868
+d78894b6904f:28055:28071 [1] NCCL INFO New proxy send connection 48 from local rank 0, transport 0
+d78894b6904f:28054:28072 [0] NCCL INFO New proxy send connection 48 from local rank 1, transport 0
+d78894b6904f:28055:28055 [1] NCCL INFO Connected to proxy localRank 0 -> connection 0x7f1ec40068f0
+d78894b6904f:28054:28054 [0] NCCL INFO Connected to proxy localRank 1 -> connection 0x7f8e1c0068f0
+d78894b6904f:28055:28055 [1] NCCL INFO Connected all rings, use ring PXN 0 GDR 1
+d78894b6904f:28054:28054 [0] NCCL INFO Connected all rings, use ring PXN 0 GDR 1
+06:52:58 [rank 1] no checkpoint found, starting from step 0
+06:52:58 [rank 0] no checkpoint found, starting from step 0
+06:52:59 [rank 1] step 0 loss 0.43266 step_time 292 ms
+06:52:59 [rank 0] step 0 loss 0.43269 step_time 300 ms
+06:53:04 [rank 1] step 50 loss 0.43224 step_time 102 ms
+06:53:04 [rank 0] step 50 loss 0.43231 step_time 102 ms
+06:53:09 [rank 1] step 100 loss 0.43168 step_time 102 ms
+06:53:09 [rank 0] step 100 loss 0.43168 step_time 102 ms
+06:53:14 [rank 1] step 150 loss 0.42530 step_time 102 ms
+06:53:14 [rank 0] step 150 loss 0.42521 step_time 102 ms
+06:53:19 [rank 1] step 200 loss 0.42051 step_time 102 ms
+06:53:19 [rank 0] step 200 loss 0.42064 step_time 102 ms

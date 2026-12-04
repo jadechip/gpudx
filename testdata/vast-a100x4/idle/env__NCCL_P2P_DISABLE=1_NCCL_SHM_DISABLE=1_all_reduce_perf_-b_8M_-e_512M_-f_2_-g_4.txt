@@ -1,0 +1,169 @@
+# nccl-tests version 2.19.7 nccl-headers=23007 nccl-library=23007
+# Collective test starting: all_reduce_perf
+# nThread 1 nGpus 4 minBytes 8388608 maxBytes 536870912 step: 2(factor) warmup iters: 1 iters: 20 agg iters: 1 validation: 1 graph: 0 unalign: 0
+#
+# Using devices
+#  Rank  0 Group  0 Pid  13554 on 38af56512508 device  0 [0000:01:00] NVIDIA A100-PCIE-40GB
+#  Rank  1 Group  0 Pid  13554 on 38af56512508 device  1 [0000:22:00] NVIDIA A100-PCIE-40GB
+#  Rank  2 Group  0 Pid  13554 on 38af56512508 device  2 [0000:41:00] NVIDIA A100-PCIE-40GB
+#  Rank  3 Group  0 Pid  13554 on 38af56512508 device  3 [0000:61:00] NVIDIA A100-PCIE-40GB
+38af56512508:13554:13554 [0] NCCL INFO ncclOsDlopen(libnccl-env.so) failed: libnccl-env.so: cannot open shared object file: No such file or directory
+38af56512508:13554:13554 [0] NCCL INFO ENV/Plugin: Could not find: libnccl-env.so
+38af56512508:13554:13554 [0] NCCL INFO cudaDriverVersion 13020
+38af56512508:13554:13554 [0] NCCL INFO NCCL version 2.30.7+cuda13.3
+38af56512508:13554:13554 [0] NCCL INFO NCCL git version HEAD a5187fa2e
+38af56512508:13554:13562 [0] NCCL INFO ncclOsDlopen(libnccl-net.so) failed: libnccl-net.so: cannot open shared object file: No such file or directory
+38af56512508:13554:13562 [0] NCCL INFO NET/Plugin: Could not find: libnccl-net.so
+38af56512508:13554:13562 [0] NCCL INFO Count not open libibverbs.so
+38af56512508:13554:13562 [0] NCCL INFO NET/IB : No device found.
+38af56512508:13554:13562 [0] NCCL INFO NET/IB : Using [RO]; OOB eth0:172.17.0.3<0>
+38af56512508:13554:13562 [0] NCCL INFO Failed to initialize NET plugin IB
+38af56512508:13554:13562 [0] NCCL INFO NET/Socket : Using [0]eth0:172.17.0.3<0>
+38af56512508:13554:13562 [0] NCCL INFO Initialized NET plugin Socket
+38af56512508:13554:13562 [0] NCCL INFO Assigned NET plugin Socket to comm
+38af56512508:13554:13565 [3] NCCL INFO Initialized NET plugin Socket
+38af56512508:13554:13565 [3] NCCL INFO Assigned NET plugin Socket to comm
+38af56512508:13554:13562 [0] NCCL INFO ncclOsDlopen(libnccl-rma.so) failed: libnccl-rma.so: cannot open shared object file: No such file or directory
+38af56512508:13554:13562 [0] NCCL INFO RMA/Plugin: Could not find: libnccl-rma.so
+38af56512508:13554:13562 [0] NCCL INFO RMA/Plugin: Failed to load external plugin libnccl-rma.so, dlHandle: (nil), ncclRma: (nil)
+38af56512508:13554:13562 [0] NCCL INFO RMA/Plugin: Failed to initialize any plugin
+38af56512508:13554:13564 [2] NCCL INFO Initialized NET plugin Socket
+38af56512508:13554:13565 [3] NCCL INFO RMA/Plugin: Failed to initialize any plugin
+38af56512508:13554:13564 [2] NCCL INFO Assigned NET plugin Socket to comm
+38af56512508:13554:13562 [0] NCCL INFO ncclOsDlopen(libnccl-gin.so) failed: libnccl-gin.so: cannot open shared object file: No such file or directory
+38af56512508:13554:13562 [0] NCCL INFO GIN/Plugin: Could not find: libnccl-gin.so
+38af56512508:13554:13564 [2] NCCL INFO RMA/Plugin: Failed to initialize any plugin
+38af56512508:13554:13563 [1] NCCL INFO Initialized NET plugin Socket
+38af56512508:13554:13562 [0] NCCL INFO GIN/Plugin: Failed to load external plugin libnccl-gin.so, dlHandle: (nil), ncclGin: (nil)
+38af56512508:13554:13562 [0] NCCL INFO GIN/Plugin: Failed to initialize any GIN plugin
+38af56512508:13554:13562 [0] NCCL INFO Using network Socket
+38af56512508:13554:13565 [3] NCCL INFO GIN/Plugin: Failed to initialize any GIN plugin
+38af56512508:13554:13565 [3] NCCL INFO Using network Socket
+38af56512508:13554:13564 [2] NCCL INFO GIN/Plugin: Failed to initialize any GIN plugin
+38af56512508:13554:13564 [2] NCCL INFO Using network Socket
+38af56512508:13554:13563 [1] NCCL INFO Assigned NET plugin Socket to comm
+38af56512508:13554:13563 [1] NCCL INFO RMA/Plugin: Failed to initialize any plugin
+38af56512508:13554:13563 [1] NCCL INFO GIN/Plugin: Failed to initialize any GIN plugin
+38af56512508:13554:13563 [1] NCCL INFO Using network Socket
+38af56512508:13554:13562 [0] NCCL INFO Loaded NVML from libnvidia-ml.so.1
+38af56512508:13554:13562 [0] NCCL INFO [Rank 0] ncclCommInitRankConfig comm 0x5d3e40f19310 rank 0 nranks 4 cudaDev 0 nvmlDev 0 busId 1000 commId 0xb218280076c61813 - Init START
+38af56512508:13554:13565 [3] NCCL INFO [Rank 3] ncclCommInitRankConfig comm 0x5d3e41292f70 rank 3 nranks 4 cudaDev 3 nvmlDev 3 busId 61000 commId 0xb218280076c61813 - Init START
+38af56512508:13554:13563 [1] NCCL INFO [Rank 1] ncclCommInitRankConfig comm 0x5d3e41041c90 rank 1 nranks 4 cudaDev 1 nvmlDev 1 busId 22000 commId 0xb218280076c61813 - Init START
+38af56512508:13554:13564 [2] NCCL INFO [Rank 2] ncclCommInitRankConfig comm 0x5d3e4116a600 rank 2 nranks 4 cudaDev 2 nvmlDev 2 busId 41000 commId 0xb218280076c61813 - Init START
+38af56512508:13554:13562 [0] NCCL INFO RAS client listening socket at ::1<28028>
+38af56512508:13554:13562 [0] NCCL INFO NCCL_P2P_DISABLE set by environment to 1
+38af56512508:13554:13565 [3] NCCL INFO NCCL_P2P_DISABLE set by environment to 1
+38af56512508:13554:13563 [1] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 1 is 0-63. (GPU affinity = 0-63 ; CPU affinity = 0-127).
+38af56512508:13554:13563 [1] NCCL INFO Rank 1: 1 Net devices
+38af56512508:13554:13563 [1] NCCL INFO Rank 1: 0 CollNet devices
+38af56512508:13554:13562 [0] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 0 is 0-63. (GPU affinity = 0-63 ; CPU affinity = 0-127).
+38af56512508:13554:13562 [0] NCCL INFO Rank 0: 1 Net devices
+38af56512508:13554:13562 [0] NCCL INFO Rank 0: 0 CollNet devices
+38af56512508:13554:13565 [3] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 3 is 0-63. (GPU affinity = 0-63 ; CPU affinity = 0-127).
+38af56512508:13554:13565 [3] NCCL INFO Rank 3: 1 Net devices
+38af56512508:13554:13565 [3] NCCL INFO Rank 3: 0 CollNet devices
+38af56512508:13554:13564 [2] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 2 is 0-63. (GPU affinity = 0-63 ; CPU affinity = 0-127).
+38af56512508:13554:13564 [2] NCCL INFO Rank 2: 1 Net devices
+38af56512508:13554:13564 [2] NCCL INFO Rank 2: 0 CollNet devices
+38af56512508:13554:13565 [3] NCCL INFO comm 0x5d3e41292f70 rank 3 nRanks 4 nNodes 4 localRanks 1 localRank 0 MNNVL 0
+38af56512508:13554:13565 [3] NCCL INFO Trees [0] -1/-1/-1->3->2 [1] 1/-1/-1->3->-1
+38af56512508:13554:13565 [3] NCCL INFO P2P Chunksize set to 131072
+38af56512508:13554:13565 [3] NCCL INFO Tuning P2P operations with maxP2pPeers = 4
+38af56512508:13554:13565 [3] NCCL INFO ncclOsDlopen(libnccl-profiler.so) failed: libnccl-profiler.so: cannot open shared object file: No such file or directory
+38af56512508:13554:13565 [3] NCCL INFO PROFILER/Plugin: Could not find: libnccl-profiler.so
+38af56512508:13554:13565 [3] NCCL INFO Check P2P Type isAllDirectP2p 1 directMode 0 isAllCudaP2p 1
+38af56512508:13554:13567 [0] NCCL INFO [Proxy Service] Device 3 CPU core 13
+38af56512508:13554:13568 [0] NCCL INFO [Proxy Service UDS] Device 3 CPU core 30
+38af56512508:13554:13567 [3] NCCL INFO proxy listening socket at 172.17.0.3<45633>
+38af56512508:13554:13565 [3] NCCL INFO ncclOsDlopen(libnccl-tuner.so) failed: libnccl-tuner.so: cannot open shared object file: No such file or directory
+38af56512508:13554:13565 [3] NCCL INFO TUNER/Plugin: Could not find: libnccl-tuner.so
+38af56512508:13554:13562 [0] NCCL INFO Local Net device counts across ranks: min 1 max 1
+38af56512508:13554:13562 [0] NCCL INFO Local CollNet device counts across ranks: min 0 max 0
+38af56512508:13554:13563 [1] NCCL INFO comm 0x5d3e41041c90 rank 1 nRanks 4 nNodes 4 localRanks 1 localRank 0 MNNVL 0
+38af56512508:13554:13564 [2] NCCL INFO comm 0x5d3e4116a600 rank 2 nRanks 4 nNodes 4 localRanks 1 localRank 0 MNNVL 0
+38af56512508:13554:13562 [0] NCCL INFO comm 0x5d3e40f19310 rank 0 nRanks 4 nNodes 4 localRanks 1 localRank 0 MNNVL 0
+38af56512508:13554:13563 [1] NCCL INFO Trees [0] -1/-1/-1->1->2 [1] 2/0/-1->1->3
+38af56512508:13554:13562 [0] NCCL INFO Channel 00/02 : 0 1 2 3
+38af56512508:13554:13564 [2] NCCL INFO Trees [0] 1/3/-1->2->0 [1] -1/-1/-1->2->1
+38af56512508:13554:13564 [2] NCCL INFO P2P Chunksize set to 131072
+38af56512508:13554:13564 [2] NCCL INFO Tuning P2P operations with maxP2pPeers = 4
+38af56512508:13554:13564 [2] NCCL INFO Check P2P Type isAllDirectP2p 1 directMode 0 isAllCudaP2p 1
+38af56512508:13554:13562 [0] NCCL INFO Channel 01/02 : 0 1 2 3
+38af56512508:13554:13562 [0] NCCL INFO Trees [0] 2/-1/-1->0->-1 [1] -1/-1/-1->0->1
+38af56512508:13554:13562 [0] NCCL INFO P2P Chunksize set to 131072
+38af56512508:13554:13562 [0] NCCL INFO Tuning P2P operations with maxP2pPeers = 4
+38af56512508:13554:13562 [0] NCCL INFO Check P2P Type isAllDirectP2p 1 directMode 0 isAllCudaP2p 1
+38af56512508:13554:13563 [1] NCCL INFO P2P Chunksize set to 131072
+38af56512508:13554:13563 [1] NCCL INFO Tuning P2P operations with maxP2pPeers = 4
+38af56512508:13554:13565 [3] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512
+38af56512508:13554:13565 [3] NCCL INFO 2 coll channels, 2 collnet channels, 0 nvls channels, 2 p2p channels, 1 p2p channels per peer
+38af56512508:13554:13563 [1] NCCL INFO Check P2P Type isAllDirectP2p 1 directMode 0 isAllCudaP2p 1
+38af56512508:13554:13565 [3] NCCL INFO Symmetric memory is not supported. cuMemEnable 1, globalGinSupport 0, cuMemGdrSupport 1
+38af56512508:13554:13569 [0] NCCL INFO [Proxy Service] Device 2 CPU core 34
+38af56512508:13554:13573 [0] NCCL INFO [Proxy Service UDS] Device 0 CPU core 46
+38af56512508:13554:13571 [0] NCCL INFO [Proxy Service UDS] Device 2 CPU core 19
+38af56512508:13554:13572 [0] NCCL INFO [Proxy Service] Device 1 CPU core 46
+38af56512508:13554:13574 [0] NCCL INFO [Proxy Service UDS] Device 1 CPU core 30
+38af56512508:13554:13570 [0] NCCL INFO [Proxy Service] Device 0 CPU core 57
+38af56512508:13554:13569 [2] NCCL INFO proxy listening socket at 172.17.0.3<52643>
+38af56512508:13554:13570 [0] NCCL INFO proxy listening socket at 172.17.0.3<38229>
+38af56512508:13554:13572 [1] NCCL INFO proxy listening socket at 172.17.0.3<33037>
+38af56512508:13554:13565 [3] NCCL INFO ncclCommInitRankConfig comm 0x5d3e41292f70 rank 3 nranks 4 cudaDev 3 nvmlDev 3 busId 61000 commId 0xb218280076c61813 - Init COMPLETE
+38af56512508:13554:13565 [3] NCCL INFO Init timings - ncclCommInitRankConfig: rank 3 nranks 4 total 0.73 (kernels 0.58, alloc 0.06, bootstrap 0.01, allgathers 0.01, topo 0.06, graphs 0.00, connections 0.00, rest 0.00)
+38af56512508:13554:13564 [2] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512
+38af56512508:13554:13564 [2] NCCL INFO 2 coll channels, 2 collnet channels, 0 nvls channels, 2 p2p channels, 1 p2p channels per peer
+38af56512508:13554:13564 [2] NCCL INFO Symmetric memory is not supported. cuMemEnable 1, globalGinSupport 0, cuMemGdrSupport 1
+38af56512508:13554:13563 [1] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512
+38af56512508:13554:13563 [1] NCCL INFO 2 coll channels, 2 collnet channels, 0 nvls channels, 2 p2p channels, 1 p2p channels per peer
+38af56512508:13554:13563 [1] NCCL INFO Symmetric memory is not supported. cuMemEnable 1, globalGinSupport 0, cuMemGdrSupport 1
+38af56512508:13554:13562 [0] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512
+38af56512508:13554:13562 [0] NCCL INFO 2 coll channels, 2 collnet channels, 0 nvls channels, 2 p2p channels, 1 p2p channels per peer
+38af56512508:13554:13562 [0] NCCL INFO Symmetric memory is not supported. cuMemEnable 1, globalGinSupport 0, cuMemGdrSupport 1
+38af56512508:13554:13564 [2] NCCL INFO ncclCommInitRankConfig comm 0x5d3e4116a600 rank 2 nranks 4 cudaDev 2 nvmlDev 2 busId 41000 commId 0xb218280076c61813 - Init COMPLETE
+38af56512508:13554:13564 [2] NCCL INFO Init timings - ncclCommInitRankConfig: rank 2 nranks 4 total 0.73 (kernels 0.58, alloc 0.06, bootstrap 0.01, allgathers 0.00, topo 0.07, graphs 0.00, connections 0.01, rest 0.00)
+38af56512508:13554:13562 [0] NCCL INFO CC Off, workFifoBytes 1048576
+38af56512508:13554:13563 [1] NCCL INFO ncclCommInitRankConfig comm 0x5d3e41041c90 rank 1 nranks 4 cudaDev 1 nvmlDev 1 busId 22000 commId 0xb218280076c61813 - Init COMPLETE
+38af56512508:13554:13563 [1] NCCL INFO Init timings - ncclCommInitRankConfig: rank 1 nranks 4 total 0.73 (kernels 0.58, alloc 0.06, bootstrap 0.01, allgathers 0.02, topo 0.06, graphs 0.00, connections 0.01, rest 0.00)
+38af56512508:13554:13562 [0] NCCL INFO ncclCommInitRankConfig comm 0x5d3e40f19310 rank 0 nranks 4 cudaDev 0 nvmlDev 0 busId 1000 commId 0xb218280076c61813 - Init COMPLETE
+38af56512508:13554:13562 [0] NCCL INFO Init timings - ncclCommInitRankConfig: rank 0 nranks 4 total 0.73 (kernels 0.58, alloc 0.06, bootstrap 0.01, allgathers 0.02, topo 0.06, graphs 0.00, connections 0.01, rest 0.00)
+#
+#                                                              out-of-place                       in-place          
+#       size         count      type   redop    root     time   algbw   busbw  #wrong     time   algbw   busbw  #wrong 
+#        (B)    (elements)                               (us)  (GB/s)  (GB/s)             (us)  (GB/s)  (GB/s)         
+38af56512508:13554:13579 [0] NCCL INFO [Proxy Progress] Device 3 CPU core 48
+38af56512508:13554:13580 [0] NCCL INFO [Proxy Progress] Device 0 CPU core 47
+38af56512508:13554:13578 [0] NCCL INFO Channel 00/0 : 3[3] -> 0[0] [receive] via NET/Socket/0
+38af56512508:13554:13575 [3] NCCL INFO Channel 00/0 : 2[2] -> 3[3] [receive] via NET/Socket/0
+38af56512508:13554:13575 [3] NCCL INFO Channel 01/0 : 2[2] -> 3[3] [receive] via NET/Socket/0
+38af56512508:13554:13578 [0] NCCL INFO Channel 01/0 : 3[3] -> 0[0] [receive] via NET/Socket/0
+38af56512508:13554:13581 [0] NCCL INFO [Proxy Progress] Device 2 CPU core 13
+38af56512508:13554:13575 [3] NCCL INFO Channel 00/0 : 3[3] -> 0[0] [send] via NET/Socket/0
+38af56512508:13554:13578 [0] NCCL INFO Channel 00/0 : 0[0] -> 1[1] [send] via NET/Socket/0
+38af56512508:13554:13575 [3] NCCL INFO Channel 01/0 : 3[3] -> 0[0] [send] via NET/Socket/0
+38af56512508:13554:13582 [0] NCCL INFO [Proxy Progress] Device 1 CPU core 21
+38af56512508:13554:13578 [0] NCCL INFO Channel 01/0 : 0[0] -> 1[1] [send] via NET/Socket/0
+38af56512508:13554:13576 [2] NCCL INFO Channel 00/0 : 1[1] -> 2[2] [receive] via NET/Socket/0
+38af56512508:13554:13577 [1] NCCL INFO Channel 00/0 : 0[0] -> 1[1] [receive] via NET/Socket/0
+38af56512508:13554:13576 [2] NCCL INFO Channel 01/0 : 1[1] -> 2[2] [receive] via NET/Socket/0
+38af56512508:13554:13577 [1] NCCL INFO Channel 01/0 : 0[0] -> 1[1] [receive] via NET/Socket/0
+38af56512508:13554:13576 [2] NCCL INFO Channel 00/0 : 2[2] -> 3[3] [send] via NET/Socket/0
+38af56512508:13554:13577 [1] NCCL INFO Channel 00/0 : 1[1] -> 2[2] [send] via NET/Socket/0
+38af56512508:13554:13576 [2] NCCL INFO Channel 01/0 : 2[2] -> 3[3] [send] via NET/Socket/0
+38af56512508:13554:13577 [1] NCCL INFO Channel 01/0 : 1[1] -> 2[2] [send] via NET/Socket/0
+38af56512508:13554:13578 [0] NCCL INFO Connected all rings, use ring PXN 0 GDR 0
+38af56512508:13554:13577 [1] NCCL INFO Connected all rings, use ring PXN 0 GDR 0
+38af56512508:13554:13575 [3] NCCL INFO Connected all rings, use ring PXN 0 GDR 0
+38af56512508:13554:13576 [2] NCCL INFO Connected all rings, use ring PXN 0 GDR 0
+     8388608       2097152     float     sum      -1  9848.44    0.85    1.28       0  9824.35    0.85    1.28       0
+    16777216       4194304     float     sum      -1  18715.2    0.90    1.34       0  18294.3    0.92    1.38       0
+    33554432       8388608     float     sum      -1  37026.6    0.91    1.36       0  36510.0    0.92    1.38       0
+    67108864      16777216     float     sum      -1  72354.9    0.93    1.39       0  72313.8    0.93    1.39       0
+   134217728      33554432     float     sum      -1   145032    0.93    1.39       0   143117    0.94    1.41       0
+   268435456      67108864     float     sum      -1   286463    0.94    1.41       0   286413    0.94    1.41       0
+   536870912     134217728     float     sum      -1   572901    0.94    1.41       0   570765    0.94    1.41       0
+# Out of bounds values : 0 OK
+# Avg bus bandwidth    : 1.37306 
+#
+# Collective test concluded: all_reduce_perf
+#
+

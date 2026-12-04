@@ -1,0 +1,12 @@
+# nccl-tests version 2.19.7 nccl-headers=23201 nccl-library=23201
+# Collective test starting: all_reduce_perf
+# nThread 1 nGpus 2 minBytes 8388608 maxBytes 1073741824 step: 2(factor) warmup iters: 1 iters: 20 agg iters: 1 validation: 1 graph: 0
+#
+# Using devices
+#  Rank  0 Group  0 Pid  41020 on d78894b6904f device  0 [0000:51:00] NVIDIA A100-SXM4-80GB
+#  Rank  1 Group  0 Pid  41020 on d78894b6904f device  1 [0000:57:00] NVIDIA A100-SXM4-80GB
+d78894b6904f:41020:41020 [0] NCCL INFO NCCL version 2.32.1+cuda13.0
+d78894b6904f:41020:41027 [0] NCCL INFO cudaDriverVersion 12080
+d78894b6904f:41020:41027 [0] include/alloc.h:120 NCCL WARN Cuda failure 35 'CUDA driver version is insufficient for CUDA runtime version'
+d78894b6904f: Test NCCL failure common.cu:1305 'unhandled cuda error (run with NCCL_DEBUG=INFO for details) / '
+ .. d78894b6904f pid 41020: Test failure common.cu:1118

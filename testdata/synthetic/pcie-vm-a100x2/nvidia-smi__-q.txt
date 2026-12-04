@@ -1,0 +1,22 @@
+
+==============NVSMI LOG==============
+
+Driver Version                            : 580.178.04
+CUDA Version                              : 13.0
+
+Attached GPUs                             : 2
+GPU 00000000:07:00.0
+    Product Name                          : NVIDIA A100-SXM4-80GB
+    Fabric
+        State                             : N/A
+        Status                            : N/A
+        CliqueId                          : N/A
+        ClusterUUID                       : N/A
+        Health
+            Bandwidth                     : N/A
+
+GPU 00000000:08:00.0
+    Product Name                          : NVIDIA A100-SXM4-80GB
+    Fabric
+        State                             : N/A
+        Status                            : N/A

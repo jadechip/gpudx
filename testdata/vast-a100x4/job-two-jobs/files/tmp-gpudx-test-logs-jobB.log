@@ -1,0 +1,196 @@
+W1124 05:55:02.108000 6233 torch/distributed/run.py:982] 
+W1124 05:55:02.108000 6233 torch/distributed/run.py:982] *****************************************
+W1124 05:55:02.108000 6233 torch/distributed/run.py:982] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W1124 05:55:02.108000 6233 torch/distributed/run.py:982] *****************************************
+05:55:05 [rank 0] world=2 node=38af56512508 pod=38af56512508 gpu=GPU-340fe3aa-b6a5-2c4a-f4ed-f844cdbcf8c2 backend=nccl attempt=0 fault=none@rank1/step500
+05:55:05 [rank 1] world=2 node=38af56512508 pod=38af56512508 gpu=GPU-808df975-5fbc-99f8-d1fe-b72a9d08c85f backend=nccl attempt=0 fault=none@rank1/step500
+05:55:05 [rank 0] process group up (collective timeout 120s)
+05:55:05 [rank 1] process group up (collective timeout 120s)
+05:55:06 [rank 0] no checkpoint found, starting from step 0
+05:55:06 [rank 1] no checkpoint found, starting from step 0
+05:55:07 [rank 0] step 0 loss 0.43267 step_time 404 ms
+05:55:07 [rank 1] step 0 loss 0.43265 step_time 409 ms
+05:55:08 [rank 0] step 10 loss 0.43243 step_time 112 ms
+05:55:08 [rank 1] step 10 loss 0.43237 step_time 112 ms
+05:55:09 [rank 0] step 20 loss 0.43231 step_time 111 ms
+05:55:09 [rank 1] step 20 loss 0.43234 step_time 111 ms
+05:55:10 [rank 0] step 30 loss 0.43228 step_time 113 ms
+05:55:10 [rank 1] step 30 loss 0.43238 step_time 114 ms
+05:55:11 [rank 0] step 40 loss 0.43227 step_time 113 ms
+05:55:11 [rank 1] step 40 loss 0.43234 step_time 113 ms
+05:55:12 [rank 1] step 50 loss 0.43224 step_time 114 ms
+05:55:12 [rank 0] step 50 loss 0.43230 step_time 114 ms
+05:55:14 [rank 0] step 60 loss 0.43224 step_time 113 ms
+05:55:14 [rank 1] step 60 loss 0.43231 step_time 112 ms
+05:55:15 [rank 1] step 70 loss 0.43219 step_time 112 ms
+05:55:15 [rank 0] step 70 loss 0.43237 step_time 112 ms
+05:55:16 [rank 0] step 80 loss 0.43233 step_time 113 ms
+05:55:16 [rank 1] step 80 loss 0.43229 step_time 113 ms
+05:55:17 [rank 0] step 90 loss 0.43202 step_time 113 ms
+05:55:17 [rank 1] step 90 loss 0.43200 step_time 113 ms
+05:55:18 [rank 0] step 100 loss 0.43178 step_time 113 ms
+05:55:18 [rank 1] step 100 loss 0.43177 step_time 114 ms
+05:55:19 [rank 0] step 110 loss 0.43113 step_time 113 ms
+05:55:19 [rank 1] step 110 loss 0.43095 step_time 113 ms
+05:55:20 [rank 0] step 120 loss 0.42987 step_time 114 ms
+05:55:20 [rank 1] step 120 loss 0.42987 step_time 114 ms
+05:55:22 [rank 0] step 130 loss 0.42847 step_time 112 ms
+05:55:22 [rank 1] step 130 loss 0.42840 step_time 113 ms
+05:55:23 [rank 0] step 140 loss 0.42750 step_time 113 ms
+05:55:23 [rank 1] step 140 loss 0.42747 step_time 113 ms
+05:55:24 [rank 0] step 150 loss 0.42637 step_time 113 ms
+05:55:24 [rank 1] step 150 loss 0.42644 step_time 113 ms
+05:55:25 [rank 0] step 160 loss 0.42528 step_time 113 ms
+05:55:25 [rank 1] step 160 loss 0.42536 step_time 113 ms
+05:55:26 [rank 0] step 170 loss 0.42514 step_time 113 ms
+05:55:26 [rank 1] step 170 loss 0.42515 step_time 114 ms
+05:55:27 [rank 0] step 180 loss 0.42332 step_time 113 ms
+05:55:27 [rank 1] step 180 loss 0.42325 step_time 113 ms
+05:55:28 [rank 0] step 190 loss 0.42207 step_time 113 ms
+05:55:28 [rank 1] step 190 loss 0.42218 step_time 113 ms
+05:55:29 [rank 0] step 200 loss 0.42133 step_time 113 ms
+05:55:29 [rank 1] step 200 loss 0.42119 step_time 113 ms
+05:55:31 [rank 0] step 210 loss 0.42033 step_time 113 ms
+05:55:31 [rank 1] step 210 loss 0.42019 step_time 114 ms
+05:55:32 [rank 0] step 220 loss 0.41905 step_time 113 ms
+05:55:32 [rank 1] step 220 loss 0.41897 step_time 114 ms
+05:55:33 [rank 0] step 230 loss 0.41837 step_time 113 ms
+05:55:33 [rank 1] step 230 loss 0.41842 step_time 113 ms
+05:55:34 [rank 1] step 240 loss 0.41723 step_time 113 ms05:55:34 [rank 0] step 240 loss 0.41717 step_time 113 ms
+
+05:55:35 [rank 0] step 250 loss 0.41654 step_time 114 ms
+05:55:35 [rank 1] step 250 loss 0.41651 step_time 114 ms
+05:55:36 [rank 0] step 260 loss 0.41741 step_time 113 ms
+05:55:36 [rank 1] step 260 loss 0.41754 step_time 113 ms
+05:55:37 [rank 0] step 270 loss 0.41484 step_time 114 ms
+05:55:37 [rank 1] step 270 loss 0.41486 step_time 114 ms
+05:55:39 [rank 0] step 280 loss 0.41402 step_time 114 ms05:55:39 [rank 1] step 280 loss 0.41408 step_time 114 ms
+
+05:55:40 [rank 0] step 290 loss 0.41285 step_time 114 ms
+05:55:40 [rank 1] step 290 loss 0.41285 step_time 114 ms
+05:55:41 [rank 0] step 300 loss 0.41347 step_time 114 ms
+05:55:41 [rank 1] step 300 loss 0.41345 step_time 114 ms
+05:55:42 [rank 0] step 310 loss 0.41285 step_time 113 ms
+05:55:42 [rank 1] step 310 loss 0.41271 step_time 113 ms
+05:55:43 [rank 0] step 320 loss 0.41136 step_time 114 ms
+05:55:43 [rank 1] step 320 loss 0.41146 step_time 114 ms
+05:55:44 [rank 1] step 330 loss 0.41202 step_time 114 ms
+05:55:44 [rank 0] step 330 loss 0.41194 step_time 114 ms
+05:55:45 [rank 0] step 340 loss 0.40999 step_time 114 ms05:55:45 [rank 1] step 340 loss 0.40993 step_time 114 ms
+
+05:55:46 [rank 0] step 350 loss 0.41133 step_time 113 ms
+05:55:46 [rank 1] step 350 loss 0.41122 step_time 113 ms
+05:55:48 [rank 0] step 360 loss 0.40837 step_time 113 ms
+05:55:48 [rank 1] step 360 loss 0.40827 step_time 113 ms
+05:55:49 [rank 0] step 370 loss 0.40915 step_time 114 ms
+05:55:49 [rank 1] step 370 loss 0.40916 step_time 114 ms
+05:55:50 [rank 0] step 380 loss 0.40776 step_time 114 ms
+05:55:50 [rank 1] step 380 loss 0.40760 step_time 114 ms
+05:55:51 [rank 0] step 390 loss 0.40666 step_time 114 ms
+05:55:51 [rank 1] step 390 loss 0.40676 step_time 114 ms
+05:55:52 [rank 0] step 400 loss 0.40572 step_time 114 ms
+05:55:52 [rank 1] step 400 loss 0.40577 step_time 114 ms
+05:55:53 [rank 0] step 410 loss 0.40749 step_time 114 ms
+05:55:53 [rank 1] step 410 loss 0.40736 step_time 114 ms
+05:55:54 [rank 0] step 420 loss 0.40485 step_time 114 ms
+05:55:54 [rank 1] step 420 loss 0.40499 step_time 114 ms
+05:55:56 [rank 0] step 430 loss 0.40597 step_time 114 ms
+05:55:56 [rank 1] step 430 loss 0.40605 step_time 114 ms
+05:55:57 [rank 0] step 440 loss 0.40397 step_time 114 ms
+05:55:57 [rank 1] step 440 loss 0.40405 step_time 114 ms
+05:55:58 [rank 0] step 450 loss 0.40812 step_time 113 ms
+05:55:58 [rank 1] step 450 loss 0.40819 step_time 113 ms
+05:55:59 [rank 0] step 460 loss 0.40333 step_time 114 ms
+05:55:59 [rank 1] step 460 loss 0.40339 step_time 114 ms
+05:56:00 [rank 0] step 470 loss 0.40439 step_time 114 ms
+05:56:00 [rank 1] step 470 loss 0.40438 step_time 114 ms
+05:56:01 [rank 0] step 480 loss 0.40185 step_time 114 ms
+05:56:01 [rank 1] step 480 loss 0.40191 step_time 114 ms
+05:56:02 [rank 0] step 490 loss 0.40431 step_time 114 ms
+05:56:02 [rank 1] step 490 loss 0.40436 step_time 114 ms
+05:56:04 [rank 0] step 500 loss 0.40299 step_time 111 ms05:56:04 [rank 1] step 500 loss 0.40291 step_time 124 ms
+
+05:56:05 [rank 0] step 510 loss 0.40072 step_time 113 ms
+05:56:05 [rank 1] step 510 loss 0.40066 step_time 113 ms
+05:56:06 [rank 0] step 520 loss 0.40122 step_time 114 ms
+05:56:06 [rank 1] step 520 loss 0.40119 step_time 114 ms
+05:56:07 [rank 0] step 530 loss 0.39904 step_time 114 ms
+05:56:07 [rank 1] step 530 loss 0.39911 step_time 114 ms
+05:56:08 [rank 0] step 540 loss 0.40000 step_time 114 ms
+05:56:08 [rank 1] step 540 loss 0.40001 step_time 114 ms
+05:56:09 [rank 0] step 550 loss 0.39830 step_time 114 ms
+05:56:09 [rank 1] step 550 loss 0.39834 step_time 114 ms
+05:56:10 [rank 0] step 560 loss 0.40043 step_time 114 ms
+05:56:10 [rank 1] step 560 loss 0.40028 step_time 114 ms
+05:56:12 [rank 0] step 570 loss 0.39843 step_time 114 ms
+05:56:12 [rank 1] step 570 loss 0.39851 step_time 114 ms
+05:56:13 [rank 0] step 580 loss 0.39943 step_time 114 ms
+05:56:13 [rank 1] step 580 loss 0.39938 step_time 114 ms
+05:56:14 [rank 0] step 590 loss 0.39847 step_time 114 ms
+05:56:14 [rank 1] step 590 loss 0.39855 step_time 114 ms
+05:56:15 [rank 0] step 600 loss 0.39632 step_time 114 ms
+05:56:15 [rank 1] step 600 loss 0.39633 step_time 114 ms
+05:56:16 [rank 0] step 610 loss 0.39649 step_time 114 ms05:56:16 [rank 1] step 610 loss 0.39654 step_time 114 ms
+
+05:56:17 [rank 0] step 620 loss 0.39521 step_time 113 ms
+05:56:17 [rank 1] step 620 loss 0.39523 step_time 113 ms
+05:56:18 [rank 0] step 630 loss 0.39588 step_time 114 ms
+05:56:18 [rank 1] step 630 loss 0.39585 step_time 114 ms
+05:56:20 [rank 0] step 640 loss 0.39566 step_time 114 ms
+05:56:20 [rank 1] step 640 loss 0.39563 step_time 114 ms
+05:56:21 [rank 0] step 650 loss 0.39522 step_time 114 ms
+05:56:21 [rank 1] step 650 loss 0.39513 step_time 114 ms
+05:56:22 [rank 0] step 660 loss 0.39628 step_time 114 ms
+05:56:22 [rank 1] step 660 loss 0.39628 step_time 114 ms
+05:56:23 [rank 0] step 670 loss 0.39390 step_time 114 ms05:56:23 [rank 1] step 670 loss 0.39388 step_time 114 ms
+
+05:56:24 [rank 0] step 680 loss 0.39425 step_time 113 ms
+05:56:24 [rank 1] step 680 loss 0.39447 step_time 113 ms
+05:56:25 [rank 0] step 690 loss 0.39344 step_time 114 ms
+05:56:25 [rank 1] step 690 loss 0.39346 step_time 114 ms
+05:56:26 [rank 0] step 700 loss 0.39487 step_time 115 ms
+05:56:26 [rank 1] step 700 loss 0.39483 step_time 115 ms
+05:56:28 [rank 0] step 710 loss 0.39517 step_time 114 ms
+05:56:28 [rank 1] step 710 loss 0.39509 step_time 114 ms
+05:56:29 [rank 0] step 720 loss 0.39207 step_time 114 ms
+05:56:29 [rank 1] step 720 loss 0.39223 step_time 114 ms
+05:56:30 [rank 0] step 730 loss 0.39511 step_time 114 ms
+05:56:30 [rank 1] step 730 loss 0.39515 step_time 114 ms
+05:56:31 [rank 0] step 740 loss 0.39164 step_time 115 ms
+05:56:31 [rank 1] step 740 loss 0.39168 step_time 115 ms
+05:56:32 [rank 0] step 750 loss 0.39375 step_time 114 ms
+05:56:32 [rank 1] step 750 loss 0.39384 step_time 114 ms
+05:56:33 [rank 0] step 760 loss 0.39249 step_time 114 ms05:56:33 [rank 1] step 760 loss 0.39237 step_time 114 ms
+
+05:56:34 [rank 1] step 770 loss 0.39030 step_time 114 ms05:56:34 [rank 0] step 770 loss 0.39019 step_time 114 ms
+
+05:56:36 [rank 0] step 780 loss 0.39421 step_time 114 ms05:56:36 [rank 1] step 780 loss 0.39428 step_time 114 ms
+
+05:56:37 [rank 0] step 790 loss 0.39015 step_time 114 ms
+05:56:37 [rank 1] step 790 loss 0.39000 step_time 114 ms
+05:56:38 [rank 0] step 800 loss 0.38886 step_time 114 ms
+05:56:38 [rank 1] step 800 loss 0.38896 step_time 114 ms
+05:56:39 [rank 0] step 810 loss 0.39383 step_time 114 ms
+05:56:39 [rank 1] step 810 loss 0.39369 step_time 114 ms
+05:56:40 [rank 0] step 820 loss 0.38984 step_time 114 ms
+05:56:40 [rank 1] step 820 loss 0.38979 step_time 114 ms
+05:56:41 [rank 1] step 830 loss 0.38882 step_time 114 ms
+05:56:41 [rank 0] step 830 loss 0.38885 step_time 114 ms
+05:56:42 [rank 0] step 840 loss 0.39124 step_time 114 ms
+05:56:42 [rank 1] step 840 loss 0.39126 step_time 115 ms
+05:56:44 [rank 0] step 850 loss 0.38819 step_time 114 ms05:56:44 [rank 1] step 850 loss 0.38823 step_time 114 ms
+
+05:56:45 [rank 0] step 860 loss 0.39885 step_time 114 ms
+05:56:45 [rank 1] step 860 loss 0.39889 step_time 114 ms
+05:56:46 [rank 0] step 870 loss 0.39072 step_time 113 ms
+05:56:46 [rank 1] step 870 loss 0.39069 step_time 113 ms
+05:56:47 [rank 0] step 880 loss 0.38713 step_time 115 ms
+05:56:47 [rank 1] step 880 loss 0.38706 step_time 115 ms
+05:56:48 [rank 0] step 890 loss 0.39567 step_time 114 ms
+05:56:48 [rank 1] step 890 loss 0.39559 step_time 114 ms
+05:56:49 [rank 0] step 900 loss 0.38773 step_time 114 ms
+05:56:49 [rank 1] step 900 loss 0.38768 step_time 114 ms
+05:56:50 [rank 0] step 910 loss 0.38604 step_time 115 ms
+05:56:50 [rank 1] step 910 loss 0.38624 step_time 115 ms
+05:56:52 [rank 0] step 920 loss 0.38600 step_time 114 ms
+05:56:52 [rank 1] step 920 loss 0.38589 step_time 114 ms

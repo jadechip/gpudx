@@ -1,0 +1,3 @@
+exit=1
+dpkg-query: no packages found matching datacenter-gpu-manager-4-proprietary
+dpkg-query: no packages found matching datacenter-gpu-manager-4-proprietary-cuda13

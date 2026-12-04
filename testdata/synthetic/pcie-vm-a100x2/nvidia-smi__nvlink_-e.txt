@@ -1,0 +1,4 @@
+GPU 0: NVIDIA A100-SXM4-80GB (UUID: GPU-bf8b2e46-ec16-1488-cc4e-37858fbf2ca5)
+NVML: Unable to retrieve Nvlink information as all links are inActive
+GPU 1: NVIDIA A100-SXM4-80GB (UUID: GPU-6161e0f3-67ae-555b-f069-dbe4b0f787e2)
+NVML: Unable to retrieve Nvlink information as all links are inActive

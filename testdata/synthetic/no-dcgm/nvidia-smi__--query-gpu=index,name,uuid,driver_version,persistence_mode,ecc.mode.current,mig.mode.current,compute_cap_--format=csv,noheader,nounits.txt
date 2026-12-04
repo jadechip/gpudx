@@ -1,0 +1,2 @@
+0, NVIDIA L40S, GPU-5e5e5e5e-aaaa-4aaa-8aaa-aaaaaaaaaaaa, 570.86.15, Disabled, Enabled, [N/A], 8.9
+1, NVIDIA L40S, GPU-6f6f6f6f-bbbb-4bbb-8bbb-bbbbbbbbbbbb, 570.86.15, Disabled, Enabled, [N/A], 8.9

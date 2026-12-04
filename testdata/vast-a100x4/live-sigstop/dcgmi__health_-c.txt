@@ -1,0 +1,134 @@
++---------------------------+----------------------------------------------------------+
+| Health Monitor Report                                                                |
++===========================+==========================================================+
+| Overall Health            | Failure                                                  |
+| GPU                       |                                                          |
+| -> 0                      | Failure                                                  |
+|    -> Errors              |                                                          |
+|       -> NVLINK system    | Failure                                                  |
+|                           | GPU 0's NvLink link 0 is currently down Check DCGM and   |
+|                           | system logs for errors. Reset GPU. Restart DCGM.         |
+|                           | Rerun diagnostics., GPU 0's NvLink link 1 is             |
+|                           | currently down Check DCGM and system logs for errors.    |
+|                           | Reset GPU. Restart DCGM. Rerun diagnostics., GPU 0's     |
+|                           | NvLink link 2 is currently down Check DCGM and system    |
+|                           | logs for errors. Reset GPU. Restart DCGM. Rerun          |
+|                           | diagnostics., GPU 0's NvLink link 3 is currently down    |
+|                           | Check DCGM and system logs for errors. Reset GPU.        |
+|                           | Restart DCGM. Rerun diagnostics., GPU 0's NvLink link    |
+|                           | 4 is currently down Check DCGM and system logs for       |
+|                           | errors. Reset GPU. Restart DCGM. Rerun diagnostics.,     |
+|                           | GPU 0's NvLink link 5 is currently down Check DCGM       |
+|                           | and system logs for errors. Reset GPU. Restart DCGM.     |
+|                           | Rerun diagnostics., GPU 0's NvLink link 6 is             |
+|                           | currently down Check DCGM and system logs for errors.    |
+|                           | Reset GPU. Restart DCGM. Rerun diagnostics., GPU 0's     |
+|                           | NvLink link 7 is currently down Check DCGM and system    |
+|                           | logs for errors. Reset GPU. Restart DCGM. Rerun          |
+|                           | diagnostics., GPU 0's NvLink link 8 is currently down    |
+|                           | Check DCGM and system logs for errors. Reset GPU.        |
+|                           | Restart DCGM. Rerun diagnostics., GPU 0's NvLink link    |
+|                           | 9 is currently down Check DCGM and system logs for       |
+|                           | errors. Reset GPU. Restart DCGM. Rerun diagnostics.,     |
+|                           | GPU 0's NvLink link 10 is currently down Check DCGM      |
+|                           | and system logs for errors. Reset GPU. Restart DCGM.     |
+|                           | Rerun diagnostics., GPU 0's NvLink link 11 is            |
+|                           | currently down Check DCGM and system logs for errors.    |
+|                           | Reset GPU. Restart DCGM. Rerun diagnostics.              |
+| -> 1                      | Failure                                                  |
+|    -> Errors              |                                                          |
+|       -> NVLINK system    | Failure                                                  |
+|                           | GPU 1's NvLink link 0 is currently down Check DCGM and   |
+|                           | system logs for errors. Reset GPU. Restart DCGM.         |
+|                           | Rerun diagnostics., GPU 1's NvLink link 1 is             |
+|                           | currently down Check DCGM and system logs for errors.    |
+|                           | Reset GPU. Restart DCGM. Rerun diagnostics., GPU 1's     |
+|                           | NvLink link 2 is currently down Check DCGM and system    |
+|                           | logs for errors. Reset GPU. Restart DCGM. Rerun          |
+|                           | diagnostics., GPU 1's NvLink link 3 is currently down    |
+|                           | Check DCGM and system logs for errors. Reset GPU.        |
+|                           | Restart DCGM. Rerun diagnostics., GPU 1's NvLink link    |
+|                           | 4 is currently down Check DCGM and system logs for       |
+|                           | errors. Reset GPU. Restart DCGM. Rerun diagnostics.,     |
+|                           | GPU 1's NvLink link 5 is currently down Check DCGM       |
+|                           | and system logs for errors. Reset GPU. Restart DCGM.     |
+|                           | Rerun diagnostics., GPU 1's NvLink link 6 is             |
+|                           | currently down Check DCGM and system logs for errors.    |
+|                           | Reset GPU. Restart DCGM. Rerun diagnostics., GPU 1's     |
+|                           | NvLink link 7 is currently down Check DCGM and system    |
+|                           | logs for errors. Reset GPU. Restart DCGM. Rerun          |
+|                           | diagnostics., GPU 1's NvLink link 8 is currently down    |
+|                           | Check DCGM and system logs for errors. Reset GPU.        |
+|                           | Restart DCGM. Rerun diagnostics., GPU 1's NvLink link    |
+|                           | 9 is currently down Check DCGM and system logs for       |
+|                           | errors. Reset GPU. Restart DCGM. Rerun diagnostics.,     |
+|                           | GPU 1's NvLink link 10 is currently down Check DCGM      |
+|                           | and system logs for errors. Reset GPU. Restart DCGM.     |
+|                           | Rerun diagnostics., GPU 1's NvLink link 11 is            |
+|                           | currently down Check DCGM and system logs for errors.    |
+|                           | Reset GPU. Restart DCGM. Rerun diagnostics.              |
+| -> 2                      | Failure                                                  |
+|    -> Errors              |                                                          |
+|       -> NVLINK system    | Failure                                                  |
+|                           | GPU 2's NvLink link 0 is currently down Check DCGM and   |
+|                           | system logs for errors. Reset GPU. Restart DCGM.         |
+|                           | Rerun diagnostics., GPU 2's NvLink link 1 is             |
+|                           | currently down Check DCGM and system logs for errors.    |
+|                           | Reset GPU. Restart DCGM. Rerun diagnostics., GPU 2's     |
+|                           | NvLink link 2 is currently down Check DCGM and system    |
+|                           | logs for errors. Reset GPU. Restart DCGM. Rerun          |
+|                           | diagnostics., GPU 2's NvLink link 3 is currently down    |
+|                           | Check DCGM and system logs for errors. Reset GPU.        |
+|                           | Restart DCGM. Rerun diagnostics., GPU 2's NvLink link    |
+|                           | 4 is currently down Check DCGM and system logs for       |
+|                           | errors. Reset GPU. Restart DCGM. Rerun diagnostics.,     |
+|                           | GPU 2's NvLink link 5 is currently down Check DCGM       |
+|                           | and system logs for errors. Reset GPU. Restart DCGM.     |
+|                           | Rerun diagnostics., GPU 2's NvLink link 6 is             |
+|                           | currently down Check DCGM and system logs for errors.    |
+|                           | Reset GPU. Restart DCGM. Rerun diagnostics., GPU 2's     |
+|                           | NvLink link 7 is currently down Check DCGM and system    |
+|                           | logs for errors. Reset GPU. Restart DCGM. Rerun          |
+|                           | diagnostics., GPU 2's NvLink link 8 is currently down    |
+|                           | Check DCGM and system logs for errors. Reset GPU.        |
+|                           | Restart DCGM. Rerun diagnostics., GPU 2's NvLink link    |
+|                           | 9 is currently down Check DCGM and system logs for       |
+|                           | errors. Reset GPU. Restart DCGM. Rerun diagnostics.,     |
+|                           | GPU 2's NvLink link 10 is currently down Check DCGM      |
+|                           | and system logs for errors. Reset GPU. Restart DCGM.     |
+|                           | Rerun diagnostics., GPU 2's NvLink link 11 is            |
+|                           | currently down Check DCGM and system logs for errors.    |
+|                           | Reset GPU. Restart DCGM. Rerun diagnostics.              |
+| -> 3                      | Failure                                                  |
+|    -> Errors              |                                                          |
+|       -> NVLINK system    | Failure                                                  |
+|                           | GPU 3's NvLink link 0 is currently down Check DCGM and   |
+|                           | system logs for errors. Reset GPU. Restart DCGM.         |
+|                           | Rerun diagnostics., GPU 3's NvLink link 1 is             |
+|                           | currently down Check DCGM and system logs for errors.    |
+|                           | Reset GPU. Restart DCGM. Rerun diagnostics., GPU 3's     |
+|                           | NvLink link 2 is currently down Check DCGM and system    |
+|                           | logs for errors. Reset GPU. Restart DCGM. Rerun          |
+|                           | diagnostics., GPU 3's NvLink link 3 is currently down    |
+|                           | Check DCGM and system logs for errors. Reset GPU.        |
+|                           | Restart DCGM. Rerun diagnostics., GPU 3's NvLink link    |
+|                           | 4 is currently down Check DCGM and system logs for       |
+|                           | errors. Reset GPU. Restart DCGM. Rerun diagnostics.,     |
+|                           | GPU 3's NvLink link 5 is currently down Check DCGM       |
+|                           | and system logs for errors. Reset GPU. Restart DCGM.     |
+|                           | Rerun diagnostics., GPU 3's NvLink link 6 is             |
+|                           | currently down Check DCGM and system logs for errors.    |
+|                           | Reset GPU. Restart DCGM. Rerun diagnostics., GPU 3's     |
+|                           | NvLink link 7 is currently down Check DCGM and system    |
+|                           | logs for errors. Reset GPU. Restart DCGM. Rerun          |
+|                           | diagnostics., GPU 3's NvLink link 8 is currently down    |
+|                           | Check DCGM and system logs for errors. Reset GPU.        |
+|                           | Restart DCGM. Rerun diagnostics., GPU 3's NvLink link    |
+|                           | 9 is currently down Check DCGM and system logs for       |
+|                           | errors. Reset GPU. Restart DCGM. Rerun diagnostics.,     |
+|                           | GPU 3's NvLink link 10 is currently down Check DCGM      |
+|                           | and system logs for errors. Reset GPU. Restart DCGM.     |
+|                           | Rerun diagnostics., GPU 3's NvLink link 11 is            |
+|                           | currently down Check DCGM and system logs for errors.    |
+|                           | Reset GPU. Restart DCGM. Rerun diagnostics.              |
++---------------------------+----------------------------------------------------------+

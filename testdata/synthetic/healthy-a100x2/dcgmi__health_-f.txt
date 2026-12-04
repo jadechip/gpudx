@@ -1,0 +1,15 @@
+Health monitor systems report
++-----------------+--------------------------------------------------------------------+
+| PCIe            | On                                                                 |
+| NVLINK          | On                                                                 |
+| Memory          | On                                                                 |
+| SM              | Off                                                                |
+| InfoROM         | On                                                                 |
+| Thermal         | On                                                                 |
+| Power           | On                                                                 |
+| Driver          | On                                                                 |
+| NvSwitch NF     | On                                                                 |
+| NvSwitch F      | On                                                                 |
+| ConnectX        | On                                                                 |
+| IMEX            | On                                                                 |
++-----------------+--------------------------------------------------------------------+

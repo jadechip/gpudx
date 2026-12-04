@@ -1,0 +1,10 @@
+status 200
+trainer_phase{rank="1",phase="init"} 1
+trainer_phase{rank="1",phase="resume"} 0
+trainer_phase{rank="1",phase="data"} 0
+trainer_phase{rank="1",phase="forward"} 0
+trainer_phase{rank="1",phase="backward_allreduce"} 0
+trainer_phase{rank="1",phase="optimizer"} 0
+trainer_phase{rank="1",phase="checkpoint"} 0
+trainer_phase{rank="1",phase="done"} 0
+trainer_info{rank="1",attempt="1",node="38af56512508",pod="38af56512508",gpu_uuid="GPU-eea9343d-8510-ccab-7430-b8b2790e46f5",fault_mode="crash",fault_rank="1",fault_step="200",amp="0",backend="nccl"} 1

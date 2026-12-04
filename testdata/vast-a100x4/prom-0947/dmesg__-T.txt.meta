@@ -1,0 +1,2 @@
+exit=1
+dmesg: read kernel buffer failed: Operation not permitted

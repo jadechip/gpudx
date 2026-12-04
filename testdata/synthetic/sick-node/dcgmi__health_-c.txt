@@ -1,0 +1,16 @@
++---------------------------+----------------------------------------------------------+
+| Health Monitor Report                                                                |
++===========================+==========================================================+
+| Overall Health            | Failure                                                  |
+| GPU                       |                                                          |
+| -> 0                      | Failure                                                  |
+|    -> Errors              |                                                          |
+|       -> Memory system    | Failure                                                  |
+|                           | A volatile double-bit ECC error has occurred on GPU 0.   |
+|                           | Drain the GPU and reset it or reboot the node.           |
+| -> 3                      | Warning                                                  |
+|    -> Errors              |                                                          |
+|       -> NVLink system    | Warning                                                  |
+|                           | GPU 3's NvLink link 3 is currently down. Check DCGM and  |
+|                           | system logs for errors. Reset GPU. Restart DCGM.         |
++---------------------------+----------------------------------------------------------+

@@ -1,0 +1,8 @@
+GPU 0: NVIDIA A100-PCIE-40GB (UUID: GPU-fd7d192a-6ac3-ae3c-0105-6d66ffafd645)
+NVML: Unable to retrieve Nvlink information as all links are inActive
+GPU 1: NVIDIA A100-PCIE-40GB (UUID: GPU-eea9343d-8510-ccab-7430-b8b2790e46f5)
+NVML: Unable to retrieve Nvlink information as all links are inActive
+GPU 2: NVIDIA A100-PCIE-40GB (UUID: GPU-340fe3aa-b6a5-2c4a-f4ed-f844cdbcf8c2)
+NVML: Unable to retrieve Nvlink information as all links are inActive
+GPU 3: NVIDIA A100-PCIE-40GB (UUID: GPU-808df975-5fbc-99f8-d1fe-b72a9d08c85f)
+NVML: Unable to retrieve Nvlink information as all links are inActive

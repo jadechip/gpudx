@@ -1,0 +1,984 @@
+W1120 10:20:43.307000 11499 torch/distributed/run.py:982] 
+W1120 10:20:43.307000 11499 torch/distributed/run.py:982] *****************************************
+W1120 10:20:43.307000 11499 torch/distributed/run.py:982] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W1120 10:20:43.307000 11499 torch/distributed/run.py:982] *****************************************
+10:20:46 [rank 1] world=4 node=38af56512508 pod=38af56512508 gpu=GPU-eea9343d-8510-ccab-7430-b8b2790e46f5 backend=nccl attempt=0
+10:20:46 [rank 2] world=4 node=38af56512508 pod=38af56512508 gpu=GPU-340fe3aa-b6a5-2c4a-f4ed-f844cdbcf8c2 backend=nccl attempt=0
+10:20:46 [rank 3] world=4 node=38af56512508 pod=38af56512508 gpu=GPU-808df975-5fbc-99f8-d1fe-b72a9d08c85f backend=nccl attempt=0
+10:20:46 [rank 0] world=4 node=38af56512508 pod=38af56512508 gpu=GPU-fd7d192a-6ac3-ae3c-0105-6d66ffafd645 backend=nccl attempt=0
+38af56512508:11568:11568 [0] NCCL INFO ncclOsDlopen(libnccl-env.so) failed: libnccl-env.so: cannot open shared object file: No such file or directory
+38af56512508:11568:11568 [0] NCCL INFO ENV/Plugin: Could not find: libnccl-env.so
+38af56512508:11568:11568 [0] NCCL INFO cudaDriverVersion 13020
+38af56512508:11568:11568 [0] NCCL INFO NCCL version 2.30.7+cuda13.3
+38af56512508:11568:11568 [0] NCCL INFO NCCL git version HEAD a5187fa2e
+38af56512508:11570:11570 [2] NCCL INFO ncclOsDlopen(libnccl-env.so) failed: libnccl-env.so: cannot open shared object file: No such file or directory
+38af56512508:11570:11570 [2] NCCL INFO ENV/Plugin: Could not find: libnccl-env.so
+38af56512508:11570:11570 [2] NCCL INFO cudaDriverVersion 13020
+38af56512508:11569:11569 [1] NCCL INFO ncclOsDlopen(libnccl-env.so) failed: libnccl-env.so: cannot open shared object file: No such file or directory
+38af56512508:11569:11569 [1] NCCL INFO ENV/Plugin: Could not find: libnccl-env.so
+38af56512508:11569:11569 [1] NCCL INFO cudaDriverVersion 13020
+38af56512508:11571:11571 [3] NCCL INFO ncclOsDlopen(libnccl-env.so) failed: libnccl-env.so: cannot open shared object file: No such file or directory
+38af56512508:11571:11571 [3] NCCL INFO ENV/Plugin: Could not find: libnccl-env.so
+38af56512508:11571:11571 [3] NCCL INFO cudaDriverVersion 13020
+38af56512508:11570:11570 [2] NCCL INFO NCCL version 2.30.7+cuda13.3
+38af56512508:11570:11570 [2] NCCL INFO NCCL git version HEAD a5187fa2e
+38af56512508:11571:11571 [3] NCCL INFO NCCL version 2.30.7+cuda13.3
+38af56512508:11569:11569 [1] NCCL INFO NCCL version 2.30.7+cuda13.3
+38af56512508:11569:11569 [1] NCCL INFO NCCL git version HEAD a5187fa2e
+38af56512508:11571:11571 [3] NCCL INFO NCCL git version HEAD a5187fa2e
+38af56512508:11568:11568 [0] NCCL INFO ncclOsDlopen(libnccl-net.so) failed: libnccl-net.so: cannot open shared object file: No such file or directory
+38af56512508:11568:11568 [0] NCCL INFO NET/Plugin: Could not find: libnccl-net.so
+38af56512508:11568:11568 [0] NCCL INFO Count not open libibverbs.so
+38af56512508:11570:11570 [2] NCCL INFO ncclOsDlopen(libnccl-net.so) failed: libnccl-net.so: cannot open shared object file: No such file or directory
+38af56512508:11570:11570 [2] NCCL INFO NET/Plugin: Could not find: libnccl-net.so
+38af56512508:11570:11570 [2] NCCL INFO Count not open libibverbs.so
+38af56512508:11568:11568 [0] NCCL INFO dlvsym failed on mlx5dv_get_data_direct_sysfs_path - /lib/x86_64-linux-gnu/libmlx5.so.1: undefined symbol: mlx5dv_get_data_direct_sysfs_path, version MLX5_1.25 version MLX5_1.25
+38af56512508:11568:11568 [0] NCCL INFO dlvsym failed on mlx5dv_reg_dmabuf_mr - /lib/x86_64-linux-gnu/libmlx5.so.1: undefined symbol: mlx5dv_reg_dmabuf_mr, version MLX5_1.25 version MLX5_1.25
+38af56512508:11570:11570 [2] NCCL INFO dlvsym failed on mlx5dv_get_data_direct_sysfs_path - /lib/x86_64-linux-gnu/libmlx5.so.1: undefined symbol: mlx5dv_get_data_direct_sysfs_path, version MLX5_1.25 version MLX5_1.25
+38af56512508:11570:11570 [2] NCCL INFO dlvsym failed on mlx5dv_reg_dmabuf_mr - /lib/x86_64-linux-gnu/libmlx5.so.1: undefined symbol: mlx5dv_reg_dmabuf_mr, version MLX5_1.25 version MLX5_1.25
+38af56512508:11568:11568 [0] NCCL INFO NET/IB : No device found.
+38af56512508:11570:11570 [2] NCCL INFO NET/IB : No device found.
+38af56512508:11570:11570 [2] NCCL INFO NET/IB : Using [RO]; OOB eth0:172.17.0.3<0>
+38af56512508:11568:11568 [0] NCCL INFO NET/IB : Using [RO]; OOB eth0:172.17.0.3<0>
+38af56512508:11570:11570 [2] NCCL INFO Failed to initialize NET plugin IB
+38af56512508:11568:11568 [0] NCCL INFO Failed to initialize NET plugin IB
+38af56512508:11570:11570 [2] NCCL INFO NET/Socket : Using [0]eth0:172.17.0.3<0>
+38af56512508:11570:11570 [2] NCCL INFO Initialized NET plugin Socket
+38af56512508:11568:11568 [0] NCCL INFO NET/Socket : Using [0]eth0:172.17.0.3<0>
+38af56512508:11568:11568 [0] NCCL INFO Initialized NET plugin Socket
+38af56512508:11570:11570 [2] NCCL INFO Assigned NET plugin Socket to comm
+38af56512508:11568:11568 [0] NCCL INFO Assigned NET plugin Socket to comm
+38af56512508:11570:11570 [2] NCCL INFO ncclOsDlopen(libnccl-rma.so) failed: libnccl-rma.so: cannot open shared object file: No such file or directory
+38af56512508:11570:11570 [2] NCCL INFO RMA/Plugin: Could not find: libnccl-rma.so
+38af56512508:11568:11568 [0] NCCL INFO ncclOsDlopen(libnccl-rma.so) failed: libnccl-rma.so: cannot open shared object file: No s38af56512508:11570:11570 [2] NCCL INFO RMA/Plugin: Failed to load external plugin libnccl-rma.so, dlHandle: (nil), ncclRma: (niluch file or directory
+)
+38af56512508:11568:11568 [0] NCCL INFO RMA/Plugin: Could not find: libnccl-rma.so
+38af56512508:11570:11570 [2] NCCL INFO RMA/Plugin: Failed to initialize any plugin
+38af56512508:11568:11568 [0] NCCL INFO RMA/Plugin: Failed to load external plugin libnccl-rma.so, dlHandle: (nil), ncclRma: (nil)
+38af56512508:11568:11568 [0] NCCL INFO RMA/Plugin: Failed to initialize any plugin
+38af56512508:11570:11570 [2] NCCL INFO ncclOsDlopen(libnccl-gin.so) failed: libnccl-gin.so: cannot open shared object file: No such file or directory
+38af56512508:11570:11570 [2] NCCL INFO GIN/Plugin: Could not find: libnccl-gin.so
+38af56512508:11570:11570 [2] NCCL INFO GIN/Plugin: Failed to load external plugin libnccl-gin.so, dlHandle: (nil), ncclGin: (nil)
+38af56512508:11570:11570 [2] NCCL INFO GIN/Plugin: Failed to initialize any GIN plugin
+38af56512508:11570:11570 [2] NCCL INFO Using network Socket
+38af56512508:11568:11568 [0] NCCL INFO ncclOsDlopen(libnccl-gin.so) failed: libnccl-gin.so: cannot open shared object file: No such file or directory
+38af56512508:11568:11568 [0] NCCL INFO GIN/Plugin: Could not find: libnccl-gin.so
+38af56512508:11568:11568 [0] NCCL INFO GIN/Plugin: Failed to load external plugin libnccl-gin.so, dlHandle: (nil), ncclGin: (nil)
+38af56512508:11568:11568 [0] NCCL INFO GIN/Plugin: Failed to initialize any GIN plugin
+38af56512508:11568:11568 [0] NCCL INFO Using network Socket
+38af56512508:11570:11570 [2] NCCL INFO Loaded NVML from libnvidia-ml.so.1
+38af56512508:11568:11568 [0] NCCL INFO Loaded NVML from libnvidia-ml.so.1
+38af56512508:11569:11569 [1] NCCL INFO ncclOsDlopen(libnccl-net.so) failed: libnccl-net.so: cannot open shared object file: No such file or directory
+38af56512508:11569:11569 [1] NCCL INFO NET/Plugin: Could not find: libnccl-net.so
+38af56512508:11569:11569 [1] NCCL INFO Count not open libibverbs.so
+38af56512508:11571:11571 [3] NCCL INFO ncclOsDlopen(libnccl-net.so) failed: libnccl-net.so: cannot open shared object file: No such file or directory
+38af56512508:11571:11571 [3] NCCL INFO NET/Plugin: Could not find: libnccl-net.so
+38af56512508:11571:11571 [3] NCCL INFO Count not open libibverbs.so
+38af56512508:11569:11569 [1] NCCL INFO dlvsym failed on mlx5dv_get_data_direct_sysfs_path - /lib/x86_64-linux-gnu/libmlx5.so.1: undefined symbol: mlx5dv_get_data_direct_sysfs_path, version MLX5_1.25 version MLX5_1.25
+38af56512508:11569:11569 [1] NCCL INFO dlvsym failed on mlx5dv_reg_dmabuf_mr - /lib/x86_64-linux-gnu/libmlx5.so.1: undefined symbol: mlx5dv_reg_dmabuf_mr, version MLX5_1.25 version MLX5_1.25
+38af56512508:11569:11569 [1] NCCL INFO NET/IB : No device found.
+38af56512508:11569:11569 [1] NCCL INFO NET/IB : Using [RO]; OOB eth0:172.17.0.3<0>
+38af56512508:11569:11569 [1] NCCL INFO Failed to initialize NET plugin IB
+38af56512508:11571:11571 [3] NCCL INFO dlvsym failed on mlx5dv_get_data_direct_sysfs_path - /lib/x86_64-linux-gnu/libmlx5.so.1: undefined symbol: mlx5dv_get_data_direct_sysfs_path, version MLX5_1.25 version MLX5_1.25
+38af56512508:11571:11571 [3] NCCL INFO dlvsym failed on mlx5dv_reg_dmabuf_mr - /lib/x86_64-linux-gnu/libmlx5.so.1: undefined symbol: mlx5dv_reg_dmabuf_mr, version MLX5_1.25 version MLX5_1.25
+38af56512508:11569:11569 [1] NCCL INFO NET/Socket : Using [0]eth0:172.17.0.3<0>
+38af56512508:11569:11569 [1] NCCL INFO Initialized NET plugin Socket
+38af56512508:11569:11569 [1] NCCL INFO Assigned NET plugin Socket to comm
+38af56512508:11569:11569 [1] NCCL INFO ncclOsDlopen(libnccl-rma.so) failed: libnccl-rma.so: cannot open shared object file: No such file or directory
+38af56512508:11569:11569 [1] NCCL INFO RMA/Plugin: Could not find: libnccl-rma.so
+38af56512508:11569:11569 [1] NCCL INFO RMA/Plugin: Failed to load external plugin libnccl-rma.so, dlHandle: (nil), ncclRma: (nil)
+38af56512508:11569:11569 [1] NCCL INFO RMA/Plugin: Failed to initialize any plugin
+38af56512508:11571:11571 [3] NCCL INFO NET/IB : No device found.
+38af56512508:11571:11571 [3] NCCL INFO NET/IB : Using [RO]; OOB eth0:172.17.0.3<0>
+38af56512508:11571:11571 [3] NCCL INFO Failed to initialize NET plugin IB
+38af56512508:11569:11569 [1] NCCL INFO ncclOsDlopen(libnccl-gin.so) failed: libnccl-gin.so: cannot open shared object file: No such file or directory
+38af56512508:11569:11569 [1] NCCL INFO GIN/Plugin: Could not find: libnccl-gin.so
+38af56512508:11569:11569 [1] NCCL INFO GIN/Plugin: Failed to load external plugin libnccl-gin.so, dlHandle: (nil), ncclGin: (nil)
+38af56512508:11569:11569 [1] NCCL INFO GIN/Plugin: Failed to initialize any GIN plugin
+38af56512508:11569:11569 [1] NCCL INFO Using network Socket
+38af56512508:11569:11569 [1] NCCL INFO Loaded NVML from libnvidia-ml.so.1
+38af56512508:11571:11571 [3] NCCL INFO NET/Socket : Using [0]eth0:172.17.0.3<0>
+38af56512508:11571:11571 [3] NCCL INFO Initialized NET plugin Socket
+38af56512508:11571:11571 [3] NCCL INFO Assigned NET plugin Socket to comm
+38af56512508:11571:11571 [3] NCCL INFO ncclOsDlopen(libnccl-rma.so) failed: libnccl-rma.so: cannot open shared object file: No such file or directory
+38af56512508:11571:11571 [3] NCCL INFO RMA/Plugin: Could not find: libnccl-rma.so
+38af56512508:11571:11571 [3] NCCL INFO RMA/Plugin: Failed to load external plugin libnccl-rma.so, dlHandle: (nil), ncclRma: (nil)
+38af56512508:11571:11571 [3] NCCL INFO RMA/Plugin: Failed to initialize any plugin
+38af56512508:11571:11571 [3] NCCL INFO ncclOsDlopen(libnccl-gin.so) failed: libnccl-gin.so: cannot open shared object file: No such file or directory
+38af56512508:11571:11571 [3] NCCL INFO GIN/Plugin: Could not find: libnccl-gin.so
+38af56512508:11571:11571 [3] NCCL INFO GIN/Plugin: Failed to load external plugin libnccl-gin.so, dlHandle: (nil), ncclGin: (nil)
+38af56512508:11571:11571 [3] NCCL INFO GIN/Plugin: Failed to initialize any GIN plugin
+38af56512508:11571:11571 [3] NCCL INFO Using network Socket
+38af56512508:11571:11571 [3] NCCL INFO Loaded NVML from libnvidia-ml.so.1
+38af56512508:11568:11568 [0] NCCL INFO [Rank 0] ncclCommInitRankConfig comm 0x12d81ac0 rank 0 nranks 4 cudaDev 0 nvmlDev 0 busId 1000 commId 0x1873600fe99d0316 - Init START
+38af56512508:11571:11571 [3] NCCL INFO [Rank 3] ncclCommInitRankConfig comm 0x3fbc6c00 rank 3 nranks 4 cudaDev 3 nvmlDev 3 busId 61000 commId 0x1873600fe99d0316 - Init START
+38af56512508:11570:11570 [2] NCCL INFO [Rank 2] ncclCommInitRankConfig comm 0xfb56950 rank 2 nranks 4 cudaDev 2 nvmlDev 2 busId 41000 commId 0x1873600fe99d0316 - Init START
+38af56512508:11569:11569 [1] NCCL INFO [Rank 1] ncclCommInitRankConfig comm 0x3e0fa880 rank 1 nranks 4 cudaDev 1 nvmlDev 1 busId 22000 commId 0x1873600fe99d0316 - Init START
+38af56512508:11571:11571 [3] NCCL INFO RAS client listening socket at ::1<28028>
+38af56512508:11569:11569 [1] NCCL INFO RAS client listening socket at ::1<28028>
+38af56512508:11570:11570 [2] NCCL INFO RAS client listening socket at ::1<28028>
+38af56512508:11568:11568 [0] NCCL INFO RAS client listening socket at ::1<28028>
+38af56512508:11571:11571 [3] NCCL INFO NET/Socket : GPU Direct RDMA Disabled for HCA 0 'eth0'
+38af56512508:11569:11569 [1] NCCL INFO NET/Socket : GPU Direct RDMA Disabled for HCA 0 'eth0'
+38af56512508:11568:11568 [0] NCCL INFO NET/Socket : GPU Direct RDMA Disabled for HCA 0 'eth0'
+38af56512508:11570:11570 [2] NCCL INFO NET/Socket : GPU Direct RDMA Disabled for HCA 0 'eth0'
+38af56512508:11570:11570 [2] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 2 is 0-63. (GPU affinity = 0-63 ; CPU affinity = 0-127).
+38af56512508:11570:11570 [2] NCCL INFO NVLS multicast support is not available on dev 2
+38af56512508:11571:11571 [3] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 3 is 0-63. (GPU affinity = 0-63 ; CPU affinity = 0-127).
+38af56512508:11571:11571 [3] NCCL INFO NVLS multicast support is not available on dev 3
+38af56512508:11570:11570 [2] NCCL INFO Rank 2: 1 Net devices
+38af56512508:11570:11570 [2] NCCL INFO Rank 2: 0 CollNet devices
+38af56512508:11569:11569 [1] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 1 is 0-63. (GPU affinity = 0-63 ; CPU affinity = 0-127).
+38af56512508:11569:11569 [1] NCCL INFO NVLS multicast support is not available on dev 1
+38af56512508:11571:11571 [3] NCCL INFO Rank 3: 1 Net devices
+38af56512508:11571:11571 [3] NCCL INFO Rank 3: 0 CollNet devices
+38af56512508:11569:11569 [1] NCCL INFO Rank 1: 1 Net devices
+38af56512508:11569:11569 [1] NCCL INFO Rank 1: 0 CollNet devices
+38af56512508:11568:11568 [0] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 0 is 0-63. (GPU affinity = 0-63 ; CPU affinity = 0-127).
+38af56512508:11568:11568 [0] NCCL INFO NVLS multicast support is not available on dev 0
+38af56512508:11568:11568 [0] NCCL INFO Rank 0: 1 Net devices
+38af56512508:11568:11568 [0] NCCL INFO Rank 0: 0 CollNet devices
+38af56512508:11570:11570 [2] NCCL INFO comm 0xfb56950 rank 2 nRanks 4 nNodes 1 localRanks 4 localRank 2 MNNVL 0
+38af56512508:11569:11569 [1] NCCL INFO comm 0x3e0fa880 rank 1 nRanks 4 nNodes 1 localRanks 4 localRank 1 MNNVL 0
+38af56512508:11568:11568 [0] NCCL INFO Local Net device counts across ranks: min 1 max 1
+38af56512508:11571:11571 [3] NCCL INFO comm 0x3fbc6c00 rank 3 nRanks 4 nNodes 1 localRanks 4 localRank 3 MNNVL 0
+38af56512508:11568:11568 [0] NCCL INFO Local CollNet device counts across ranks: min 0 max 0
+38af56512508:11568:11568 [0] NCCL INFO comm 0x12d81ac0 rank 0 nRanks 4 nNodes 1 localRanks 4 localRank 0 MNNVL 0
+38af56512508:11569:11569 [1] NCCL INFO Trees [0] 2/-1/-1->1->0 [1] 2/-1/-1->1->0 [2] 2/-1/-1->1->0 [3] 2/-1/-1->1->0
+38af56512508:11570:11570 [2] NCCL INFO Trees [0] 3/-1/-1->2->1 [1] 3/-1/-1->2->1 [2] 3/-1/-1->2->1 [3] 3/-1/-1->2->1
+38af56512508:11569:11569 [1] NCCL INFO P2P Chunksize set to 131072
+38af56512508:11570:11570 [2] NCCL INFO P2P Chunksize set to 131072
+38af56512508:11568:11568 [0] NCCL INFO Channel 00/04 : 0 1 2 3
+38af56512508:11568:11568 [0] NCCL INFO Channel 01/04 : 0 1 2 3
+38af56512508:11571:11571 [3] NCCL INFO Trees [0] -1/-1/-1->3->2 [1] -1/-1/-1->3->2 [2] -1/-1/-1->3->2 [3] -1/-1/-1->3->2
+38af56512508:11568:11568 [0] NCCL INFO Channel 02/04 : 0 1 2 3
+38af56512508:11571:11571 [3] NCCL INFO P2P Chunksize set to 131072
+38af56512508:11568:11568 [0] NCCL INFO Channel 03/04 : 0 1 2 3
+38af56512508:11568:11568 [0] NCCL INFO Trees [0] 1/-1/-1->0->-1 [1] 1/-1/-1->0->-1 [2] 1/-1/-1->0->-1 [3] 1/-1/-1->0->-1
+38af56512508:11568:11568 [0] NCCL INFO P2P Chunksize set to 131072
+38af56512508:11571:11571 [3] NCCL INFO ncclOsDlopen(libnccl-profiler.so) failed: libnccl-profiler.so: cannot open shared object file: No such file or directory
+38af56512508:11571:11571 [3] NCCL INFO PROFILER/Plugin: Could not find: libnccl-profiler.so
+38af56512508:11571:11571 [3] NCCL INFO Check P2P Type isAllDirectP2p 0 directMode 0 isAllCudaP2p 1
+38af56512508:11568:11568 [0] NCCL INFO ncclOsDlopen(libnccl-profiler.so) failed: libnccl-profiler.so: cannot open shared object file: No such file or directory
+38af56512508:11568:11568 [0] NCCL INFO PROFILER/Plugin: Could not find: libnccl-profiler.so
+38af56512508:11569:11569 [1] NCCL INFO ncclOsDlopen(libnccl-profiler.so) failed: libnccl-profiler.so: cannot open shared object 38af56512508:11570:11570 [2] NCCL INFO ncclOsDlopen(libnccl-profiler.so) failed: libnccl-profiler.so: cannot open shared object 38af56512508:11568:11568 [0] NCCL INFO Check P2P Type isAllDirectP2p 0 directMode 0 isAllCudaP2p 1
+file: No such file or directory
+file: No such file or directory
+38af56512508:11569:11569 [1] NCCL INFO PROFILER/Plugin: Could not find: libnccl-profiler.so
+38af56512508:11570:11570 [2] NCCL INFO PROFILER/Plugin: Could not find: libnccl-profiler.so
+38af56512508:11570:11570 [2] NCCL INFO Check P2P Type isAllDirectP2p 0 directMode 0 isAllCudaP2p 1
+38af56512508:11569:11569 [1] NCCL INFO Check P2P Type isAllDirectP2p 0 directMode 0 isAllCudaP2p 1
+38af56512508:11571:11606 [0] NCCL INFO [Proxy Service] Device 3 CPU core 0
+38af56512508:11568:11611 [0] NCCL INFO [Proxy Service UDS] Device 0 CPU core 33
+38af56512508:11569:11608 [0] NCCL INFO [Proxy Service] Device 1 CPU core 31
+38af56512508:11571:11610 [0] NCCL INFO [Proxy Service UDS] Device 3 CPU core 3
+38af56512508:11569:11608 [1] NCCL INFO proxy listening socket at 172.17.0.3<55941>
+38af56512508:11571:11606 [3] NCCL INFO proxy listening socket at 172.17.0.3<33667>
+38af56512508:11568:11607 [0] NCCL INFO [Proxy Service] Device 0 CPU core 58
+38af56512508:11568:11607 [0] NCCL INFO proxy listening socket at 172.17.0.3<39473>
+38af56512508:11570:11612 [0] NCCL INFO [Proxy Service UDS] Device 2 CPU core 57
+38af56512508:11570:11609 [0] NCCL INFO [Proxy Service] Device 2 CPU core 31
+38af56512508:11569:11613 [0] NCCL INFO [Proxy Service UDS] Device 1 CPU core 57
+38af56512508:11570:11609 [2] NCCL INFO proxy listening socket at 172.17.0.3<34929>
+38af56512508:11571:11571 [3] NCCL INFO ncclOsDlopen(libnccl-tuner.so) failed: libnccl-tuner.so: cannot open shared object file: No such file or directory
+38af56512508:11571:11571 [3] NCCL INFO TUNER/Plugin: Could not find: libnccl-tuner.so
+38af56512508:11571:11571 [3] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512
+38af56512508:11571:11571 [3] NCCL INFO 4 coll channels, 4 collnet channels, 0 nvls channels, 4 p2p channels, 2 p2p channels per peer
+38af56512508:11569:11569 [1] NCCL INFO ncclOsDlopen(libnccl-tuner.so) failed: libnccl-tuner.so: cannot open shared object file: No such file or directory
+38af56512508:11569:11569 [1] NCCL INFO TUNER/Plugin: Could not find: libnccl-tuner.so
+38af56512508:11569:11569 [1] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512
+38af56512508:11569:11569 [1] NCCL INFO 4 coll channels, 4 collnet channels, 0 nvls channels, 4 p2p channels, 2 p2p channels per peer
+38af56512508:11568:11568 [0] NCCL INFO ncclOsDlopen(libnccl-tuner.so) failed: libnccl-tuner.so: cannot open shared object file: No such file or directory
+38af56512508:11568:11568 [0] NCCL INFO TUNER/Plugin: Could not find: libnccl-tuner.so
+38af56512508:11568:11568 [0] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512
+38af56512508:11568:11568 [0] NCCL INFO 4 coll channels, 4 collnet channels, 0 nvls channels, 4 p2p channels, 2 p2p channels per peer
+38af56512508:11570:11570 [2] NCCL INFO ncclOsDlopen(libnccl-tuner.so) failed: libnccl-tuner.so: cannot open shared object file: No such file or directory
+38af56512508:11570:11570 [2] NCCL INFO TUNER/Plugin: Could not find: libnccl-tuner.so
+38af56512508:11570:11570 [2] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512
+38af56512508:11570:11570 [2] NCCL INFO 4 coll channels, 4 collnet channels, 0 nvls channels, 4 p2p channels, 2 p2p channels per peer
+38af56512508:11568:11568 [0] NCCL INFO CC Off, workFifoBytes 1048576
+38af56512508:11569:11569 [1] NCCL INFO ncclCommInitRankConfig comm 0x3e0fa880 rank 1 nranks 4 cudaDev 1 nvmlDev 1 busId 22000 commId 0x1873600fe99d0316 - Init COMPLETE
+38af56512508:11569:11569 [1] NCCL INFO Init timings - ncclCommInitRankConfig: rank 1 nranks 4 total 0.33 (kernels 0.21, alloc 0.07, bootstrap 0.00, allgathers 0.00, topo 0.05, graphs 0.00, connections 0.01, rest 0.00)
+38af56512508:11568:11568 [0] NCCL INFO ncclCommInitRankConfig comm 0x12d81ac0 rank 0 nranks 4 cudaDev 0 nvmlDev 0 busId 1000 commId 0x1873600fe99d0316 - Init COMPLETE
+38af56512508:11571:11571 [3] NCCL INFO ncclCommInitRankConfig comm 0x3fbc6c00 rank 3 nranks 4 cudaDev 3 nvmlDev 3 busId 61000 co38af56512508:11568:11568 [0] NCCL INFO Init timings - ncclCommInitRankConfig: rank 0 nranks 4 total 0.34 (kernels 0.21, alloc 0.mmId 0x1873600fe99d0316 - Init COMPLETE
+06, bootstrap 0.01, allgathers 0.00, topo 0.05, graphs 0.00, connections 0.01, rest 0.00)
+38af56512508:11571:11571 [3] NCCL INFO Init timings - ncclCommInitRankConfig: rank 3 nranks 4 total 0.33 (kernels 0.21, alloc 0.06, bootstrap 0.00, allgathers 0.00, topo 0.05, graphs 0.00, connections 0.01, rest 0.00)
+38af56512508:11570:11570 [2] NCCL INFO ncclCommInitRankConfig comm 0xfb56950 rank 2 nranks 4 cudaDev 2 nvmlDev 2 busId 41000 commId 0x1873600fe99d0316 - Init COMPLETE
+38af56512508:11570:11570 [2] NCCL INFO Init timings - ncclCommInitRankConfig: rank 2 nranks 4 total 0.34 (kernels 0.21, alloc 0.07, bootstrap 0.00, allgathers 0.00, topo 0.05, graphs 0.00, connections 0.01, rest 0.00)
+[W1120 10:20:47.659263352 Utils.hpp:137] Warning: Environment variable TORCH_NCCL_TRACE_BUFFER_SIZE is deprecated; use TORCH_FR_BUFFER_SIZE instead (function operator())
+10:20:47 [rank 1] process group up (collective timeout 180s)
+[W1120 10:20:47.659966487 Utils.hpp:137] Warning: Environment variable TORCH_NCCL_TRACE_BUFFER_SIZE is deprecated; use TORCH_FR_BUFFER_SIZE instead (function operator())
+[W1120 10:20:47.660124998 Utils.hpp:137] Warning: Environment variable TORCH_NCCL_TRACE_BUFFER_SIZE is deprecated; use TORCH_FR_BUFFER_SIZE instead (function operator())
+[W1120 10:20:47.660259483 Utils.hpp:137] Warning: Environment variable TORCH_NCCL_TRACE_BUFFER_SIZE is deprecated; use TORCH_FR_BUFFER_SIZE instead (function operator())
+10:20:47 [rank 2] process group up (collective timeout 180s)
+10:20:47 [rank 0] process group up (collective timeout 180s)
+10:20:47 [rank 3] process group up (collective timeout 180s)
+38af56512508:11568:11568 [0] NCCL INFO Symmetric VA size=40GB
+38af56512508:11568:11568 [0] NCCL INFO Channel 00 : 0[0] -> 1[1] via SHM/direct
+38af56512508:11568:11568 [0] NCCL INFO Channel 01 : 0[0] -> 1[1] via SHM/direct
+38af56512508:11568:11568 [0] NCCL INFO Channel 02 : 0[0] -> 1[1] via SHM/direct
+38af56512508:11568:11568 [0] NCCL INFO Channel 03 : 0[0] -> 1[1] via SHM/direct
+38af56512508:11570:11570 [2] NCCL INFO Symmetric VA size=40GB
+38af56512508:11570:11570 [2] NCCL INFO Channel 00 : 2[2] -> 3[3] via SHM/direct
+38af56512508:11570:11570 [2] NCCL INFO Channel 01 : 2[2] -> 3[3] via SHM/direct
+38af56512508:11570:11570 [2] NCCL INFO Channel 02 : 2[2] -> 3[3] via SHM/direct
+38af56512508:11570:11570 [2] NCCL INFO Channel 03 : 2[2] -> 3[3] via SHM/direct
+38af56512508:11569:11569 [1] NCCL INFO Symmetric VA size=40GB
+38af56512508:11569:11569 [1] NCCL INFO Channel 00 : 1[1] -> 2[2] via SHM/direct
+38af56512508:11569:11569 [1] NCCL INFO Channel 01 : 1[1] -> 2[2] via SHM/direct
+38af56512508:11569:11569 [1] NCCL INFO Channel 02 : 1[1] -> 2[2] via SHM/direct
+38af56512508:11569:11569 [1] NCCL INFO Channel 03 : 1[1] -> 2[2] via SHM/direct
+38af56512508:11571:11571 [3] NCCL INFO Symmetric VA size=40GB
+38af56512508:11571:11571 [3] NCCL INFO Channel 00 : 3[3] -> 0[0] via SHM/direct
+38af56512508:11571:11571 [3] NCCL INFO Channel 01 : 3[3] -> 0[0] via SHM/direct
+38af56512508:11571:11571 [3] NCCL INFO Channel 02 : 3[3] -> 0[0] via SHM/direct
+38af56512508:11571:11571 [3] NCCL INFO Channel 03 : 3[3] -> 0[0] via SHM/direct
+38af56512508:11568:11568 [0] NCCL INFO Connected all rings, use ring PXN 0 GDR 1
+38af56512508:11569:11569 [1] NCCL INFO Connected all rings, use ring PXN 0 GDR 1
+38af56512508:11570:11570 [2] NCCL INFO Connected all rings, use ring PXN 0 GDR 1
+38af56512508:11571:11571 [3] NCCL INFO Connected all rings, use ring PXN 0 GDR 1
+10:20:49 [rank 1] no checkpoint found, starting from step 010:20:49 [rank 3] no checkpoint found, starting from step 010:20:49 [rank 0] no checkpoint found, starting from step 0
+
+
+10:20:49 [rank 2] no checkpoint found, starting from step 0
+10:20:49 [rank 3] step 0 loss 0.43276 step_time 430 ms
+10:20:49 [rank 2] step 0 loss 0.43276 step_time 431 ms
+10:20:49 [rank 1] step 0 loss 0.43265 step_time 431 ms
+10:20:49 [rank 0] step 0 loss 0.43268 step_time 436 ms
+10:20:55 [rank 0] step 50 loss 0.43239 step_time 117 ms
+10:20:55 [rank 3] step 50 loss 0.43235 step_time 117 ms
+10:20:55 [rank 2] step 50 loss 0.43227 step_time 117 ms
+10:20:55 [rank 1] step 50 loss 0.43239 step_time 117 ms
+10:21:01 [rank 0] step 100 loss 0.43159 step_time 132 ms
+10:21:01 [rank 1] step 100 loss 0.43143 step_time 116 ms
+10:21:01 [rank 2] step 100 loss 0.43148 step_time 123 ms
+10:21:01 [rank 3] step 100 loss 0.43158 step_time 130 ms
+10:21:07 [rank 1] step 150 loss 0.42569 step_time 118 ms
+10:21:07 [rank 2] step 150 loss 0.42572 step_time 118 ms
+10:21:07 [rank 0] step 150 loss 0.42571 step_time 118 ms
+10:21:07 [rank 3] step 150 loss 0.42579 step_time 118 ms
+10:21:13 [rank 1] step 200 loss 0.42047 step_time 116 ms10:21:13 [rank 3] step 200 loss 0.42048 step_time 119 ms
+
+10:21:13 [rank 2] step 200 loss 0.42054 step_time 123 ms
+10:21:13 [rank 0] step 200 loss 0.42049 step_time 130 ms
+10:21:19 [rank 0] step 250 loss 0.41727 step_time 119 ms
+10:21:19 [rank 3] step 250 loss 0.41720 step_time 119 ms
+10:21:19 [rank 1] step 250 loss 0.41719 step_time 119 ms
+10:21:19 [rank 2] step 250 loss 0.41726 step_time 119 ms
+10:21:25 [rank 0] step 300 loss 0.41266 step_time 131 ms
+10:21:25 [rank 1] step 300 loss 0.41266 step_time 116 ms
+10:21:25 [rank 2] step 300 loss 0.41269 step_time 126 ms
+10:21:25 [rank 3] step 300 loss 0.41271 step_time 117 ms
+10:21:31 [rank 2] step 350 loss 0.40863 step_time 121 ms
+10:21:31 [rank 3] step 350 loss 0.40852 step_time 118 ms10:21:31 [rank 0] step 350 loss 0.40861 step_time 120 ms
+
+10:21:31 [rank 1] step 350 loss 0.40865 step_time 120 ms
+10:21:37 [rank 0] step 400 loss 0.40572 step_time 132 ms
+10:21:37 [rank 3] step 400 loss 0.40582 step_time 126 ms10:21:37 [rank 1] step 400 loss 0.40585 step_time 117 ms
+
+10:21:37 [rank 2] step 400 loss 0.40574 step_time 126 ms
+10:21:43 [rank 2] step 450 loss 0.40387 step_time 119 ms
+10:21:43 [rank 3] step 450 loss 0.40400 step_time 119 ms
+10:21:43 [rank 1] step 450 loss 0.40396 step_time 119 ms
+10:21:43 [rank 0] step 450 loss 0.40399 step_time 119 ms
+10:21:49 [rank 0] step 500 loss 0.40038 step_time 129 ms
+10:21:49 [rank 1] step 500 loss 0.40037 step_time 117 ms
+10:21:49 [rank 2] step 500 loss 0.40040 step_time 125 ms10:21:49 [rank 3] step 500 loss 0.40039 step_time 123 ms
+
+10:21:55 [rank 1] step 550 loss 0.39765 step_time 120 ms
+10:21:55 [rank 0] step 550 loss 0.39768 step_time 120 ms
+10:21:55 [rank 3] step 550 loss 0.39775 step_time 121 ms
+10:21:55 [rank 2] step 550 loss 0.39772 step_time 121 ms
+10:22:01 [rank 1] step 600 loss 0.41449 step_time 118 ms
+10:22:01 [rank 0] step 600 loss 0.41458 step_time 131 ms
+10:22:01 [rank 3] step 600 loss 0.41449 step_time 130 ms10:22:01 [rank 2] step 600 loss 0.41455 step_time 126 ms
+
+10:22:07 [rank 0] step 650 loss 0.39395 step_time 122 ms
+10:22:07 [rank 1] step 650 loss 0.39407 step_time 122 ms
+10:22:07 [rank 2] step 650 loss 0.39403 step_time 122 ms
+10:22:07 [rank 3] step 650 loss 0.39409 step_time 122 ms
+10:22:13 [rank 0] step 700 loss 0.39619 step_time 139 ms
+10:22:13 [rank 2] step 700 loss 0.39621 step_time 125 ms
+10:22:13 [rank 3] step 700 loss 0.39632 step_time 125 ms
+10:22:13 [rank 1] step 700 loss 0.39615 step_time 118 ms
+10:22:19 [rank 1] step 750 loss 0.39042 step_time 121 ms
+10:22:19 [rank 0] step 750 loss 0.39037 step_time 121 ms
+10:22:19 [rank 3] step 750 loss 0.39019 step_time 122 ms
+10:22:19 [rank 2] step 750 loss 0.39042 step_time 122 ms
+10:22:25 [rank 1] step 800 loss 0.38942 step_time 118 ms10:22:25 [rank 0] step 800 loss 0.38931 step_time 127 ms
+
+10:22:25 [rank 3] step 800 loss 0.38946 step_time 123 ms
+10:22:25 [rank 2] step 800 loss 0.38956 step_time 121 ms
+10:22:31 [rank 1] step 850 loss 0.38854 step_time 120 ms10:22:31 [rank 3] step 850 loss 0.38854 step_time 120 ms
+
+10:22:31 [rank 0] step 850 loss 0.38849 step_time 120 ms
+10:22:31 [rank 2] step 850 loss 0.38849 step_time 120 ms
+10:22:37 [rank 1] step 900 loss 0.38604 step_time 118 ms
+10:22:37 [rank 0] step 900 loss 0.38613 step_time 131 ms
+10:22:37 [rank 2] step 900 loss 0.38603 step_time 125 ms10:22:37 [rank 3] step 900 loss 0.38603 step_time 127 ms
+
+10:22:43 [rank 1] step 950 loss 0.39294 step_time 121 ms
+10:22:43 [rank 0] step 950 loss 0.39296 step_time 121 ms
+10:22:43 [rank 3] step 950 loss 0.39298 step_time 122 ms
+10:22:43 [rank 2] step 950 loss 0.39311 step_time 122 ms
+10:22:50 [rank 2] step 1000 loss 0.38366 step_time 123 ms
+10:22:50 [rank 1] step 1000 loss 0.38368 step_time 118 ms10:22:50 [rank 3] step 1000 loss 0.38371 step_time 126 ms10:22:50 [rank 0] step 1000 loss 0.38370 step_time 128 ms
+
+
+[rank2]:[E1120 10:25:56.091785495 ProcessGroupNCCL.cpp:741] [PG GUID 0(default_pg) Rank 2] Watchdog caught collective operation timeout: WorkNCCL(SeqNum=3157, OpType=ALLREDUCE, NumelIn=1049600, NumelOut=1049600, Timeout(ms)=180000) ran for 180024 milliseconds before timing out.
+[rank2]:[E1120 10:25:56.094536546 ProcessGroupNCCL.cpp:2591] Rank 2
+	 - [2] Timeout at collective: ALLREDUCE, #3159
+	 - To our best knowledge, the lagging/dead/mismatched ranks that caused the desync are:
+	   - [0, 2, 3] joined but didn't finish collective #3159 (count from 1)
+	 - Snapshot of ranks' latest states:
+	   #3159 started ranks:
+	     [0, 2, 3] started ALLREDUCE
+	   #3160 started ranks:
+	     [1] started ALLREDUCE
+[rank2]:[E1120 10:25:56.094559449 ProcessGroupNCCL.cpp:2390] [PG ID 0 PG GUID 0(default_pg) Rank 2]  failure detected by watchdog at work sequence id: 3157 PG status: last enqueued work: 3159, last started work: 3157 (ALLREDUCE), last completed work: 3156
+[rank2]:[E1120 10:25:56.094990156 ProcessGroupNCCL.cpp:788] Stack trace of the failed collective not found, potentially because FlightRecorder is disabled. You can enable it by setting TORCH_NCCL_TRACE_BUFFER_SIZE to a non-zero value.
+[rank2]:[E1120 10:25:56.095059157 ProcessGroupNCCL.cpp:2732] [PG ID 0 PG GUID 0(default_pg) Rank 2] First PG on this rank to signal dumping.
+[rank0]:[E1120 10:25:56.097208536 ProcessGroupNCCL.cpp:741] [PG GUID 0(default_pg) Rank 0] Watchdog caught collective operation timeout: WorkNCCL(SeqNum=3157, OpType=ALLREDUCE, NumelIn=1049600, NumelOut=1049600, Timeout(ms)=180000) ran for 180030 milliseconds before timing out.
+[rank0]:[E1120 10:25:56.098791891 ProcessGroupNCCL.cpp:2591] Rank 0
+	 - [0] Timeout at collective: ALLREDUCE, #3159
+	 - To our best knowledge, the lagging/dead/mismatched ranks that caused the desync are:
+	   - [0, 2, 3] joined but didn't finish collective #3159 (count from 1)
+	 - Snapshot of ranks' latest states:
+	   #3159 started ranks:
+	     [0, 2, 3] started ALLREDUCE
+	   #3160 started ranks:
+	     [1] started ALLREDUCE
+[rank0]:[E1120 10:25:56.098803093 ProcessGroupNCCL.cpp:2390] [PG ID 0 PG GUID 0(default_pg) Rank 0]  failure detected by watchdog at work sequence id: 3157 PG status: last enqueued work: 3159, last started work: 3157 (ALLREDUCE), last completed work: 3156
+[rank0]:[E1120 10:25:56.099182633 ProcessGroupNCCL.cpp:788] Stack trace of the failed collective not found, potentially because FlightRecorder is disabled. You can enable it by setting TORCH_NCCL_TRACE_BUFFER_SIZE to a non-zero value.
+[rank0]:[E1120 10:25:56.099219453 ProcessGroupNCCL.cpp:2732] [PG ID 0 PG GUID 0(default_pg) Rank 0] First PG on this rank to signal dumping.
+[rank2]:[E1120 10:25:56.127206417 ProcessGroupNCCL.cpp:1982] [PG ID 0 PG GUID 0(default_pg) Rank 2] Received a dump signal due to a collective timeout from this local rank and we will try our best to dump the debug info. Last enqueued NCCL work: 3159, last completed NCCL work: 3156.This is most likely caused by incorrect usages of collectives, e.g., wrong sizes used across ranks, the order of collectives is not same for all ranks or the scheduled collective, for some reason, didn't run. Additionally, this can be caused by GIL deadlock or other reasons such as network errors or bugs in the communications library (e.g. NCCL), etc. 
+[rank2]:[E1120 10:25:56.127484695 ProcessGroupNCCL.cpp:1694] [PG ID 0 PG GUID 0(default_pg) Rank 2] ProcessGroupNCCL preparing to dump debug info. Include stack trace: 1, only active collectives: 0
+[rank1]:[E1120 10:25:56.137859554 ProcessGroupNCCL.cpp:741] [PG GUID 0(default_pg) Rank 1] Watchdog caught collective operation timeout: WorkNCCL(SeqNum=3157, OpType=ALLREDUCE, NumelIn=7, NumelOut=7, Timeout(ms)=180000) ran for 180071 milliseconds before timing out.
+[rank1]:[E1120 10:25:56.140641684 ProcessGroupNCCL.cpp:2591] Rank 1
+	 - [1] Timeout at collective: ALLREDUCE, #3160
+	 - To our best knowledge, the lagging/dead/mismatched ranks that caused the desync are:
+	   - [0, 2, 3] joined but didn't finish collective #3159 (count from 1)
+	 - Snapshot of ranks' latest states:
+	   #3159 started ranks:
+	     [0, 2, 3] started ALLREDUCE
+	   #3160 started ranks:
+	     [1] started ALLREDUCE
+[rank1]:[E1120 10:25:56.140664968 ProcessGroupNCCL.cpp:2390] [PG ID 0 PG GUID 0(default_pg) Rank 1]  failure detected by watchdog at work sequence id: 3157 PG status: last enqueued work: 3160, last started work: 3157 (ALLREDUCE), last completed work: 3156
+[rank1]:[E1120 10:25:56.141336102 ProcessGroupNCCL.cpp:785] Stack trace of the failed collective: 
+#0 all_reduce from /venv/lab/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:3906
+#1 wrapper from /venv/lab/lib/python3.12/site-packages/torch/distributed/c10d_logger.py:83
+#2 main from /workspace/gpu-lab/trainer.py:282
+#3 <module> from /workspace/gpu-lab/trainer.py:320
+
+[rank1]:[E1120 10:25:56.141396907 ProcessGroupNCCL.cpp:2732] [PG ID 0 PG GUID 0(default_pg) Rank 1] First PG on this rank to signal dumping.
+[rank3]:[E1120 10:25:56.147389841 ProcessGroupNCCL.cpp:741] [PG GUID 0(default_pg) Rank 3] Watchdog caught collective operation timeout: WorkNCCL(SeqNum=3157, OpType=ALLREDUCE, NumelIn=1049600, NumelOut=1049600, Timeout(ms)=180000) ran for 180080 milliseconds before timing out.
+[rank3]:[E1120 10:25:56.149051524 ProcessGroupNCCL.cpp:2591] Rank 3
+	 - [3] Timeout at collective: ALLREDUCE, #3159
+	 - To our best knowledge, the lagging/dead/mismatched ranks that caused the desync are:
+	   - [0, 2, 3] joined but didn't finish collective #3159 (count from 1)
+	 - Snapshot of ranks' latest states:
+	   #3159 started ranks:
+	     [0, 2, 3] started ALLREDUCE
+	   #3160 started ranks:
+	     [1] started ALLREDUCE
+[rank3]:[E1120 10:25:56.149062996 ProcessGroupNCCL.cpp:2390] [PG ID 0 PG GUID 0(default_pg) Rank 3]  failure detected by watchdog at work sequence id: 3157 PG status: last enqueued work: 3159, last started work: 3157 (ALLREDUCE), last completed work: 3156
+[rank3]:[E1120 10:25:56.149334291 ProcessGroupNCCL.cpp:788] Stack trace of the failed collective not found, potentially because FlightRecorder is disabled. You can enable it by setting TORCH_NCCL_TRACE_BUFFER_SIZE to a non-zero value.
+[rank3]:[E1120 10:25:56.149369087 ProcessGroupNCCL.cpp:2732] [PG ID 0 PG GUID 0(default_pg) Rank 3] First PG on this rank to signal dumping.
+[rank2]:[W1120 10:25:56.156729866 Utils.hpp:112] Warning: Environment variable TORCH_NCCL_DEBUG_INFO_TEMP_FILE is deprecated; use TORCH_FR_DUMP_TEMP_FILE instead (function operator())
+[rank1]:[E1120 10:25:56.275736327 ProcessGroupNCCL.cpp:1982] [PG ID 0 PG GUID 0(default_pg) Rank 1] Received a dump signal due to a collective timeout from this local rank and we will try our best to dump the debug info. Last enqueued NCCL work: 3160, last completed NCCL work: 3156.This is most likely caused by incorrect usages of collectives, e.g., wrong sizes used across ranks, the order of collectives is not same for all ranks or the scheduled collective, for some reason, didn't run. Additionally, this can be caused by GIL deadlock or other reasons such as network errors or bugs in the communications library (e.g. NCCL), etc. 
+[rank1]:[E1120 10:25:56.276035114 ProcessGroupNCCL.cpp:1694] [PG ID 0 PG GUID 0(default_pg) Rank 1] ProcessGroupNCCL preparing to dump debug info. Include stack trace: 1, only active collectives: 0
+[rank1]:[W1120 10:25:56.308339872 Utils.hpp:112] Warning: Environment variable TORCH_NCCL_DEBUG_INFO_TEMP_FILE is deprecated; use TORCH_FR_DUMP_TEMP_FILE instead (function operator())
+[rank3]:[E1120 10:25:56.338039086 ProcessGroupNCCL.cpp:1982] [PG ID 0 PG GUID 0(default_pg) Rank 3] Received a dump signal due to a collective timeout from this local rank and we will try our best to dump the debug info. Last enqueued NCCL work: 3159, last completed NCCL work: 3156.This is most likely caused by incorrect usages of collectives, e.g., wrong sizes used across ranks, the order of collectives is not same for all ranks or the scheduled collective, for some reason, didn't run. Additionally, this can be caused by GIL deadlock or other reasons such as network errors or bugs in the communications library (e.g. NCCL), etc. 
+[rank3]:[E1120 10:25:56.338389150 ProcessGroupNCCL.cpp:1694] [PG ID 0 PG GUID 0(default_pg) Rank 3] ProcessGroupNCCL preparing to dump debug info. Include stack trace: 1, only active collectives: 0
+[rank0]:[E1120 10:25:56.353099928 ProcessGroupNCCL.cpp:1982] [PG ID 0 PG GUID 0(default_pg) Rank 0] Received a dump signal due to a collective timeout from this local rank and we will try our best to dump the debug info. Last enqueued NCCL work: 3159, last completed NCCL work: 3156.This is most likely caused by incorrect usages of collectives, e.g., wrong sizes used across ranks, the order of collectives is not same for all ranks or the scheduled collective, for some reason, didn't run. Additionally, this can be caused by GIL deadlock or other reasons such as network errors or bugs in the communications library (e.g. NCCL), etc. 
+[rank0]:[E1120 10:25:56.353467927 ProcessGroupNCCL.cpp:1694] [PG ID 0 PG GUID 0(default_pg) Rank 0] ProcessGroupNCCL preparing to dump debug info. Include stack trace: 1, only active collectives: 0
+[rank3]:[W1120 10:25:56.369862581 Utils.hpp:112] Warning: Environment variable TORCH_NCCL_DEBUG_INFO_TEMP_FILE is deprecated; use TORCH_FR_DUMP_TEMP_FILE instead (function operator())
+[rank0]:[W1120 10:25:56.383549476 Utils.hpp:112] Warning: Environment variable TORCH_NCCL_DEBUG_INFO_TEMP_FILE is deprecated; use TORCH_FR_DUMP_TEMP_FILE instead (function operator())
+38af56512508:11570:11593 [2] NCCL INFO ncclOsSocketProgressOpt: abort called
+38af56512508:11570:11593 [2] NCCL INFO misc/socket.cc:51 (socketProgress) -> 3
+38af56512508:11570:11593 [2] NCCL INFO misc/socket.cc:68 (socketWait) -> 3
+38af56512508:11570:11593 [2] NCCL INFO misc/socket.cc:632 (ncclSocketSend) -> 3
+38af56512508:11568:11599 [0] NCCL INFO ncclOsSocketProgressOpt: abort called
+38af56512508:11568:11599 [0] NCCL INFO misc/socket.cc:51 (socketProgress) -> 3
+38af56512508:11568:11599 [0] NCCL INFO misc/socket.cc:68 (socketWait) -> 3
+38af56512508:11568:11599 [0] NCCL INFO misc/socket.cc:632 (ncclSocketSend) -> 3
+38af56512508:11568:11607 [0] NCCL INFO ncclOsSocketProgressOpt: abort called
+38af56512508:11568:11607 [0] NCCL INFO misc/socket.cc:707 (ncclSocketTryRecv) -> 3
+38af56512508:11568:11599 [0] NCCL INFO ncclOsSocketProgressOpt: abort called
+38af56512508:11568:11599 [0] NCCL INFO misc/socket.cc:51 (socketProgress) -> 3
+38af56512508:11568:11599 [0] NCCL INFO misc/socket.cc:68 (socketWait) -> 3
+38af56512508:11568:11599 [0] NCCL INFO misc/socket.cc:632 (ncclSocketSend) -> 3
+38af56512508:11570:11593 [2] NCCL INFO ncclOsSocketProgressOpt: abort called
+38af56512508:11570:11593 [2] NCCL INFO misc/socket.cc:51 (socketProgress) -> 3
+38af56512508:11568:11599 [0] NCCL INFO ncclOsSocketProgressOpt: abort called
+38af56512508:11570:11593 [2] NCCL INFO misc/socket.cc:68 (socketWait) -> 3
+38af56512508:11568:11599 [0] NCCL INFO misc/socket.cc:51 (socketProgress) -> 3
+38af56512508:11570:11593 [2] NCCL INFO misc/socket.cc:632 (ncclSocketSend) -> 3
+38af56512508:11568:11599 [0] NCCL INFO misc/socket.cc:68 (socketWait) -> 3
+38af56512508:11568:11599 [0] NCCL INFO misc/socket.cc:632 (ncclSocketSend) -> 3
+38af56512508:11570:11609 [2] NCCL INFO ncclOsSocketProgressOpt: abort called
+38af56512508:11570:11609 [2] NCCL INFO misc/socket.cc:707 (ncclSocketTryRecv) -> 3
+38af56512508:11570:11593 [2] NCCL INFO ncclOsSocketProgressOpt: abort called
+38af56512508:11570:11593 [2] NCCL INFO misc/socket.cc:51 (socketProgress) -> 3
+38af56512508:11570:11593 [2] NCCL INFO misc/socket.cc:68 (socketWait) -> 3
+38af56512508:11570:11593 [2] NCCL INFO misc/socket.cc:632 (ncclSocketSend) -> 3
+10:26:56 [rank 3] step 1050 loss 0.38400 step_time 240072 ms
+10:26:56 [rank 2] step 1050 loss 0.38393 step_time 240072 ms
+10:26:56 [rank 0] step 1050 loss 0.38387 step_time 240072 ms
+38af56512508:11571:11597 [3] NCCL INFO ncclOsSocketProgressOpt: abort called
+38af56512508:11571:11597 [3] NCCL INFO misc/socket.cc:51 (socketProgress) -> 3
+38af56512508:11571:11597 [3] NCCL INFO misc/socket.cc:68 (socketWait) -> 3
+38af56512508:11571:11597 [3] NCCL INFO misc/socket.cc:632 (ncclSocketSend) -> 3
+38af56512508:11568:11607 [0] NCCL INFO ncclOsSocketProgressOpt: abort called
+38af56512508:11571:11597 [3] NCCL INFO ncclOsSocketProgressOpt: abort called
+38af56512508:11568:11607 [0] NCCL INFO misc/socket.cc:707 (ncclSocketTryRecv) -> 3
+38af56512508:11571:11597 [3] NCCL INFO misc/socket.cc:51 (socketProgress) -> 3
+38af56512508:11571:11597 [3] NCCL INFO misc/socket.cc:68 (socketWait) -> 3
+38af56512508:11571:11597 [3] NCCL INFO misc/socket.cc:632 (ncclSocketSend) -> 3
+38af56512508:11571:11597 [3] NCCL INFO ncclOsSocketProgressOpt: abort called
+38af56512508:11571:11597 [3] NCCL INFO misc/socket.cc:51 (socketProgress) -> 3
+38af56512508:11571:11597 [3] NCCL INFO misc/socket.cc:68 (socketWait) -> 3
+38af56512508:11571:11597 [3] NCCL INFO misc/socket.cc:632 (ncclSocketSend) -> 3
+38af56512508:11570:11609 [2] NCCL INFO ncclOsSocketProgressOpt: abort called
+38af56512508:11570:11609 [2] NCCL INFO misc/socket.cc:707 (ncclSocketTryRecv) -> 3
+38af56512508:11571:11606 [3] NCCL INFO ncclOsSocketProgressOpt: abort called
+38af56512508:11571:11606 [3] NCCL INFO misc/socket.cc:707 (ncclSocketTryRecv) -> 3
+[rank0]:[E1120 10:26:56.218557011 ProcessGroupNCCL.cpp:802] [PG GUID 0(default_pg) Rank 0] Some NCCL operations have failed or timed out. Due to the asynchronous nature of CUDA kernels, subsequent GPU operations might run on corrupted/incomplete data.
+[rank0]:[E1120 10:26:56.218582229 ProcessGroupNCCL.cpp:816] [PG GUID 0(default_pg) Rank 0] To avoid data inconsistency, we are taking the entire process down.
+10:26:56 [rank 0] exiting with error: DistBackendError('NCCL communicator was aborted on rank 0. ')
+[rank0]:[E1120 10:26:56.219327603 ProcessGroupNCCL.cpp:2192] [PG ID 0 PG GUID 0(default_pg) Rank 0] Process group watchdog thread terminated with exception: [PG GUID 0(default_pg) Rank 0] Watchdog caught collective operation timeout: WorkNCCL(SeqNum=3157, OpType=ALLREDUCE, NumelIn=1049600, NumelOut=1049600, Timeout(ms)=180000) ran for 180030 milliseconds before timing out.
+Exception raised from checkTimeout at /__w/pytorch/pytorch/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:744 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x9d (0x77408ceb460d in /venv/lab/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: c10::DistError::DistError(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x72 (0x77408ceb55e2 in /venv/lab/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #2: c10::DistBackendError::DistBackendError(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x72 (0x77408ceb5712 in /venv/lab/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #3: c10d::ProcessGroupNCCL::WorkNCCL::checkTimeout(std::optional<std::chrono::duration<long, std::ratio<1l, 1000l> > >) + 0x2a7 (0x773fd5d2b847 in /venv/lab/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #4: c10d::ProcessGroupNCCL::Watchdog::runLoop() + 0x15b1 (0x773fd5d377e1 in /venv/lab/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #5: c10d::ProcessGroupNCCL::Watchdog::run() + 0x157 (0x773fd5d38a57 in /venv/lab/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xecdb4 (0x77405d66edb4 in /lib/x86_64-linux-gnu/libstdc++.so.6)
+frame #7: <unknown function> + 0x9cb64 (0x77408e3e8b64 in /lib/x86_64-linux-gnu/libc.so.6)
+frame #8: __clone + 0x44 (0x77408e475c84 in /lib/x86_64-linux-gnu/libc.so.6)
+
+terminate called after throwing an instance of 'c10::DistBackendError'
+  what():  [PG ID 0 PG GUID 0(default_pg) Rank 0] Process group watchdog thread terminated with exception: [PG GUID 0(default_pg) Rank 0] Watchdog caught collective operation timeout: WorkNCCL(SeqNum=3157, OpType=ALLREDUCE, NumelIn=1049600, NumelOut=1049600, Timeout(ms)=180000) ran for 180030 milliseconds before timing out.
+Exception raised from checkTimeout at /__w/pytorch/pytorch/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:744 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x9d (0x77408ceb460d in /venv/lab/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: c10::DistError::DistError(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x72 (0x77408ceb55e2 in /venv/lab/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #2: c10::DistBackendError::DistBackendError(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x72 (0x77408ceb5712 in /venv/lab/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #3: c10d::ProcessGroupNCCL::WorkNCCL::checkTimeout(std::optional<std::chrono::duration<long, std::ratio<1l, 1000l> > >) + 0x2a7 (0x773fd5d2b847 in /venv/lab/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #4: c10d::ProcessGroupNCCL::Watchdog::runLoop() + 0x15b1 (0x773fd5d377e1 in /venv/lab/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #5: c10d::ProcessGroupNCCL::Watchdog::run() + 0x157 (0x773fd5d38a57 in /venv/lab/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xecdb4 (0x77405d66edb4 in /lib/x86_64-linux-gnu/libstdc++.so.6)
+frame #7: <unknown function> + 0x9cb64 (0x77408e3e8b64 in /lib/x86_64-linux-gnu/libc.so.6)
+frame #8: __clone + 0x44 (0x77408e475c84 in /lib/x86_64-linux-gnu/libc.so.6)
+
+Exception raised from run at /__w/pytorch/pytorch/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:2198 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x9d (0x77408ceb460d in /venv/lab/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: c10::DistError::DistError(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x72 (0x77408ceb55e2 in /venv/lab/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #2: c10::DistBackendError::DistBackendError(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x72 (0x77408ceb5712 in /venv/lab/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #3: <unknown function> + 0x6cf968 (0x773fd5435968 in /venv/lab/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #4: <unknown function> + 0xecdb4 (0x77405d66edb4 in /lib/x86_64-linux-gnu/libstdc++.so.6)
+frame #5: <unknown function> + 0x9cb64 (0x77408e3e8b64 in /lib/x86_64-linux-gnu/libc.so.6)
+frame #6: __clone + 0x44 (0x77408e475c84 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank2]:[E1120 10:26:56.225081844 ProcessGroupNCCL.cpp:802] [PG GUID 0(default_pg) Rank 2] Some NCCL operations have failed or timed out. Due to the asynchronous nature of CUDA kernels, subsequent GPU operations might run on corrupted/incomplete data.
+[rank2]:[E1120 10:26:56.225116450 ProcessGroupNCCL.cpp:816] [PG GUID 0(default_pg) Rank 2] To avoid data inconsistency, we are taking the entire process down.
+10:26:56 [rank 2] exiting with error: DistBackendError('NCCL communicator was aborted on rank 2. ')
+[rank2]:[E1120 10:26:56.226502340 ProcessGroupNCCL.cpp:2192] [PG ID 0 PG GUID 0(default_pg) Rank 2] Process group watchdog thread terminated with exception: [PG GUID 0(default_pg) Rank 2] Watchdog caught collective operation timeout: WorkNCCL(SeqNum=3157, OpType=ALLREDUCE, NumelIn=1049600, NumelOut=1049600, Timeout(ms)=180000) ran for 180024 milliseconds before timing out.
+Exception raised from checkTimeout at /__w/pytorch/pytorch/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:744 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x9d (0x7dc8d155e60d in /venv/lab/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: c10::DistError::DistError(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x72 (0x7dc8d155f5e2 in /venv/lab/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #2: c10::DistBackendError::DistBackendError(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x72 (0x7dc8d155f712 in /venv/lab/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #3: c10d::ProcessGroupNCCL::WorkNCCL::checkTimeout(std::optional<std::chrono::duration<long, std::ratio<1l, 1000l> > >) + 0x2a7 (0x7dc81a92b847 in /venv/lab/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #4: c10d::ProcessGroupNCCL::Watchdog::runLoop() + 0x15b1 (0x7dc81a9377e1 in /venv/lab/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #5: c10d::ProcessGroupNCCL::Watchdog::run() + 0x157 (0x7dc81a938a57 in /venv/lab/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xecdb4 (0x7dc8a226edb4 in /lib/x86_64-linux-gnu/libstdc++.so.6)
+frame #7: <unknown function> + 0x9cb64 (0x7dc8d2f3fb64 in /lib/x86_64-linux-gnu/libc.so.6)
+frame #8: __clone + 0x44 (0x7dc8d2fccc84 in /lib/x86_64-linux-gnu/libc.so.6)
+
+terminate called after throwing an instance of 'c10::DistBackendError'
+  what():  [PG ID 0 PG GUID 0(default_pg) Rank 2] Process group watchdog thread terminated with exception: [PG GUID 0(default_pg) Rank 2] Watchdog caught collective operation timeout: WorkNCCL(SeqNum=3157, OpType=ALLREDUCE, NumelIn=1049600, NumelOut=1049600, Timeout(ms)=180000) ran for 180024 milliseconds before timing out.
+Exception raised from checkTimeout at /__w/pytorch/pytorch/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:744 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x9d (0x7dc8d155e60d in /venv/lab/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: c10::DistError::DistError(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x72 (0x7dc8d155f5e2 in /venv/lab/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #2: c10::DistBackendError::DistBackendError(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x72 (0x7dc8d155f712 in /venv/lab/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #3: c10d::ProcessGroupNCCL::WorkNCCL::checkTimeout(std::optional<std::chrono::duration<long, std::ratio<1l, 1000l> > >) + 0x2a7 (0x7dc81a92b847 in /venv/lab/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #4: c10d::ProcessGroupNCCL::Watchdog::runLoop() + 0x15b1 (0x7dc81a9377e1 in /venv/lab/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #5: c10d::ProcessGroupNCCL::Watchdog::run() + 0x157 (0x7dc81a938a57 in /venv/lab/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xecdb4 (0x7dc8a226edb4 in /lib/x86_64-linux-gnu/libstdc++.so.6)
+frame #7: <unknown function> + 0x9cb64 (0x7dc8d2f3fb64 in /lib/x86_64-linux-gnu/libc.so.6)
+frame #8: __clone + 0x44 (0x7dc8d2fccc84 in /lib/x86_64-linux-gnu/libc.so.6)
+
+Exception raised from run at /__w/pytorch/pytorch/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:2198 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x9d (0x7dc8d155e60d in /venv/lab/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: c10::DistError::DistError(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x72 (0x7dc8d155f5e2 in /venv/lab/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #2: c10::DistBackendError::DistBackendError(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x72 (0x7dc8d155f712 in /venv/lab/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #3: <unknown function> + 0x6cf968 (0x7dc81a035968 in /venv/lab/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #4: <unknown function> + 0xecdb4 (0x7dc8a226edb4 in /lib/x86_64-linux-gnu/libstdc++.so.6)
+frame #5: <unknown function> + 0x9cb64 (0x7dc8d2f3fb64 in /lib/x86_64-linux-gnu/libc.so.6)
+frame #6: __clone + 0x44 (0x7dc8d2fccc84 in /lib/x86_64-linux-gnu/libc.so.6)
+
+38af56512508:11569:11595 [1] NCCL INFO ncclOsSocketProgressOpt: abort called
+38af56512508:11569:11595 [1] NCCL INFO misc/socket.cc:51 (socketProgress) -> 3
+38af56512508:11569:11595 [1] NCCL INFO misc/socket.cc:68 (socketWait) -> 3
+38af56512508:11569:11595 [1] NCCL INFO misc/socket.cc:632 (ncclSocketSend) -> 3
+38af56512508:11569:11595 [1] NCCL INFO ncclOsSocketProgressOpt: abort called
+38af56512508:11569:11595 [1] NCCL INFO misc/socket.cc:51 (socketProgress) -> 3
+38af56512508:11569:11595 [1] NCCL INFO misc/socket.cc:68 (socketWait) -> 3
+38af56512508:11569:11595 [1] NCCL INFO misc/socket.cc:632 (ncclSocketSend) -> 3
+38af56512508:11569:11608 [1] NCCL INFO ncclOsSocketProgressOpt: abort called
+38af56512508:11569:11608 [1] NCCL INFO misc/socket.cc:707 (ncclSocketTryRecv) -> 3
+38af56512508:11569:11595 [1] NCCL INFO ncclOsSocketProgressOpt: abort called
+38af56512508:11569:11595 [1] NCCL INFO misc/socket.cc:51 (socketProgress) -> 3
+38af56512508:11569:11595 [1] NCCL INFO misc/socket.cc:68 (socketWait) -> 3
+38af56512508:11569:11595 [1] NCCL INFO misc/socket.cc:632 (ncclSocketSend) -> 3
+10:26:56 [rank 1] step 1050 loss 0.38399 step_time 240202 ms
+W1120 10:26:56.542000 11499 torch/distributed/elastic/multiprocessing/api.py:1028] Sending process 11569 closing signal SIGTERM
+W1120 10:26:56.545000 11499 torch/distributed/elastic/multiprocessing/api.py:1028] Sending process 11571 closing signal SIGTERM
+E1120 10:26:56.909000 11499 torch/distributed/elastic/multiprocessing/api.py:1002] failed (exitcode: -6) local_rank: 0 (pid: 11568) of binary: /venv/lab/bin/python
+10:26:59 [rank 2] world=4 node=38af56512508 pod=38af56512508 gpu=GPU-340fe3aa-b6a5-2c4a-f4ed-f844cdbcf8c2 backend=nccl attempt=1
+10:26:59 [rank 1] world=4 node=38af56512508 pod=38af56512508 gpu=GPU-eea9343d-8510-ccab-7430-b8b2790e46f5 backend=nccl attempt=1
+10:26:59 [rank 0] world=4 node=38af56512508 pod=38af56512508 gpu=GPU-fd7d192a-6ac3-ae3c-0105-6d66ffafd645 backend=nccl attempt=1
+10:26:59 [rank 3] world=4 node=38af56512508 pod=38af56512508 gpu=GPU-808df975-5fbc-99f8-d1fe-b72a9d08c85f backend=nccl attempt=1
+38af56512508:12090:12090 [0] NCCL INFO ncclOsDlopen(libnccl-env.so) failed: libnccl-env.so: cannot open shared object file: No such file or directory
+38af56512508:12090:12090 [0] NCCL INFO ENV/Plugin: Could not find: libnccl-env.so
+38af56512508:12090:12090 [0] NCCL INFO cudaDriverVersion 13020
+38af56512508:12090:12090 [0] NCCL INFO NCCL version 2.30.7+cuda13.3
+38af56512508:12090:12090 [0] NCCL INFO NCCL git version HEAD a5187fa2e
+38af56512508:12091:12091 [1] NCCL INFO ncclOsDlopen(libnccl-env.so) failed: libnccl-env.so: cannot open shared object file: No such file or directory
+38af56512508:12091:12091 [1] NCCL INFO ENV/Plugin: Could not find: libnccl-env.so
+38af56512508:12091:12091 [1] NCCL INFO cudaDriverVersion 13020
+38af56512508:12092:12092 [2] NCCL INFO ncclOsDlopen(libnccl-env.so) failed: libnccl-env.so: cannot open shared object file: No such file or directory
+38af56512508:12092:12092 [2] NCCL INFO ENV/Plugin: Could not find: libnccl-env.so
+38af56512508:12092:12092 [2] NCCL INFO cudaDriverVersion 13020
+38af56512508:12093:12093 [3] NCCL INFO ncclOsDlopen(libnccl-env.so) failed: libnccl-env.so: cannot open shared object file: No such file or directory
+38af56512508:12093:12093 [3] NCCL INFO ENV/Plugin: Could not find: libnccl-env.so
+38af56512508:12093:12093 [3] NCCL INFO cudaDriverVersion 13020
+38af56512508:12091:12091 [1] NCCL INFO NCCL version 2.30.7+cuda13.3
+38af56512508:12091:12091 [1] NCCL INFO NCCL git version HEAD a5187fa2e
+38af56512508:12093:12093 [3] NCCL INFO NCCL version 2.30.7+cuda13.3
+38af56512508:12093:12093 [3] NCCL INFO NCCL git version HEAD a5187fa2e
+38af56512508:12092:12092 [2] NCCL INFO NCCL version 2.30.7+cuda13.3
+38af56512508:12092:12092 [2] NCCL INFO NCCL git version HEAD a5187fa2e
+38af56512508:12090:12090 [0] NCCL INFO ncclOsDlopen(libnccl-net.so) failed: libnccl-net.so: cannot open shared object file: No such file or directory
+38af56512508:12090:12090 [0] NCCL INFO NET/Plugin: Could not find: libnccl-net.so
+38af56512508:12090:12090 [0] NCCL INFO Count not open libibverbs.so
+38af56512508:12093:12093 [3] NCCL INFO ncclOsDlopen(libnccl-net.so) failed: libnccl-net.so: cannot open shared object file: No such file or directory
+38af56512508:12093:12093 [3] NCCL INFO NET/Plugin: Could not find: libnccl-net.so
+38af56512508:12093:12093 [3] NCCL INFO Count not open libibverbs.so
+38af56512508:12090:12090 [0] NCCL INFO dlvsym failed on mlx5dv_get_data_direct_sysfs_path - /lib/x86_64-linux-gnu/libmlx5.so.1: undefined symbol: mlx5dv_get_data_direct_sysfs_path, version MLX5_1.25 version MLX5_1.25
+38af56512508:12090:12090 [0] NCCL INFO dlvsym failed on mlx5dv_reg_dmabuf_mr - /lib/x86_64-linux-gnu/libmlx5.so.1: undefined symbol: mlx5dv_reg_dmabuf_mr, version MLX5_1.25 version MLX5_1.25
+38af56512508:12090:12090 [0] NCCL INFO NET/IB : No device found.
+38af56512508:12090:12090 [0] NCCL INFO NET/IB : Using [RO]; OOB eth0:172.17.0.3<0>
+38af56512508:12090:12090 [0] NCCL INFO Failed to initialize NET plugin IB
+38af56512508:12091:12091 [1] NCCL INFO ncclOsDlopen(libnccl-net.so) failed: libnccl-net.so: cannot open shared object file: No such file or directory
+38af56512508:12091:12091 [1] NCCL INFO NET/Plugin: Could not find: libnccl-net.so
+38af56512508:12091:12091 [1] NCCL INFO Count not open libibverbs.so
+38af56512508:12090:12090 [0] NCCL INFO NET/Socket : Using [0]eth0:172.17.0.3<0>
+38af56512508:12090:12090 [0] NCCL INFO Initialized NET plugin Socket
+38af56512508:12093:12093 [3] NCCL INFO dlvsym failed on mlx5dv_get_data_direct_sysfs_path - /lib/x86_64-linux-gnu/libmlx5.so.1: 38af56512508:12090:12090 [0] NCCL INFO Assigned NET plugin Socket to comm
+undefined symbol: mlx5dv_get_data_direct_sysfs_path, version MLX5_1.25 version MLX5_1.25
+38af56512508:12093:12093 [3] NCCL INFO dlvsym failed on mlx5dv_reg_dmabuf_mr - /lib/x86_64-linux-gnu/libmlx5.so.1: undefined symbol: mlx5dv_reg_dmabuf_mr, version MLX5_1.25 version MLX5_1.25
+38af56512508:12090:12090 [0] NCCL INFO ncclOsDlopen(libnccl-rma.so) failed: libnccl-rma.so: cannot open shared object file: No such file or directory
+38af56512508:12090:12090 [0] NCCL INFO RMA/Plugin: Could not find: libnccl-rma.so
+38af56512508:12090:12090 [0] NCCL INFO RMA/Plugin: Failed to load external plugin libnccl-rma.so, dlHandle: (nil), ncclRma: (nil)
+38af56512508:12090:12090 [0] NCCL INFO RMA/Plugin: Failed to initialize any plugin
+38af56512508:12090:12090 [0] NCCL INFO ncclOsDlopen(libnccl-gin.so) failed: libnccl-gin.so: cannot open shared object file: No such file or directory
+38af56512508:12090:12090 [0] NCCL INFO GIN/Plugin: Could not find: libnccl-gin.so
+38af56512508:12090:12090 [0] NCCL INFO GIN/Plugin: Failed to load external plugin libnccl-gin.so, dlHandle: (nil), ncclGin: (nil)
+38af56512508:12090:12090 [0] NCCL INFO GIN/Plugin: Failed to initialize any GIN plugin
+38af56512508:12090:12090 [0] NCCL INFO Using network Socket
+38af56512508:12090:12090 [0] NCCL INFO Loaded NVML from libnvidia-ml.so.1
+38af56512508:12093:12093 [3] NCCL INFO NET/IB : No device found.
+38af56512508:12093:12093 [3] NCCL INFO NET/IB : Using [RO]; OOB eth0:172.17.0.3<0>
+38af56512508:12093:12093 [3] NCCL INFO Failed to initialize NET plugin IB
+38af56512508:12093:12093 [3] NCCL INFO NET/Socket : Using [0]eth0:172.17.0.3<0>
+38af56512508:12093:12093 [3] NCCL INFO Initialized NET plugin Socket
+38af56512508:12091:12091 [1] NCCL INFO dlvsym failed on mlx5dv_get_data_direct_sysfs_path - /lib/x86_64-linux-gnu/libmlx5.so.1: undefined symbol: mlx5dv_get_data_direct_sysfs_path, version MLX5_1.25 version MLX5_1.25
+38af56512508:12091:12091 [1] NCCL INFO dlvsym failed on mlx5dv_reg_dmabuf_mr - /lib/x86_64-linux-gnu/libmlx5.so.1: undefined symbol: mlx5dv_reg_dmabuf_mr, version MLX5_1.25 version MLX5_1.25
+38af56512508:12093:12093 [3] NCCL INFO Assigned NET plugin Socket to comm
+38af56512508:12093:12093 [3] NCCL INFO ncclOsDlopen(libnccl-rma.so) failed: libnccl-rma.so: cannot open shared object file: No such file or directory
+38af56512508:12093:12093 [3] NCCL INFO RMA/Plugin: Could not find: libnccl-rma.so
+38af56512508:12093:12093 [3] NCCL INFO RMA/Plugin: Failed to load external plugin libnccl-rma.so, dlHandle: (nil), ncclRma: (nil)
+38af56512508:12093:12093 [3] NCCL INFO RMA/Plugin: Failed to initialize any plugin
+38af56512508:12093:12093 [3] NCCL INFO ncclOsDlopen(libnccl-gin.so) failed: libnccl-gin.so: cannot open shared object file: No such file or directory
+38af56512508:12093:12093 [3] NCCL INFO GIN/Plugin: Could not find: libnccl-gin.so
+38af56512508:12093:12093 [3] NCCL INFO GIN/Plugin: Failed to load external plugin libnccl-gin.so, dlHandle: (nil), ncclGin: (nil)
+38af56512508:12093:12093 [3] NCCL INFO GIN/Plugin: Failed to initialize any GIN plugin
+38af56512508:12093:12093 [3] NCCL INFO Using network Socket
+38af56512508:12093:12093 [3] NCCL INFO Loaded NVML from libnvidia-ml.so.1
+38af56512508:12091:12091 [1] NCCL INFO NET/IB : No device found.
+38af56512508:12091:12091 [1] NCCL INFO NET/IB : Using [RO]; OOB eth0:172.17.0.3<0>
+38af56512508:12091:12091 [1] NCCL INFO Failed to initialize NET plugin IB
+38af56512508:12091:12091 [1] NCCL INFO NET/Socket : Using [0]eth0:172.17.0.3<0>
+38af56512508:12091:12091 [1] NCCL INFO Initialized NET plugin Socket
+38af56512508:12091:12091 [1] NCCL INFO Assigned NET plugin Socket to comm
+38af56512508:12091:12091 [1] NCCL INFO ncclOsDlopen(libnccl-rma.so) failed: libnccl-rma.so: cannot open shared object file: No such file or directory
+38af56512508:12091:12091 [1] NCCL INFO RMA/Plugin: Could not find: libnccl-rma.so
+38af56512508:12091:12091 [1] NCCL INFO RMA/Plugin: Failed to load external plugin libnccl-rma.so, dlHandle: (nil), ncclRma: (nil)
+38af56512508:12091:12091 [1] NCCL INFO RMA/Plugin: Failed to initialize any plugin
+38af56512508:12091:12091 [1] NCCL INFO ncclOsDlopen(libnccl-gin.so) failed: libnccl-gin.so: cannot open shared object file: No such file or directory
+38af56512508:12091:12091 [1] NCCL INFO GIN/Plugin: Could not find: libnccl-gin.so
+38af56512508:12091:12091 [1] NCCL INFO GIN/Plugin: Failed to load external plugin libnccl-gin.so, dlHandle: (nil), ncclGin: (nil)
+38af56512508:12091:12091 [1] NCCL INFO GIN/Plugin: Failed to initialize any GIN plugin
+38af56512508:12091:12091 [1] NCCL INFO Using network Socket
+38af56512508:12091:12091 [1] NCCL INFO Loaded NVML from libnvidia-ml.so.1
+38af56512508:12092:12092 [2] NCCL INFO ncclOsDlopen(libnccl-net.so) failed: libnccl-net.so: cannot open shared object file: No such file or directory
+38af56512508:12092:12092 [2] NCCL INFO NET/Plugin: Could not find: libnccl-net.so
+38af56512508:12092:12092 [2] NCCL INFO Count not open libibverbs.so
+38af56512508:12092:12092 [2] NCCL INFO dlvsym failed on mlx5dv_get_data_direct_sysfs_path - /lib/x86_64-linux-gnu/libmlx5.so.1: undefined symbol: mlx5dv_get_data_direct_sysfs_path, version MLX5_1.25 version MLX5_1.25
+38af56512508:12092:12092 [2] NCCL INFO dlvsym failed on mlx5dv_reg_dmabuf_mr - /lib/x86_64-linux-gnu/libmlx5.so.1: undefined symbol: mlx5dv_reg_dmabuf_mr, version MLX5_1.25 version MLX5_1.25
+38af56512508:12092:12092 [2] NCCL INFO NET/IB : No device found.
+38af56512508:12092:12092 [2] NCCL INFO NET/IB : Using [RO]; OOB eth0:172.17.0.3<0>
+38af56512508:12092:12092 [2] NCCL INFO Failed to initialize NET plugin IB
+38af56512508:12092:12092 [2] NCCL INFO NET/Socket : Using [0]eth0:172.17.0.3<0>
+38af56512508:12092:12092 [2] NCCL INFO Initialized NET plugin Socket
+38af56512508:12092:12092 [2] NCCL INFO Assigned NET plugin Socket to comm
+38af56512508:12092:12092 [2] NCCL INFO ncclOsDlopen(libnccl-rma.so) failed: libnccl-rma.so: cannot open shared object file: No such file or directory
+38af56512508:12092:12092 [2] NCCL INFO RMA/Plugin: Could not find: libnccl-rma.so
+38af56512508:12092:12092 [2] NCCL INFO RMA/Plugin: Failed to load external plugin libnccl-rma.so, dlHandle: (nil), ncclRma: (nil)
+38af56512508:12092:12092 [2] NCCL INFO RMA/Plugin: Failed to initialize any plugin
+38af56512508:12092:12092 [2] NCCL INFO ncclOsDlopen(libnccl-gin.so) failed: libnccl-gin.so: cannot open shared object file: No such file or directory
+38af56512508:12092:12092 [2] NCCL INFO GIN/Plugin: Could not find: libnccl-gin.so
+38af56512508:12092:12092 [2] NCCL INFO GIN/Plugin: Failed to load external plugin libnccl-gin.so, dlHandle: (nil), ncclGin: (nil)
+38af56512508:12092:12092 [2] NCCL INFO GIN/Plugin: Failed to initialize any GIN plugin
+38af56512508:12092:12092 [2] NCCL INFO Using network Socket
+38af56512508:12092:12092 [2] NCCL INFO Loaded NVML from libnvidia-ml.so.1
+38af56512508:12090:12090 [0] NCCL INFO [Rank 0] ncclCommInitRankConfig comm 0x38f33c00 rank 0 nranks 4 cudaDev 0 nvmlDev 0 busId 1000 commId 0x39f83e8db51a676 - Init START
+38af56512508:12091:12091 [1] NCCL INFO [Rank 1] ncclCommInitRankConfig comm 0x3dc74890 rank 1 nranks 4 cudaDev 1 nvmlDev 1 busId 22000 commId 0x39f83e8db51a676 - Init START
+38af56512508:12093:12093 [3] NCCL INFO [Rank 3] ncclCommInitRankConfig comm 0x2b8d79a0 rank 3 nranks 4 cudaDev 3 nvmlDev 3 busId 61000 commId 0x39f83e8db51a676 - Init START
+38af56512508:12090:12090 [0] NCCL INFO RAS client listening socket at ::1<28028>
+38af56512508:12092:12092 [2] NCCL INFO [Rank 2] ncclCommInitRankConfig comm 0x442117d0 rank 2 nranks 4 cudaDev 2 nvmlDev 2 busId 41000 commId 0x39f83e8db51a676 - Init START
+38af56512508:12091:12091 [1] NCCL INFO RAS client listening socket at ::1<28028>
+38af56512508:12092:12092 [2] NCCL INFO RAS client listening socket at ::1<28028>
+38af56512508:12093:12093 [3] NCCL INFO RAS client listening socket at ::1<28028>
+38af56512508:12092:12092 [2] NCCL INFO NET/Socket : GPU Direct RDMA Disabled for HCA 0 'eth0'
+38af56512508:12090:12090 [0] NCCL INFO NET/Socket : GPU Direct RDMA Disabled for HCA 0 'eth0'
+38af56512508:12091:12091 [1] NCCL INFO NET/Socket : GPU Direct RDMA Disabled for HCA 0 'eth0'
+38af56512508:12093:12093 [3] NCCL INFO NET/Socket : GPU Direct RDMA Disabled for HCA 0 'eth0'
+38af56512508:12091:12091 [1] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 1 is 0-63. (GPU affinity = 0-63 ; CPU affinity = 0-127).
+38af56512508:12091:12091 [1] NCCL INFO NVLS multicast support is not available on dev 1
+38af56512508:12093:12093 [3] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 3 is 0-63. (GPU affinity = 0-63 ; CPU affinity = 0-127).
+38af56512508:12093:12093 [3] NCCL INFO NVLS multicast support is not available on dev 3
+38af56512508:12091:12091 [1] NCCL INFO Rank 1: 1 Net devices
+38af56512508:12091:12091 [1] NCCL INFO Rank 1: 0 CollNet devices
+38af56512508:12093:12093 [3] NCCL INFO Rank 3: 1 Net devices
+38af56512508:12093:12093 [3] NCCL INFO Rank 3: 0 CollNet devices
+38af56512508:12092:12092 [2] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 2 is 0-63. (GPU affinity = 0-63 ; CPU affinity = 0-127).
+38af56512508:12092:12092 [2] NCCL INFO NVLS multicast support is not available on dev 2
+38af56512508:12090:12090 [0] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 0 is 0-63. (GPU affinity = 0-63 ; CPU affinity = 0-127).
+38af56512508:12090:12090 [0] NCCL INFO NVLS multicast support is not available on dev 0
+38af56512508:12090:12090 [0] NCCL INFO Rank 0: 1 Net devices
+38af56512508:12090:12090 [0] NCCL INFO Rank 0: 0 CollNet devices
+38af56512508:12092:12092 [2] NCCL INFO Rank 2: 1 Net devices
+38af56512508:12092:12092 [2] NCCL INFO Rank 2: 0 CollNet devices
+38af56512508:12090:12090 [0] NCCL INFO Local Net device counts across ranks: min 1 max 1
+38af56512508:12090:12090 [0] NCCL INFO Local CollNet device counts across ranks: min 0 max 0
+38af56512508:12093:12093 [3] NCCL INFO comm 0x2b8d79a0 rank 3 nRanks 4 nNodes 1 localRanks 4 localRank 3 MNNVL 0
+38af56512508:12091:12091 [1] NCCL INFO comm 0x3dc74890 rank 1 nRanks 4 nNodes 1 localRanks 4 localRank 1 MNNVL 0
+38af56512508:12092:12092 [2] NCCL INFO comm 0x442117d0 rank 2 nRanks 4 nNodes 1 localRanks 4 localRank 2 MNNVL 0
+38af56512508:12090:12090 [0] NCCL INFO comm 0x38f33c00 rank 0 nRanks 4 nNodes 1 localRanks 4 localRank 0 MNNVL 0
+38af56512508:12090:12090 [0] NCCL INFO Channel 00/04 : 0 1 2 3
+38af56512508:12092:12092 [2] NCCL INFO Trees [0] 3/-1/-1->2->1 [1] 3/-1/-1->2->1 [2] 3/-1/-1->2->1 [3] 3/-1/-1->2->1
+38af56512508:12090:12090 [0] NCCL INFO Channel 01/04 : 0 1 2 3
+38af56512508:12093:12093 [3] NCCL INFO Trees [0] -1/-1/-1->3->2 [1] -1/-1/-1->3->2 [2] -1/-1/-1->3->2 [3] -1/-1/-1->3->2
+38af56512508:12092:12092 [2] NCCL INFO P2P Chunksize set to 131072
+38af56512508:12090:12090 [0] NCCL INFO Channel 02/04 : 0 1 2 3
+38af56512508:12090:12090 [0] NCCL INFO Channel 03/04 : 0 1 2 3
+38af56512508:12093:12093 [3] NCCL INFO P2P Chunksize set to 131072
+38af56512508:12091:12091 [1] NCCL INFO Trees [0] 2/-1/-1->1->0 [1] 2/-1/-1->1->0 [2] 2/-1/-1->1->0 [3] 2/-1/-1->1->0
+38af56512508:12090:12090 [0] NCCL INFO Trees [0] 1/-1/-1->0->-1 [1] 1/-1/-1->0->-1 [2] 1/-1/-1->0->-1 [3] 1/-1/-1->0->-1
+38af56512508:12091:12091 [1] NCCL INFO P2P Chunksize set to 131072
+38af56512508:12090:12090 [0] NCCL INFO P2P Chunksize set to 131072
+38af56512508:12092:12092 [2] NCCL INFO ncclOsDlopen(libnccl-profiler.so) failed: libnccl-profiler.so: cannot open shared object file: No such file or directory
+38af56512508:12092:12092 [2] NCCL INFO PROFILER/Plugin: Could not find: libnccl-profiler.so
+38af56512508:12092:12092 [2] NCCL INFO Check P2P Type isAllDirectP2p 0 directMode 0 isAllCudaP2p 1
+38af56512508:12091:12091 [1] NCCL INFO ncclOsDlopen(libnccl-profiler.so) failed: libnccl-profiler.so: cannot open shared object 38af56512508:12090:12090 [0] NCCL INFO ncclOsDlopen(libnccl-profiler.so) failed: libnccl-profiler.so: cannot open shared object file: No such file or directory
+file: No such file or directory
+38af56512508:12091:12091 [1] NCCL INFO PROFILER/Plugin: Could not find: libnccl-profiler.so
+38af56512508:12090:12090 [0] NCCL INFO PROFILER/Plugin: Could not find: libnccl-profiler.so
+38af56512508:12091:12091 [1] NCCL INFO Check P2P Type isAllDirectP2p 0 directMode 0 isAllCudaP2p 1
+38af56512508:12090:12090 [0] NCCL INFO Check P2P Type isAllDirectP2p 0 directMode 0 isAllCudaP2p 1
+38af56512508:12093:12093 [3] NCCL INFO ncclOsDlopen(libnccl-profiler.so) failed: libnccl-profiler.so: cannot open shared object file: No such file or directory
+38af56512508:12093:12093 [3] NCCL INFO PROFILER/Plugin: Could not find: libnccl-profiler.so
+38af56512508:12093:12093 [3] NCCL INFO Check P2P Type isAllDirectP2p 0 directMode 0 isAllCudaP2p 1
+38af56512508:12091:12132 [0] NCCL INFO [Proxy Service] Device 1 CPU core 2
+38af56512508:12091:12132 [1] NCCL INFO proxy listening socket at 172.17.0.3<49103>
+38af56512508:12091:12134 [0] NCCL INFO [Proxy Service UDS] Device 1 CPU core 17
+38af56512508:12090:12136 [0] NCCL INFO [Proxy Service UDS] Device 0 CPU core 59
+38af56512508:12093:12133 [0] NCCL INFO [Proxy Service] Device 3 CPU core 34
+38af56512508:12092:12131 [0] NCCL INFO [Proxy Service] Device 2 CPU core 38
+38af56512508:12093:12137 [0] NCCL INFO [Proxy Service UDS] Device 3 CPU core 42
+38af56512508:12092:12135 [0] NCCL INFO [Proxy Service UDS] Device 2 CPU core 27
+38af56512508:12093:12133 [3] NCCL INFO proxy listening socket at 172.17.0.3<56941>
+38af56512508:12092:12131 [2] NCCL INFO proxy listening socket at 172.17.0.3<38725>
+38af56512508:12090:12130 [0] NCCL INFO [Proxy Service] Device 0 CPU core 33
+38af56512508:12090:12130 [0] NCCL INFO proxy listening socket at 172.17.0.3<45339>
+38af56512508:12093:12093 [3] NCCL INFO ncclOsDlopen(libnccl-tuner.so) failed: libnccl-tuner.so: cannot open shared object file: No such file or directory
+38af56512508:12093:12093 [3] NCCL INFO TUNER/Plugin: Could not find: libnccl-tuner.so
+38af56512508:12093:12093 [3] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512
+38af56512508:12093:12093 [3] NCCL INFO 4 coll channels, 4 collnet channels, 0 nvls channels, 4 p2p channels, 2 p2p channels per peer
+38af56512508:12090:12090 [0] NCCL INFO ncclOsDlopen(libnccl-tuner.so) failed: libnccl-tuner.so: cannot open shared object file: No such file or directory
+38af56512508:12090:12090 [0] NCCL INFO TUNER/Plugin: Could not find: libnccl-tuner.so
+38af56512508:12090:12090 [0] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512
+38af56512508:12090:12090 [0] NCCL INFO 4 coll channels, 4 collnet channels, 0 nvls channels, 4 p2p channels, 2 p2p channels per peer
+38af56512508:12092:12092 [2] NCCL INFO ncclOsDlopen(libnccl-tuner.so) failed: libnccl-tuner.so: cannot open shared object file: No such file or directory
+38af56512508:12092:12092 [2] NCCL INFO TUNER/Plugin: Could not find: libnccl-tuner.so
+38af56512508:12092:12092 [2] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512
+38af56512508:12092:12092 [2] NCCL INFO 4 coll channels, 4 collnet channels, 0 nvls channels, 4 p2p channels, 2 p2p channels per peer
+38af56512508:12091:12091 [1] NCCL INFO ncclOsDlopen(libnccl-tuner.so) failed: libnccl-tuner.so: cannot open shared object file: No such file or directory
+38af56512508:12091:12091 [1] NCCL INFO TUNER/Plugin: Could not find: libnccl-tuner.so
+38af56512508:12091:12091 [1] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512
+38af56512508:12091:12091 [1] NCCL INFO 4 coll channels, 4 collnet channels, 0 nvls channels, 4 p2p channels, 2 p2p channels per peer
+38af56512508:12090:12090 [0] NCCL INFO CC Off, workFifoBytes 1048576
+38af56512508:12091:12091 [1] NCCL INFO ncclCommInitRankConfig comm 0x3dc74890 rank 1 nranks 4 cudaDev 1 nvmlDev 1 busId 22000 commId 0x39f83e8db51a676 - Init COMPLETE
+38af56512508:12091:12091 [1] NCCL INFO Init timings - ncclCommInitRankConfig: rank 1 nranks 4 total 0.35 (kernels 0.21, alloc 0.06, bootstrap 0.02, allgathers 0.00, topo 0.05, graphs 0.00, connections 0.01, rest 0.00)
+38af56512508:12093:12093 [3] NCCL INFO ncclCommInitRankConfig comm 0x2b8d79a0 rank 3 nranks 4 cudaDev 3 nvmlDev 3 busId 61000 commId 0x39f83e8db51a676 - Init COMPLETE
+38af56512508:12093:12093 [3] NCCL INFO Init timings - ncclCommInitRankConfig: rank 3 nranks 4 total 0.35 (kernels 0.21, alloc 0.06, bootstrap 0.02, allgathers 0.00, topo 0.05, graphs 0.00, connections 0.01, rest 0.00)
+38af56512508:12090:12090 [0] NCCL INFO ncclCommInitRankConfig comm 0x38f33c00 rank 0 nranks 4 cudaDev 0 nvmlDev 0 busId 1000 commId 0x39f83e8db51a676 - Init COMPLETE
+38af56512508:12090:12090 [0] NCCL INFO Init timings - ncclCommInitRankConfig: rank 0 nranks 4 total 0.35 (kernels 0.21, alloc 0.05, bootstrap 0.03, allgathers 0.00, topo 0.05, graphs 0.00, connections 0.01, rest 0.00)
+38af56512508:12092:12092 [2] NCCL INFO ncclCommInitRankConfig comm 0x442117d0 rank 2 nranks 4 cudaDev 2 nvmlDev 2 busId 41000 commId 0x39f83e8db51a676 - Init COMPLETE
+38af56512508:12092:12092 [2] NCCL INFO Init timings - ncclCommInitRankConfig: rank 2 nranks 4 total 0.35 (kernels 0.22, alloc 0.06, bootstrap 0.00, allgathers 0.00, topo 0.05, graphs 0.00, connections 0.01, rest 0.00)
+[W1120 10:27:00.831338513 Utils.hpp:137] Warning: Environment variable TORCH_NCCL_TRACE_BUFFER_SIZE is deprecated; use TORCH_FR_BUFFER_SIZE instead (function operator())
+[W1120 10:27:00.831420208 Utils.hpp:137] Warning: Environment variable TORCH_NCCL_TRACE_BUFFER_SIZE is deprecated; use TORCH_FR_BUFFER_SIZE instead (function operator())
+[W1120 10:27:00.831481975 Utils.hpp:137] Warning: Environment variable TORCH_NCCL_TRACE_BUFFER_SIZE is deprecated; use TORCH_FR_BUFFER_SIZE instead (function operator())
+10:27:00 [rank 0] process group up (collective timeout 180s)
+[W1120 10:27:00.831727311 Utils.hpp:137] Warning: Environment variable TORCH_NCCL_TRACE_BUFFER_SIZE is deprecated; use TORCH_FR_BUFFER_SIZE instead (function operator())
+10:27:00 [rank 1] process group up (collective timeout 180s)
+10:27:00 [rank 3] process group up (collective timeout 180s)
+10:27:00 [rank 2] process group up (collective timeout 180s)
+38af56512508:12091:12091 [1] NCCL INFO Symmetric VA size=40GB
+38af56512508:12091:12091 [1] NCCL INFO Channel 00 : 1[1] -> 2[2] via SHM/direct
+38af56512508:12091:12091 [1] NCCL INFO Channel 01 : 1[1] -> 2[2] via SHM/direct
+38af56512508:12091:12091 [1] NCCL INFO Channel 02 : 1[1] -> 2[2] via SHM/direct
+38af56512508:12091:12091 [1] NCCL INFO Channel 03 : 1[1] -> 2[2] via SHM/direct
+38af56512508:12093:12093 [3] NCCL INFO Symmetric VA size=40GB
+38af56512508:12093:12093 [3] NCCL INFO Channel 00 : 3[3] -> 0[0] via SHM/direct
+38af56512508:12093:12093 [3] NCCL INFO Channel 01 : 3[3] -> 0[0] via SHM/direct
+38af56512508:12093:12093 [3] NCCL INFO Channel 02 : 3[3] -> 0[0] via SHM/direct
+38af56512508:12093:12093 [3] NCCL INFO Channel 03 : 3[3] -> 0[0] via SHM/direct
+38af56512508:12090:12090 [0] NCCL INFO Symmetric VA size=40GB
+38af56512508:12092:12092 [2] NCCL INFO Symmetric VA size=40GB
+38af56512508:12090:12090 [0] NCCL INFO Channel 00 : 0[0] -> 1[1] via SHM/direct
+38af56512508:12090:12090 [0] NCCL INFO Channel 01 : 0[0] -> 1[1] via SHM/direct
+38af56512508:12090:12090 [0] NCCL INFO Channel 02 : 0[0] -> 1[1] via SHM/direct
+38af56512508:12092:12092 [2] NCCL INFO Channel 00 : 2[2] -> 3[3] via SHM/direct
+38af56512508:12090:12090 [0] NCCL INFO Channel 03 : 0[0] -> 1[1] via SHM/direct
+38af56512508:12092:12092 [2] NCCL INFO Channel 01 : 2[2] -> 3[3] via SHM/direct
+38af56512508:12092:12092 [2] NCCL INFO Channel 02 : 2[2] -> 3[3] via SHM/direct
+38af56512508:12092:12092 [2] NCCL INFO Channel 03 : 2[2] -> 3[3] via SHM/direct
+38af56512508:12090:12090 [0] NCCL INFO Connected all rings, use ring PXN 0 GDR 1
+38af56512508:12093:12093 [3] NCCL INFO Connected all rings, use ring PXN 0 GDR 1
+38af56512508:12092:12092 [2] NCCL INFO Connected all rings, use ring PXN 0 GDR 1
+38af56512508:12091:12091 [1] NCCL INFO Connected all rings, use ring PXN 0 GDR 1
+10:27:02 [rank 0] resumed from local checkpoint step 1000
+10:27:02 [rank 1] resumed from local checkpoint step 1000
+10:27:02 [rank 3] resumed from local checkpoint step 1000
+10:27:02 [rank 2] resumed from local checkpoint step 1000
+10:27:02 [rank 3] step 1000 loss 0.38371 step_time 407 ms
+10:27:02 [rank 2] step 1000 loss 0.38366 step_time 406 ms
+10:27:02 [rank 0] step 1000 loss 0.38370 step_time 411 ms
+10:27:02 [rank 1] step 1000 loss 0.38368 step_time 413 ms
+10:27:08 [rank 3] step 1050 loss 0.38400 step_time 118 ms
+10:27:08 [rank 2] step 1050 loss 0.38393 step_time 118 ms
+10:27:08 [rank 0] step 1050 loss 0.38387 step_time 118 ms
+10:27:08 [rank 1] step 1050 loss 0.38399 step_time 118 ms
+10:27:14 [rank 1] step 1100 loss 0.38177 step_time 127 ms
+10:27:14 [rank 3] step 1100 loss 0.38175 step_time 117 ms
+10:27:14 [rank 0] step 1100 loss 0.38170 step_time 126 ms10:27:14 [rank 2] step 1100 loss 0.38161 step_time 117 ms
+
+10:27:20 [rank 1] step 1150 loss 0.38133 step_time 119 ms
+10:27:20 [rank 0] step 1150 loss 0.38132 step_time 119 ms
+10:27:20 [rank 3] step 1150 loss 0.38133 step_time 119 ms
+10:27:20 [rank 2] step 1150 loss 0.38142 step_time 119 ms
+10:27:26 [rank 0] step 1200 loss 0.37859 step_time 127 ms10:27:26 [rank 1] step 1200 loss 0.37856 step_time 127 ms
+
+10:27:26 [rank 3] step 1200 loss 0.37847 step_time 117 ms
+10:27:26 [rank 2] step 1200 loss 0.37834 step_time 118 ms
+10:27:32 [rank 3] step 1250 loss 0.38351 step_time 119 ms
+10:27:32 [rank 2] step 1250 loss 0.38348 step_time 119 ms
+10:27:32 [rank 1] step 1250 loss 0.38345 step_time 119 ms
+10:27:32 [rank 0] step 1250 loss 0.38358 step_time 119 ms
+10:27:38 [rank 1] step 1300 loss 0.37730 step_time 126 ms
+10:27:38 [rank 0] step 1300 loss 0.37726 step_time 126 ms
+10:27:38 [rank 3] step 1300 loss 0.37728 step_time 121 ms
+10:27:38 [rank 2] step 1300 loss 0.37721 step_time 118 ms
+10:27:44 [rank 1] step 1350 loss 0.37564 step_time 119 ms10:27:44 [rank 0] step 1350 loss 0.37553 step_time 119 ms
+
+10:27:44 [rank 3] step 1350 loss 0.37557 step_time 119 ms
+10:27:44 [rank 2] step 1350 loss 0.37565 step_time 119 ms
+10:27:50 [rank 1] step 1400 loss 0.37711 step_time 124 ms
+10:27:50 [rank 0] step 1400 loss 0.37691 step_time 128 ms
+10:27:50 [rank 3] step 1400 loss 0.37700 step_time 118 ms
+10:27:50 [rank 2] step 1400 loss 0.37707 step_time 118 ms
+10:27:56 [rank 1] step 1450 loss 0.37443 step_time 121 ms10:27:56 [rank 0] step 1450 loss 0.37440 step_time 121 ms
+
+10:27:56 [rank 3] step 1450 loss 0.37430 step_time 121 ms
+10:27:56 [rank 2] step 1450 loss 0.37433 step_time 121 ms
+10:28:02 [rank 1] step 1500 loss 0.38846 step_time 126 ms
+10:28:02 [rank 0] step 1500 loss 0.38850 step_time 130 ms
+10:28:02 [rank 3] step 1500 loss 0.38850 step_time 119 ms
+10:28:02 [rank 2] step 1500 loss 0.38842 step_time 118 ms
+10:28:08 [rank 3] step 1550 loss 0.37379 step_time 120 ms
+10:28:08 [rank 1] step 1550 loss 0.37384 step_time 120 ms
+10:28:08 [rank 0] step 1550 loss 0.37373 step_time 120 ms
+10:28:08 [rank 2] step 1550 loss 0.37377 step_time 120 ms
+10:28:14 [rank 1] step 1600 loss 0.37150 step_time 127 ms10:28:14 [rank 0] step 1600 loss 0.37151 step_time 121 ms
+
+10:28:14 [rank 2] step 1600 loss 0.37168 step_time 120 ms10:28:14 [rank 3] step 1600 loss 0.37151 step_time 117 ms
+
+10:28:20 [rank 3] step 1650 loss 0.37067 step_time 120 ms
+10:28:20 [rank 1] step 1650 loss 0.37055 step_time 120 ms
+10:28:20 [rank 0] step 1650 loss 0.37055 step_time 120 ms
+10:28:20 [rank 2] step 1650 loss 0.37070 step_time 120 ms
+10:28:27 [rank 1] step 1700 loss 0.37791 step_time 128 ms
+10:28:27 [rank 2] step 1700 loss 0.37781 step_time 119 ms
+10:28:27 [rank 0] step 1700 loss 0.37788 step_time 125 ms
+10:28:27 [rank 3] step 1700 loss 0.37790 step_time 119 ms
+10:28:33 [rank 1] step 1750 loss 0.37142 step_time 121 ms
+10:28:33 [rank 3] step 1750 loss 0.37153 step_time 121 ms
+10:28:33 [rank 0] step 1750 loss 0.37135 step_time 121 ms
+10:28:33 [rank 2] step 1750 loss 0.37146 step_time 121 ms
+10:28:39 [rank 1] step 1800 loss 0.36827 step_time 124 ms
+10:28:39 [rank 0] step 1800 loss 0.36820 step_time 128 ms
+10:28:39 [rank 3] step 1800 loss 0.36816 step_time 119 ms
+10:28:39 [rank 2] step 1800 loss 0.36814 step_time 119 ms
+10:28:45 [rank 0] step 1850 loss 0.36771 step_time 121 ms10:28:45 [rank 1] step 1850 loss 0.36776 step_time 121 ms
+
+10:28:45 [rank 3] step 1850 loss 0.36772 step_time 121 ms
+10:28:45 [rank 2] step 1850 loss 0.36767 step_time 121 ms
+10:28:51 [rank 1] step 1900 loss 0.37058 step_time 128 ms
+10:28:51 [rank 3] step 1900 loss 0.37068 step_time 119 ms10:28:51 [rank 0] step 1900 loss 0.37054 step_time 129 ms
+
+10:28:51 [rank 2] step 1900 loss 0.37062 step_time 119 ms
+10:28:57 [rank 1] step 1950 loss 0.36701 step_time 121 ms
+10:28:57 [rank 3] step 1950 loss 0.36690 step_time 121 ms
+10:28:57 [rank 0] step 1950 loss 0.36697 step_time 121 ms
+10:28:57 [rank 2] step 1950 loss 0.36696 step_time 121 ms
+10:29:03 [rank 1] step 2000 loss 0.36578 step_time 126 ms
+10:29:03 [rank 0] step 2000 loss 0.36591 step_time 130 ms
+10:29:03 [rank 3] step 2000 loss 0.36594 step_time 120 ms
+10:29:03 [rank 2] step 2000 loss 0.36581 step_time 119 ms
+10:29:09 [rank 1] step 2050 loss 0.36478 step_time 120 ms
+10:29:09 [rank 0] step 2050 loss 0.36482 step_time 120 ms
+10:29:09 [rank 3] step 2050 loss 0.36479 step_time 120 ms
+10:29:09 [rank 2] step 2050 loss 0.36473 step_time 120 ms
+10:29:15 [rank 1] step 2100 loss 0.37344 step_time 129 ms10:29:15 [rank 3] step 2100 loss 0.37345 step_time 119 ms10:29:15 [rank 2] step 2100 loss 0.37343 step_time 119 ms
+
+
+10:29:15 [rank 0] step 2100 loss 0.37351 step_time 126 ms
+10:29:21 [rank 1] step 2150 loss 0.36363 step_time 121 ms
+10:29:21 [rank 0] step 2150 loss 0.36355 step_time 122 ms
+10:29:21 [rank 3] step 2150 loss 0.36357 step_time 122 ms
+10:29:21 [rank 2] step 2150 loss 0.36355 step_time 121 ms
+10:29:28 [rank 1] step 2200 loss 0.36387 step_time 132 ms
+10:29:28 [rank 0] step 2200 loss 0.36386 step_time 133 ms
+10:29:28 [rank 3] step 2200 loss 0.36384 step_time 119 ms
+10:29:28 [rank 2] step 2200 loss 0.36390 step_time 123 ms
+10:29:34 [rank 1] step 2250 loss 0.36248 step_time 122 ms
+10:29:34 [rank 0] step 2250 loss 0.36249 step_time 122 ms
+10:29:34 [rank 3] step 2250 loss 0.36247 step_time 122 ms
+10:29:34 [rank 2] step 2250 loss 0.36252 step_time 122 ms
+10:29:40 [rank 1] step 2300 loss 0.36151 step_time 128 ms10:29:40 [rank 0] step 2300 loss 0.36137 step_time 125 ms
+
+10:29:40 [rank 3] step 2300 loss 0.36157 step_time 121 ms
+10:29:40 [rank 2] step 2300 loss 0.36143 step_time 119 ms
+10:29:46 [rank 1] step 2350 loss 0.36196 step_time 122 ms10:29:46 [rank 0] step 2350 loss 0.36207 step_time 122 ms
+
+10:29:46 [rank 3] step 2350 loss 0.36202 step_time 122 ms
+10:29:46 [rank 2] step 2350 loss 0.36200 step_time 122 ms
+10:29:52 [rank 1] step 2400 loss 0.36057 step_time 125 ms
+10:29:52 [rank 0] step 2400 loss 0.36056 step_time 128 ms10:29:52 [rank 3] step 2400 loss 0.36062 step_time 120 ms
+
+10:29:52 [rank 2] step 2400 loss 0.36058 step_time 119 ms
+10:29:58 [rank 0] step 2450 loss 0.35960 step_time 122 ms
+10:29:58 [rank 1] step 2450 loss 0.35965 step_time 122 ms
+10:29:58 [rank 3] step 2450 loss 0.35976 step_time 122 ms
+10:29:58 [rank 2] step 2450 loss 0.35966 step_time 121 ms
+10:30:04 [rank 1] step 2500 loss 0.35936 step_time 128 ms
+10:30:04 [rank 0] step 2500 loss 0.35941 step_time 131 ms
+10:30:04 [rank 3] step 2500 loss 0.35933 step_time 121 ms
+10:30:04 [rank 2] step 2500 loss 0.35938 step_time 119 ms
+10:30:10 [rank 0] step 2550 loss 0.36186 step_time 121 ms
+10:30:10 [rank 3] step 2550 loss 0.36167 step_time 121 ms
+10:30:10 [rank 1] step 2550 loss 0.36185 step_time 121 ms
+10:30:10 [rank 2] step 2550 loss 0.36187 step_time 121 ms
+10:30:16 [rank 1] step 2600 loss 0.35969 step_time 126 ms10:30:16 [rank 0] step 2600 loss 0.35965 step_time 129 ms
+
+10:30:16 [rank 3] step 2600 loss 0.35982 step_time 118 ms
+10:30:16 [rank 2] step 2600 loss 0.35975 step_time 120 ms
+10:30:22 [rank 0] step 2650 loss 0.35733 step_time 122 ms10:30:22 [rank 1] step 2650 loss 0.35738 step_time 122 ms
+
+10:30:22 [rank 3] step 2650 loss 0.35738 step_time 122 ms
+10:30:22 [rank 2] step 2650 loss 0.35744 step_time 122 ms
+10:30:29 [rank 1] step 2700 loss 0.35680 step_time 129 ms10:30:29 [rank 0] step 2700 loss 0.35673 step_time 130 ms
+
+10:30:29 [rank 3] step 2700 loss 0.35683 step_time 120 ms
+10:30:29 [rank 2] step 2700 loss 0.35676 step_time 120 ms
+10:30:35 [rank 1] step 2750 loss 0.35632 step_time 122 ms
+10:30:35 [rank 0] step 2750 loss 0.35643 step_time 122 ms
+10:30:35 [rank 3] step 2750 loss 0.35626 step_time 122 ms
+10:30:35 [rank 2] step 2750 loss 0.35634 step_time 122 ms
+10:30:41 [rank 1] step 2800 loss 0.35612 step_time 127 ms
+10:30:41 [rank 0] step 2800 loss 0.35615 step_time 126 ms
+10:30:41 [rank 3] step 2800 loss 0.35624 step_time 120 ms
+10:30:41 [rank 2] step 2800 loss 0.35607 step_time 120 ms
+10:30:47 [rank 1] step 2850 loss 0.35676 step_time 121 ms10:30:47 [rank 0] step 2850 loss 0.35671 step_time 121 ms
+
+10:30:47 [rank 3] step 2850 loss 0.35665 step_time 121 ms
+10:30:47 [rank 2] step 2850 loss 0.35679 step_time 121 ms
+10:30:53 [rank 0] step 2900 loss 0.35538 step_time 132 ms10:30:53 [rank 1] step 2900 loss 0.35535 step_time 132 ms
+
+10:30:53 [rank 3] step 2900 loss 0.35525 step_time 124 ms
+10:30:53 [rank 2] step 2900 loss 0.35528 step_time 119 ms
+10:30:59 [rank 0] step 2950 loss 0.35440 step_time 122 ms
+10:30:59 [rank 1] step 2950 loss 0.35445 step_time 122 ms
+10:30:59 [rank 3] step 2950 loss 0.35432 step_time 122 ms
+10:30:59 [rank 2] step 2950 loss 0.35442 step_time 121 ms
+10:31:05 [rank 0] step 3000 loss 0.36068 step_time 126 ms
+10:31:05 [rank 1] step 3000 loss 0.36074 step_time 127 ms
+10:31:05 [rank 3] step 3000 loss 0.36070 step_time 119 ms
+10:31:05 [rank 2] step 3000 loss 0.36067 step_time 119 ms
+10:31:11 [rank 0] step 3050 loss 0.35404 step_time 121 ms10:31:11 [rank 3] step 3050 loss 0.35412 step_time 121 ms
+
+10:31:11 [rank 1] step 3050 loss 0.35409 step_time 121 ms
+10:31:11 [rank 2] step 3050 loss 0.35408 step_time 121 ms
+10:31:17 [rank 0] step 3100 loss 0.35296 step_time 129 ms
+10:31:17 [rank 1] step 3100 loss 0.35302 step_time 128 ms
+10:31:17 [rank 3] step 3100 loss 0.35301 step_time 120 ms
+10:31:17 [rank 2] step 3100 loss 0.35308 step_time 119 ms
+10:31:23 [rank 1] step 3150 loss 0.35252 step_time 121 ms10:31:23 [rank 0] step 3150 loss 0.35251 step_time 121 ms
+
+10:31:23 [rank 3] step 3150 loss 0.35273 step_time 121 ms
+10:31:23 [rank 2] step 3150 loss 0.35263 step_time 121 ms
+10:31:29 [rank 0] step 3200 loss 0.35401 step_time 128 ms
+10:31:29 [rank 1] step 3200 loss 0.35381 step_time 127 ms
+10:31:29 [rank 3] step 3200 loss 0.35397 step_time 119 ms
+10:31:29 [rank 2] step 3200 loss 0.35383 step_time 119 ms
+10:31:35 [rank 1] step 3250 loss 0.35179 step_time 120 ms10:31:35 [rank 0] step 3250 loss 0.35186 step_time 120 ms
+
+10:31:35 [rank 3] step 3250 loss 0.35183 step_time 120 ms
+10:31:35 [rank 2] step 3250 loss 0.35182 step_time 121 ms
+10:31:42 [rank 0] step 3300 loss 0.35119 step_time 129 ms10:31:42 [rank 1] step 3300 loss 0.35129 step_time 126 ms
+
+10:31:42 [rank 2] step 3300 loss 0.35122 step_time 119 ms
+10:31:42 [rank 3] step 3300 loss 0.35121 step_time 120 ms
+10:31:48 [rank 0] step 3350 loss 0.35287 step_time 122 ms
+10:31:48 [rank 3] step 3350 loss 0.35292 step_time 122 ms10:31:48 [rank 1] step 3350 loss 0.35292 step_time 122 ms
+
+10:31:48 [rank 2] step 3350 loss 0.35284 step_time 122 ms
+10:31:54 [rank 0] step 3400 loss 0.35054 step_time 129 ms
+10:31:54 [rank 1] step 3400 loss 0.35055 step_time 126 ms
+10:31:54 [rank 3] step 3400 loss 0.35059 step_time 119 ms
+10:31:54 [rank 2] step 3400 loss 0.35062 step_time 119 ms
+10:32:00 [rank 0] step 3450 loss 0.34989 step_time 121 ms
+10:32:00 [rank 1] step 3450 loss 0.34998 step_time 121 ms
+10:32:00 [rank 3] step 3450 loss 0.34992 step_time 121 ms
+10:32:00 [rank 2] step 3450 loss 0.35002 step_time 121 ms
+10:32:06 [rank 0] step 3500 loss 0.35077 step_time 129 ms
+10:32:06 [rank 1] step 3500 loss 0.35087 step_time 127 ms
+10:32:06 [rank 3] step 3500 loss 0.35094 step_time 121 ms
+10:32:06 [rank 2] step 3500 loss 0.35098 step_time 120 ms
+10:32:12 [rank 0] step 3550 loss 0.34930 step_time 121 ms
+10:32:12 [rank 1] step 3550 loss 0.34933 step_time 121 ms
+10:32:12 [rank 3] step 3550 loss 0.34932 step_time 121 ms
+10:32:12 [rank 2] step 3550 loss 0.34931 step_time 121 ms

@@ -1,0 +1,16 @@
+status 200
+trainer_last_step{rank="4"} 236.0
+trainer_last_step_timestamp_seconds{rank="4"} 1795500639.195312
+trainer_loss{rank="4"} 0.41864198446273804
+trainer_resumed_from_step{rank="4"} 0.0
+trainer_samples_total{rank="4"} 1941504.0
+trainer_step_duration_seconds{rank="4"} 0.12412023544311523
+trainer_phase{rank="4",phase="init"} 0
+trainer_phase{rank="4",phase="resume"} 0
+trainer_phase{rank="4",phase="data"} 0
+trainer_phase{rank="4",phase="forward"} 0
+trainer_phase{rank="4",phase="backward_allreduce"} 1
+trainer_phase{rank="4",phase="optimizer"} 0
+trainer_phase{rank="4",phase="checkpoint"} 0
+trainer_phase{rank="4",phase="done"} 0
+trainer_info{rank="4",attempt="0",node="38af56512508",pod="38af56512508",gpu_uuid="GPU-fd7d192a-6ac3-ae3c-0105-6d66ffafd645",fault_mode="none",fault_rank="1",fault_step="500",amp="0",backend="gloo"} 1
